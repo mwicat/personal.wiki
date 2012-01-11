@@ -12,4 +12,6 @@
 
 ### /etc/proftpd.conf
 
-chown -R proftpd /home/ftp
+    RequireValidShell  off
+    AuthUserFile  /etc/proftpd/ftpd.passwd
+    AuthGroupFile /etc/proftpd/ftpd.group
