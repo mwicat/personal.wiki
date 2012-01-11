@@ -1,0 +1,3 @@
+## Gnome startup file
+
+.gnomerc
