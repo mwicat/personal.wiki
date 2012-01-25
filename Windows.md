@@ -1,3 +1,20 @@
+## USB Install
+
+    diskpart
+    select disk 1
+    clean
+    create partition primary
+    select partition 1
+    active
+    format fs=fat32
+    assign
+    exit
+    xcopy d:\*.* /s/e/f e:\
+
+
+Read more: Install Windows Vista from Bootable USB Flash Memory Drive http://www.techmixer.com/install-windows-vista-from-bootable-usb-flash-memory-drive/#ixzz1kUwuDacL
+
+
 ## Environment
 
 J2ME
