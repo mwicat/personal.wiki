@@ -2,6 +2,8 @@
 
 http://www.csd.toshiba.com/cgi-bin/tais/support/jsp/modelContent.jsp?ct=DL&os=&category=&moid=1800277&rpn=PSAF3U&modelFilter=A200-ST2043&selCategory=2756709&selFamily=1073768663
 
+hdd - fujitsu mhy2200bh
+
 ## Nokia E51
 Symbian OS 9.2
 Series 60 v3.1 UI
