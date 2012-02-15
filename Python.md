@@ -10,3 +10,7 @@ sudo aptitude install build-essential libncursesw5-dev libreadline5-dev libssl-d
 Fabric need Paramiko:
 
 on windows - http://www.voidspace.org.uk/python/modules.shtml#pycrypto
+
+### Arguments parsing
+
+argh
