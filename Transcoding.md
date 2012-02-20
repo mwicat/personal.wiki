@@ -1,6 +1,8 @@
 ## Streaming to standard output
 
-`ffmpeg -i "$1" -f matroska -vcodec $vcodec -acodec $acodec -`
+```bash
+ffmpeg -i "$1" -f matroska -vcodec $vcodec -acodec $acodec -
+```
 
 
 * Working
@@ -11,5 +13,7 @@
 
 ## Streaming any video to mkv
 
-`ffmpeg -i "$1" -f matroska -vcodec libtheora -acodec libmp3lame -`
+```bash
+ffmpeg -i "$1" -f matroska -vcodec libtheora -acodec libmp3lame -
+```
 
