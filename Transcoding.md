@@ -9,7 +9,7 @@
     * mpeg4 / libaac / 3gp
     * mpeg4 / libmp3lame / mp4
 
-## Convert any video to mkv
+## Streaming any video to mkv
 
 `ffmpeg -i "$1" -f matroska -vcodec libtheora -acodec libmp3lame -`
 
