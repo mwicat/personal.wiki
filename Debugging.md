@@ -1,8 +1,8 @@
 ## GDB
 
-set substitute-path "/bad/path" "/good/path"
+`set substitute-path "/bad/path" "/good/path"`
 
 ## Emacs GDB
 
-M-x gdb-many-windows
+`M-x gdb-many-windows`
 
