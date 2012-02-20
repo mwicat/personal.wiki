@@ -10,7 +10,7 @@ echo 'int main(int argc, char** argv) { execv("myscript", argv); }' | gcc -xc -o
 python -m CGIHTTPServer
 ```
 
-Things:
+### Notes
 
 * Slash '/' not working in query string
 * /script?query -> argv = [query]
