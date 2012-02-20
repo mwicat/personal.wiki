@@ -4,6 +4,7 @@
 ffmpeg -i "$1" -f matroska -vcodec $vcodec -acodec $acodec -
 ```
 
+## Status - by video / audio / container
 
 * Working
     * libtheora / libmp3lame / mkv
