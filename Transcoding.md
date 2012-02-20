@@ -1,3 +1,7 @@
+## Transcoding in Ubuntu
+
+`sudo apt-get install ffmpeg libavcodec-extra-52 libavdevice-extra-52 libavformat-extra-52`
+
 ## Streaming to standard output
 
 ```bash
