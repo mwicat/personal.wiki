@@ -4,10 +4,10 @@
 
 
 * Working
-** libtheora / libmp3lame / mkv
+    * libtheora / libmp3lame / mkv
 * Not working
-** mpeg4 / libaac / 3gp
-** mpeg4 / libmp3lame / mp4
+    * mpeg4 / libaac / 3gp
+    * mpeg4 / libmp3lame / mp4
 
 ## Convert any video to mkv
 
