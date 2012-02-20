@@ -9,3 +9,8 @@ echo 'int main(int argc, char** argv) { execv("myscript", argv); }' | gcc -xc -o
 ```bash
 python -m CGIHTTPServer
 ```
+
+Things:
+* Slash '/' not working in query string
+* /script?query -> argv = [query]
+* /script?var=value -> $QUERY_INFO = "var=value"
