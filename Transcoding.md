@@ -26,3 +26,8 @@ ffmpeg -i "$1" -f matroska -vcodec $vcodec -acodec $acodec -
 ffmpeg -i "$1" -f matroska -vcodec libtheora -acodec libmp3lame -
 ```
 
+## Download rtmp
+
+sudo apt-get install librtmp0
+git clone git://git.ffmpeg.org/rtmpdump 
+
