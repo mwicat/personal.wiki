@@ -14,6 +14,16 @@ sudo python setup.py install
 nsIDOMParser can parse only application/xml types.
 HTML parsing too complicated, must have window object - http://groups.google.com/group/netscape.public.mozilla.dom/browse_thread/thread/126739f8904f94d9/4988aa78b1eea2a5?lnk=st&q=parse+html+author%3Azbarsky&rnum=1#
 
+Important
+
+* XPCOM 
+ * nsIDOMNode
+ * [Reading files](https://developer.mozilla.org/en/Code_snippets/File_I%2F%2FO#Read_with_content_type_hint)
+* DOM
+ * document.implementation - Returns a DOMImplementation object associated with the current document
+
+
+
 
 ### xpcshell - shell with XPCOM support
 
