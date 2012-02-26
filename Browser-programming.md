@@ -12,7 +12,7 @@ sudo python setup.py install
 ## Spidermonkey
 
 nsIDOMParser can parse only application/xml types.
-HTML parsing too complicated, must have window object
+HTML parsing too complicated, must have window object - http://groups.google.com/group/netscape.public.mozilla.dom/browse_thread/thread/126739f8904f94d9/4988aa78b1eea2a5?lnk=st&q=parse+html+author%3Azbarsky&rnum=1#
 
 
 ### xpcshell - shell with XPCOM support
