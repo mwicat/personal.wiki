@@ -3,7 +3,7 @@
 ### JavaScriptCore - JS engine for WebKit
 
 #### javascriptcore for python
-```bzr branch lp:pyjavascriptcore```
+``bzr branch lp:pyjavascriptcore``
 
 ## Spidermonkey
 
