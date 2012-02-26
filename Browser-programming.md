@@ -14,7 +14,6 @@ sudo python setup.py install
 nsIDOMParser can parse only application/xml types.
 HTML parsing too complicated, must have window object
 
-HTML parser - http://ejohn.org/files/htmlparser.js
 
 ### xpcshell - shell with XPCOM support
 
@@ -37,6 +36,15 @@ autoconf-2.13
 make
 ```
 
-###Envjs - standalone environment, browser-like (has global window object etc.)
+### Envjs - standalone environment, browser-like (has global window object etc.)
 
 * Strict HTML parser (XML only)
+* Does not run on xulrunner-2.0, use xulrunner-1.9.2
+
+### HTML parser - http://ejohn.org/files/htmlparser.js
+
+Bugs
+
+* parsing fails on http-equiv
+* HTMLtoDOM crashes - (put title in document, no push title on elems, pop title from elemes)
+* can't parse doctype
