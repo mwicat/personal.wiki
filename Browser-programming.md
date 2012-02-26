@@ -25,10 +25,12 @@ cd /usr/lib/xulrunner-1.9.2.27/
 Take bz2 from tip:
 ``http://hg.mozilla.org/mozilla-central/file/tip``
 
+```bash
 cd js/src
 autoconf-2.13
 ./configure
 make
+```
 
 Envjs - standalone environment, browser-like (has global window object etc.)
 
