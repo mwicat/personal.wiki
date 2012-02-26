@@ -11,6 +11,11 @@ sudo python setup.py install
 
 ## Spidermonkey
 
+nsIDOMParser can parse only application/xml types.
+HTML parsing too complicated, must have window object
+
+HTML parser - http://ejohn.org/files/htmlparser.js
+
 ### xpcshell - shell with XPCOM support
 
 ```bash
@@ -32,6 +37,6 @@ autoconf-2.13
 make
 ```
 
-Envjs - standalone environment, browser-like (has global window object etc.)
+###Envjs - standalone environment, browser-like (has global window object etc.)
 
-HTML parser - http://ejohn.org/files/htmlparser.js
+* Strict HTML parser (XML only)
