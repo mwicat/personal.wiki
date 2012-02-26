@@ -3,13 +3,18 @@
 ### JavaScriptCore - JS engine for WebKit
 
 #### javascriptcore for python
-``bzr branch lp:pyjavascriptcore``
+```bash
+sudo apt-get install libwebkitgtk-dev
+bzr branch lp:pyjavascriptcore
+sudo python setup.py install
+```
 
 ## Spidermonkey
 
 ### xpcshell - shell with XPCOM support
 
 ```bash
+sudo apt-get -y build-dep firefox
 sudo apt-get install xulrunner-1.9.2
 cd /usr/lib/xulrunner-1.9.2.27/
 ./run-mozilla.sh ./xpcshell
@@ -18,7 +23,7 @@ cd /usr/lib/xulrunner-1.9.2.27/
 ### js - shell
 
 Take bz2 from tip:
-```http://hg.mozilla.org/mozilla-central/file/tip```
+``http://hg.mozilla.org/mozilla-central/file/tip``
 
 cd js/src
 autoconf-2.13
