@@ -18,6 +18,8 @@ Important
 
 * XPCOM 
  * nsIDOMNode
+ * nsIDOMSerializer
+ * nsIURI
  * [Reading files](https://developer.mozilla.org/en/Code_snippets/File_I%2F%2FO#Read_with_content_type_hint)
 * DOM
  * document.implementation - Returns a DOMImplementation object associated with the current document
