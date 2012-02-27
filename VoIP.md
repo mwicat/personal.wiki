@@ -8,5 +8,5 @@
 
 ### Debugging
 
-``asterisk -f -v``
+``asterisk -f -v -g``
 
