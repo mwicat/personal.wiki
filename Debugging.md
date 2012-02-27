@@ -18,10 +18,13 @@ thread apply all bt full
 
 ``set target-async on``
     Enable asynchronous mode.
+
 ``set target-async off``
     Disable asynchronous mode.
+
 ``show target-async``
     Show the current target-async setting. 
+
 
 ## Emacs GDB
 
