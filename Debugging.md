@@ -30,3 +30,6 @@ thread apply all bt full
 
 `M-x gdb-many-windows`
 
+## Core dump
+
+``ulimit -c unlimited``
