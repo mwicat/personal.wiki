@@ -13,6 +13,16 @@ thread apply all bt
 thread apply all bt full 
 ```
 
+### Background execution
+
+
+``set target-async on``
+    Enable asynchronous mode.
+``set target-async off``
+    Disable asynchronous mode.
+``show target-async``
+    Show the current target-async setting. 
+
 ## Emacs GDB
 
 `M-x gdb-many-windows`
