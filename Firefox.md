@@ -17,3 +17,19 @@ Session Manager
 Firecookie
 Tamper Data
 RESTClient
+
+
+## Read file
+
+```javascript
+function read_file(_io_service, url) {
+  var scriptableStream=Components.classes["@mozilla.org/scriptableinputstream;1"].getService(Components.interfaces.nsIScriptableInputStream);
+  var channel=_io_service.newChannel(url,null,null);
+  var input=channel.open();
+  scriptableStream.init(input);
+  var str=scriptableStream.read(input.available());
+  scriptableStream.close();
+  input.close();
+  return str;
+}
+```
