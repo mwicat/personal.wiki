@@ -33,3 +33,5 @@ function read_file(_io_service, url) {
   return str;
 }
 ```
+
+IRC: extdev@irc.mozilla.org
