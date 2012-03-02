@@ -12,7 +12,10 @@ sudo apt-get install ffmpeg libavcodec-extra-52
 
 ### Worse
 
-``sudo update-rc-d``
+```
+sudo update-rc-d
+update-rc.d -f hdparm remove
+```
 
 ```
 sudo apt-get install sysv-rc-conf
