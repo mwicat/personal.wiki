@@ -35,3 +35,7 @@ function read_file(_io_service, url) {
 ```
 
 IRC: extdev@irc.mozilla.org
+
+## IDL
+
+``/usr/lib/xulrunner-devel-2.0/sdk/bin/xpidl -m typelib -I /usr/share/idl/xulrunner-2.0 nsIHttpServer.idl``
