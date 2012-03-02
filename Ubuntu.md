@@ -6,6 +6,12 @@ sudo apt-get install ffmpeg libavcodec-extra-52
 
 ## Managing services
 
+### Best
+
+``rcconf``
+
+### Worse
+
 ``sudo update-rc-d``
 
 ```
