@@ -1,8 +1,12 @@
-mp3 conversion
+## mp3 conversion
 
 ffmpeg -i file.mp4 file.mp3
 
 sudo apt-get install ffmpeg libavcodec-extra-52
+
+## disable password locking
+
+gsettings set org.gnome.desktop.lockdown disable-lock-screen 'false'
 
 ## Managing services
 
