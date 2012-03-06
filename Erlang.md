@@ -29,3 +29,7 @@ KERL_CONFIGURE_OPTIONS="—enable-dynamic-ssl-lib" ./kerl build R14B02 r14b02
 mkdir ~/erl; cd ~/erl; kerl install r14b04 r14b04
 
 . /home/mwicat/erl/r14b04/activate
+
+## Mnesia
+
+``-s mnesia -mnesia dir '"MNESIA_DIR"'``
