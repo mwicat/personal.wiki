@@ -32,4 +32,10 @@ mkdir ~/erl; cd ~/erl; kerl install r14b04 r14b04
 
 ## Mnesia
 
+### Open DB
+
 ``-s mnesia -mnesia dir '"MNESIA_DIR"'``
+
+### Select all rows
+
+``mnesia:sync_dirty(fun()-> qlc:e(mnesia:table(session)) end).``
