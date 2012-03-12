@@ -2,6 +2,15 @@
 
 .gnomerc
 
+## Sudo
+
+### Retain PATH variable
+
+```
+Defaults        exempt_group=admin
+Defaults        env_keep=PATH
+```
+
 ## Repos
 
 ppa:foobnix-player/foobnix
