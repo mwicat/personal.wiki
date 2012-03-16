@@ -2,7 +2,7 @@
 
 ### Memory usage
 
-pmap -d `pgrep pidgin` | grep mapped | awk '{print $4}' | sed s/.$//
+``pmap -d `pgrep pidgin` | grep mapped | awk '{print $4}' | sed s/.$//``
 
 ### Plotutils
 
