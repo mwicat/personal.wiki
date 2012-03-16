@@ -1,6 +1,6 @@
-## Gnome startup file
+## Available memory
 
-.gnomerc
+``free -mk``
 
 ## Sudo
 
