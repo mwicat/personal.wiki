@@ -33,3 +33,16 @@ thread apply all bt full
 ## Core dump
 
 ``ulimit -c unlimited``
+
+## Commands
+
+```
+(gdb) info source
+Current source file is src/switch.c
+Compilation directory is /home/mwiewiorski/src/freeswitch
+Located in /home/mwiewiorski/src/freeswitch/src/switch.c
+Contains 976 lines.
+Source language is c.
+Compiled with DWARF 2 debugging format.
+Does not include preprocessor macro info.
+```
