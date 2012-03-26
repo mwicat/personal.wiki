@@ -1,8 +1,12 @@
 ## tftpd
 
-dnsmasq
+## dnsmasq
 
-Which interface is connected?
+Show DHCP leases
+
+``cat /var/lib/misc/dnsmasq.leases``
+
+## Which interface is connected?
 
 ``ifconfig eth0 | grep RUNNING``
 
