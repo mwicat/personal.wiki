@@ -59,3 +59,11 @@ Source language is c.
 Compiled with DWARF 2 debugging format.
 Does not include preprocessor macro info.
 ```
+
+### List breakpoints
+
+``info breakpoints``
+
+### Disable breakpoint
+
+``disable N``
