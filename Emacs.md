@@ -10,3 +10,13 @@ pp-macroexpand-last-sexp
 ## CEDET
 
 ``bzr clone bzr://cedet.bzr.sourceforge.net/bzrroot/cedet/code/trunk cedet``
+
+``emacs -Q -l cedet-build.el -f cedet-build``
+
+```lisp
+(load-file "~/emacs/cedet/common/cedet.el")
+(global-ede-mode t)
+(semantic-load-enable-code-helpers)
+(require 'semantic-ia)
+(require 'semantic-gcc)
+```
