@@ -9,6 +9,8 @@ pp-macroexpand-last-sexp
 
 ## CEDET
 
+http://alexott.net/en/writings/emacs-devenv/EmacsCedet.html
+
 ``bzr clone bzr://cedet.bzr.sourceforge.net/bzrroot/cedet/code/trunk cedet``
 
 ``emacs -Q -l cedet-build.el -f cedet-build``
