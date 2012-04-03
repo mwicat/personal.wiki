@@ -2,7 +2,7 @@
 
 ''Team -> Share Project... -> Git -> Use or create repository in parent folder or project -> .git``
 
-Show each line author:
+## Show each line author
 
 ``git blame``
 
