@@ -32,6 +32,7 @@ Go to the definition of the function, and type ``M-x edebug-defun``. The next ti
 * g to execute until a breakpoint is reached
 * q to exit Edebug and return to the top-level command loop
 * ? to display a list of all Edebug commands. 
+* c to continue
 * i               edebug-step-in
 * o               edebug-step-out
 * f               edebug-forward-sexp
