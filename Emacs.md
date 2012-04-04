@@ -4,8 +4,8 @@ setx HOME c:\cygwin\home\%USERNAME%
 
 ## Pretty print expression
 
-pp-macroexpand-expression
-pp-macroexpand-last-sexp
+* ``pp-macroexpand-expression``
+* ``pp-macroexpand-last-sexp``
 
 ## CEDET
 
@@ -53,6 +53,6 @@ gtags
       ))
 ```
 
-``M-x gtags-find-tag`` ``M-.``
-``M-x gtags-find-rtag``
+* ``M-x gtags-find-tag`` ``M-.``
+* ``M-x gtags-find-rtag``
 
