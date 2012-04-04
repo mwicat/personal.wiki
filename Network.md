@@ -19,3 +19,7 @@ On
 Off
 
 ``tc qdisc del dev lo root``
+
+## TCP logging proxy
+
+socat tcp-l:4003,fork,reuseaddr system:'"tee file_$(date +%s).log | socat - tcp:localhost:4002"'
