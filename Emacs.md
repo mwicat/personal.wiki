@@ -43,7 +43,8 @@ Go to the definition of the function, and type ``M-x edebug-defun``. The next ti
 
 ```
 cd src/freeswitch
-gtags```
+gtags
+```
 
 ```lisp
       (setq c-mode-hook
