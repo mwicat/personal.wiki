@@ -22,3 +22,6 @@ http://alexott.net/en/writings/emacs-devenv/EmacsCedet.html
 (require 'semantic-ia)
 (require 'semantic-gcc)
 ```
+
+
+The debugger (edebug) is pretty straight forward to use. Go to the definition of the function, and type ``M-x edebug-defun``. The next time it is called, you'll be able to step through the code as with every other debugger.
