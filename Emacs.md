@@ -37,6 +37,7 @@ Go to the definition of the function, and type ``M-x edebug-defun``. The next ti
 * o               edebug-step-out
 * f               edebug-forward-sexp
 * h               edebug-goto-here
+```
 
 ## GNU Global
 
@@ -44,5 +45,13 @@ Go to the definition of the function, and type ``M-x edebug-defun``. The next ti
 cd src/freeswitch
 gtags```
 
+```elisp
+      (setq c-mode-hook
+          '(lambda ()
+              (gtags-mode 1)
+      ))
+```
+
 ``M-x gtags-find-tag`` ``M-.``
 ``M-x gtags-find-rtag``
+
