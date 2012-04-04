@@ -27,8 +27,12 @@ http://alexott.net/en/writings/emacs-devenv/EmacsCedet.html
 
 Go to the definition of the function, and type ``M-x edebug-defun``. The next time it is called, you'll be able to step through the code as with every other debugger.
 
-* <SPC> to execute until the next stop point
+* SPACE to execute until the next stop point
 * b to set a breakpoint at a stop point
 * g to execute until a breakpoint is reached
 * q to exit Edebug and return to the top-level command loop
 * ? to display a list of all Edebug commands. 
+* i               edebug-step-in
+* o               edebug-step-out
+* f               edebug-forward-sexp
+* h               edebug-goto-here
