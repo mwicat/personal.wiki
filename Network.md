@@ -2,9 +2,13 @@
 
 ## dnsmasq
 
-Show DHCP leases
+### Show DHCP leases
 
 ``cat /var/lib/misc/dnsmasq.leases``
+
+### Log file
+
+``/var/log/syslog``
 
 ## Which interface is connected?
 
