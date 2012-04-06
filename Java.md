@@ -10,3 +10,5 @@ Files\Java\jre6\bin\javaw.exe" -Djnlpx.remove=true -Djnlpx.splashport=-1 com.sun
 ## Look and feel
 
 ``echo 'com.sun.java.swing.plaf.gtk.GTKLookAndFeel' > "$JAVA_HOME/lib/swing.properties"``
+
+``java -Dswing.defaultlaf=com.sun.java.swing.plaf.gtk.GTKLookAndFeel MyApp``
