@@ -4,7 +4,13 @@ sudo apt-get install h264enc
 
 ## Transcoding in Ubuntu
 
+### 10.04
 `sudo apt-get install ffmpeg libavcodec-extra-52 libavdevice-extra-52 libavformat-extra-52`
+
+
+### 11.10
+`sudo apt-get install ffmpeg libavcodec-extra-53 libavdevice-extra-53 libavformat-extra-53`
+
 
 ## Streaming to standard output
 
