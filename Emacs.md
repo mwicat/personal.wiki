@@ -56,3 +56,14 @@ gtags
 * ``M-x gtags-find-tag`` ``M-.``
 * ``M-x gtags-find-rtag``
 
+## Set file variables
+
+``M-x add-file-local-variable-prop-line``
+
+``-*- mode: modename; var: value; ... -*-``
+
+## Flyspell
+
+``sudo apt-get install aspell-pl``
+
+Set variable ispell-dictionary to select a specific default dictionary for all your documents. Set variable ispell-local-dictionary in the local variables section to select a specific dictionary for a given document. 
