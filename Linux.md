@@ -69,3 +69,7 @@ Browser
 python-webkit-dev
 
 python /usr/share/doc/python-webkit/examples/browser.py "$@"
+
+### Copy to clipboard
+
+``xclip -sel clip < ~/.ssh/id_rsa.pub``
