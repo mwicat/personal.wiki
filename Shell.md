@@ -26,3 +26,13 @@ split text into lines of N characters
 split
 
 split one file into many smaller chunks
+
+
+## Sending SMS
+
+```
+svn checkout http://skrypty-sms.googlecode.com/svn/trunk/ skrypty-sms-read-only
+sudo apt-get install libhttp-message-perl libhttp-cookies-perl libcrypt-ssleay-perl libwww-perl
+wget -o ~/bin/send_sms.sh https://gist.github.com/raw/2337010/b989addb9bcfa9c3f5b61ebb35e1fdc501896f2b/send_sms.sh
+chmod +x ~/bin/send_sms.sh
+```
