@@ -67,3 +67,7 @@ gtags
 ``sudo apt-get install aspell-pl``
 
 Set variable ispell-dictionary to select a specific default dictionary for all your documents. Set variable ispell-local-dictionary in the local variables section to select a specific dictionary for a given document. 
+
+## Tex
+
+``sudo apt-get install auctex``
