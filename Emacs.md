@@ -70,5 +70,5 @@ Set variable ispell-dictionary to select a specific default dictionary for all y
 
 ## Tex
 
-``sudo apt-get install texlive texinfo``
+``sudo apt-get install texlive texinfo texlive-lang-polish dvipng``
 ``M-x el-get-install auctex``
