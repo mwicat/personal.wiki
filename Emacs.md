@@ -70,4 +70,5 @@ Set variable ispell-dictionary to select a specific default dictionary for all y
 
 ## Tex
 
-``sudo apt-get install auctex``
+``sudo apt-get install texinfo``
+``M-x el-get-install auctex``
