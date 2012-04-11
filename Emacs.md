@@ -18,6 +18,8 @@ http://alexott.net/en/writings/emacs-devenv/EmacsCedet.html
 
 
 ```
+mkdir ~/emacs
+cd ~/emacs
 bzr clone bzr://cedet.bzr.sourceforge.net/bzrroot/cedet/code/trunk cedet
 ```
 
