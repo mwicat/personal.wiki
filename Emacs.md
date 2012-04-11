@@ -1,6 +1,6 @@
 ## Startup configuration
 
-``sudo apt-get install cvs subversion git``
+``sudo apt-get install cvs subversion git bzr``
 
 ```
 mkdir -p ~/.emacs.d/$USERNAME
@@ -16,7 +16,10 @@ wget -O ~/.emacs.d/$USERNAME/kicker-config.el https://github.com/mwicat/emacs-ki
 
 http://alexott.net/en/writings/emacs-devenv/EmacsCedet.html
 
-``bzr clone bzr://cedet.bzr.sourceforge.net/bzrroot/cedet/code/trunk cedet``
+
+```
+bzr clone bzr://cedet.bzr.sourceforge.net/bzrroot/cedet/code/trunk cedet
+```
 
 ``emacs -Q -l cedet-build.el -f cedet-build``
 
