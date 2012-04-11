@@ -7,7 +7,7 @@ mkdir -p ~/.emacs.d/$USERNAME
 cd src
 git clone https://github.com/technomancy/emacs-starter-kit.git -b master
 rsync -avz emacs-starter-kit/ ~/.emacs.d/
-wget -O ~/.emacs.d/$USERNAME/kicker-config.el https://github.com/dimitri/emacs-kicker/raw/master/init.el
+wget -O ~/.emacs.d/$USERNAME/kicker-config.el https://github.com/mwicat/emacs-kicker/raw/master/init.el
 ```
 
 ## CEDET
