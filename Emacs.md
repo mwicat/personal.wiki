@@ -25,6 +25,7 @@ bzr clone bzr://cedet.bzr.sourceforge.net/bzrroot/cedet/code/trunk cedet
 
 ``emacs -Q -l cedet-build.el -f cedet-build``
 
+~/.emacs.d/$USERNAME/cedet-config.el:
 ```lisp
 (load-file "~/emacs/cedet/common/cedet.el")
 (global-ede-mode t)
