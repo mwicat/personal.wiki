@@ -3,19 +3,10 @@
 ```
 mkdir -p ~/.emacs.d/$USERNAME
 cd src
-git clone https://github.com/technomancy/emacs-starter-kit.git
+git clone https://github.com/technomancy/emacs-starter-kit.git -b master
 rsync -avz emacs-starter-kit/ ~/.emacs.d/
 wget -O ~/.emacs.d/$USERNAME/kicker-config.el https://github.com/dimitri/emacs-kicker/raw/master/init.el
 ```
-
-## Emacs Windows integration
-
-setx HOME c:\cygwin\home\%USERNAME%
-
-## Pretty print expression
-
-* ``pp-macroexpand-expression``
-* ``pp-macroexpand-last-sexp``
 
 ## CEDET
 
@@ -83,3 +74,13 @@ Set variable ispell-dictionary to select a specific default dictionary for all y
 ``sudo apt-get install texlive texinfo texlive-lang-polish dvipng``
 ``sudo apt-get --no-install-recommends install texlive-latex-extra``
 ``M-x el-get-install auctex``
+
+## Emacs Windows integration
+
+setx HOME c:\cygwin\home\%USERNAME%
+
+## Pretty print expression
+
+* ``pp-macroexpand-expression``
+* ``pp-macroexpand-last-sexp``
+
