@@ -1,6 +1,6 @@
 ## Startup configuration
 
-``sudo apt-get install cvs svn git``
+``sudo apt-get install cvs subversion git``
 
 ```
 mkdir -p ~/.emacs.d/$USERNAME
