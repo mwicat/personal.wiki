@@ -10,6 +10,8 @@ rsync -avz emacs-starter-kit/ ~/.emacs.d/
 wget -O ~/.emacs.d/$USERNAME/kicker-config.el https://github.com/mwicat/emacs-kicker/raw/master/init.el
 ```
 
+``M-x el-get-install RET dired+``
+
 ## CEDET
 
 http://alexott.net/en/writings/emacs-devenv/EmacsCedet.html
