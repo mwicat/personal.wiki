@@ -8,6 +8,7 @@ cd src
 git clone https://github.com/technomancy/emacs-starter-kit.git -b master
 rsync -Cavz emacs-starter-kit/ ~/.emacs.d/
 wget -O ~/.emacs.d/$USERNAME/kicker-config.el https://github.com/mwicat/emacs-kicker/raw/master/init.el
+sed -i '1 i (load-file "~/emacs/cedet/common/cedet.el")' ~/.emacs.d/init.el
 ```
 
 ``M-x el-get-install RET dired+``
