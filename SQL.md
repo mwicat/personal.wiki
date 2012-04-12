@@ -11,3 +11,7 @@ sccpsoftkeyevent
 
 ``select number from messages where time(timestamp) > '10:37:00';``
 ``SELECT strftime("%Y-%m-%d %H:%M:%f",timestamp) FROM messages;``
+
+### Select binary
+
+``sqlite3 packets.db 'select quote(data) from messages where number in (50,51,62)'``
