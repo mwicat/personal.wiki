@@ -3,9 +3,11 @@
 
 ``update messages set timestamp=datetime(timestamp, '-20 seconds');``
 ``update messages set timestamp=datetime(timestamp, '-20 seconds') where time(timestamp) > '10:37:00';``
+``update messages set timestamp=strftime("%Y-%m-%d %H:%M:%f", timestamp, '-20 seconds') where time(timestamp) > '10:37:00';``
 
 sccpsoftkeyevent
 
 ### Select datetime rows
 
 ``select number from messages where time(timestamp) > '10:37:00';``
+``SELECT strftime("%Y-%m-%d %H:%M:%f",timestamp) FROM messages;``
