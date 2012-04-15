@@ -17,8 +17,16 @@ Test dialplan:
 
 ``asterisk -f -v -g``
 
-## Listen on RTP
+## RTP
+
+### Tools
+
+http://www.cs.columbia.edu/irt/software/rtptools/
+
+### Receive
 
 vlc rtp://localhost:32162
 
-## Send to RTP
+### Send
+
+``vlc -vvv tetris.au --sout '#transcode{acodec=ulaw,ab=64,scale=1,channels=1,ar=8000}:rtp{dst=192.168.0.2,port-audio=10000}'``
