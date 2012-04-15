@@ -37,3 +37,7 @@ Off
 ## TCP logging proxy
 
 ``socat tcp-l:4003,fork,reuseaddr system:'"tee file_$(date +%s).log | socat - tcp:localhost:4002"'``
+
+## Inject ICMP 
+
+``sudo icmpush -du -sp 127.0.0.1 -c port-unreach -prot udp -psrc 43227 -pdst 4444 127.0.0.1``
