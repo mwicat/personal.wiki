@@ -2,6 +2,8 @@
 
 [Samplicator](http://code.google.com/p/samplicator/)
 
+``./samplicate -p 7654 192.168.0.2/{24000..25000}``
+
 ## Change bind(2) configuration
 
 http://freecode.com/projects/force_bind
