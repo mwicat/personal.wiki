@@ -41,3 +41,6 @@ Play
 
 ``vlc -vvv tetris.au --sout '#transcode{acodec=ulaw,ab=64,scale=1,channels=1,ar=8000}:rtp{dst=192.168.0.2,port-audio=10000}'``
 
+### Port range
+
+16384-32767
