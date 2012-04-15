@@ -37,6 +37,8 @@ Play
 
 ``vlc -vvv tetris.wav --sout '#rtp{dst=192.168.0.2,port-audio=24590}'``
 
+``ffmpeg -ab 64000 -acodec copy -ar 8000 -re -f mulaw -i tetris.dat -ar 8000 -ac 1 -ab 64000 -f rtp rtp://192.168.0.2:24598``
+
 ### Transcode
 
 ``vlc -vvv tetris.au --sout '#transcode{acodec=ulaw,ab=64,scale=1,channels=1,ar=8000}:rtp{dst=192.168.0.2,port-audio=10000}'``
