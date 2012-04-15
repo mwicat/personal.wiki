@@ -17,3 +17,8 @@ Test dialplan:
 
 ``asterisk -f -v -g``
 
+## Listen on RTP
+
+vlc rtp://localhost:32162
+
+## Send to RTP
