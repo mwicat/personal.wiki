@@ -29,4 +29,15 @@ vlc rtp://localhost:32162
 
 ### Send
 
+Convert to wav
+
+``sox -t ul tetris.dat tetris.wav``
+
+Play
+
+``vlc -vvv tetris.wav --sout '#rtp{dst=192.168.0.2,port-audio=24590}'``
+
+### Transcode
+
 ``vlc -vvv tetris.au --sout '#transcode{acodec=ulaw,ab=64,scale=1,channels=1,ar=8000}:rtp{dst=192.168.0.2,port-audio=10000}'``
+
