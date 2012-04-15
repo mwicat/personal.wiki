@@ -1,3 +1,7 @@
+## Send UDP to multiple destinations
+
+[Samplicator](http://code.google.com/p/samplicator/)
+
 ## Change bind(2) configuration
 
 http://freecode.com/projects/force_bind
