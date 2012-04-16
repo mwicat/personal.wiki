@@ -39,6 +39,8 @@ Convert to wav
 
 ``ffmpeg -i something.wav -ar 8000 -ac 1 -ab 64000 -f mulaw something.raw``
 
+``ffmpeg -i ans.wav -ar 8000 -ac 1 -ab 64000 -acodec pcm_mulaw ans_raw.wav``
+
 Play
 
 ``vlc -vvv tetris.wav --sout '#rtp{dst=192.168.0.2,port-audio=24590}'``
