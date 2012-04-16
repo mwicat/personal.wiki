@@ -33,6 +33,12 @@ Convert to wav
 
 ``sox -t ul tetris.dat tetris.wav``
 
+### Convert anything to mulaw
+
+``sox something.wav something.raw -t ul channels 1 rate 64k``
+
+``ffmpeg -i something.wav -ar 8000 -ac 1 -ab 64000 -f mulaw something.raw``
+
 Play
 
 ``vlc -vvv tetris.wav --sout '#rtp{dst=192.168.0.2,port-audio=24590}'``
