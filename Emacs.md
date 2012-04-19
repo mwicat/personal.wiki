@@ -98,7 +98,8 @@ setx HOME c:\cygwin\home\%USERNAME%
 
 ## ssh with sudo
 
+```lisp
 (require 'tramp)
 (setq tramp-default-method "ssh")
 (add-to-list 'tramp-default-proxies-alist '("bs-r" nil "/ssh:mwicat@bs.mwicat.com:"))
-
+```
