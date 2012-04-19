@@ -46,7 +46,7 @@ Off
 
 ```
 mkfifo capture
-stdbuf -o0 dumpcap -w capture not port 22
+sudo stdbuf -o0 tcpdump -w- 'not port 22' > capture
 ```
 
 ``stdbuf -o0 ssh localhost cat capture | wireshark -k -i-``
