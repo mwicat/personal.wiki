@@ -96,6 +96,12 @@ setx HOME c:\cygwin\home\%USERNAME%
 * ``pp-macroexpand-expression``
 * ``pp-macroexpand-last-sexp``
 
+## Split vertically
+
+```lisp
+(setq split-width-threshold nil)
+```
+
 ## ssh with sudo
 
 ```lisp
