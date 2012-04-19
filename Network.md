@@ -41,3 +41,12 @@ Off
 ## Inject ICMP 
 
 ``sudo icmpush -du -sp 127.0.0.1 -c port-unreach -prot udp -psrc 43227 -pdst 4444 127.0.0.1``
+
+## Remote Wireshark
+
+```
+mkfifo capture
+stdbuf -o0 dumpcap -w capture not port 22
+```
+
+``stdbuf -o0 ssh localhost cat capture | wireshark -k -i-``
