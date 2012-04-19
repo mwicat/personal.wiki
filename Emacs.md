@@ -102,6 +102,11 @@ setx HOME c:\cygwin\home\%USERNAME%
 (setq split-width-threshold nil)
 ```
 
+``M-x Customize-Group [RET] Windows``
+
+There you have Split Window Preferred Function, Split Height Threshold and Split Width Threshold. Set Split Height Threshold to nil and Split Width Threshold to 0
+
+
 ## ssh with sudo
 
 ```lisp
