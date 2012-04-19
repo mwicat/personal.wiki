@@ -50,3 +50,6 @@ sudo stdbuf -o0 tcpdump -s 1500 -w- 'not port 22' > capture
 ```
 
 ``stdbuf -o0 ssh localhost cat capture | wireshark -k -i-``
+
+## Test TFTP
+
