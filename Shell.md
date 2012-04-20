@@ -36,3 +36,7 @@ sudo apt-get install libhttp-message-perl libhttp-cookies-perl libcrypt-ssleay-p
 wget -o ~/bin/send_sms.sh https://gist.github.com/raw/2337010/b989addb9bcfa9c3f5b61ebb35e1fdc501896f2b/send_sms.sh
 chmod +x ~/bin/send_sms.sh
 ```
+
+## Midnight commander
+
+''C-\'' directory hotlist
