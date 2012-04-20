@@ -53,3 +53,4 @@ sudo stdbuf -o0 tcpdump -s 1500 -w- 'not port 22' > capture
 
 ## Test TFTP
 
+``atftp -g -r test.txt -l /dev/stdout localhost``
