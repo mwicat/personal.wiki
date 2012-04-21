@@ -10,6 +10,7 @@ Convert and parse arbitrary structural formats
 
 ``sudo apt-get install html-xml-utils``
 ``hxwls http://www.o2.pl``
+``hxwls 'http://www.info.ucl.ac.be/~pvr/bookfigures/' | grep '\.oz$' | xargs wget``
 
 ## Network
 IPerf
