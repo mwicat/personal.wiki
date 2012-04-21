@@ -5,14 +5,13 @@ CSV conversion
 ffe - flat file extractor
 
 Convert and parse arbitrary structural formats
-html-xml-utils
 
-From W3C. E.g. extract links from HTML
+## Extract list of URL from HTML
 
-hxwls
-    handy link extractor
+``sudo apt-get install html-xml-utils``
+``hxwls http://www.o2.pl``
 
-Network
+## Network
 IPerf
 
 client-server, measure network bandwidth
