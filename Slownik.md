@@ -1,0 +1,1 @@
+generyczny - może mieć wiele konkretyzacji
