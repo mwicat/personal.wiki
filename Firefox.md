@@ -1,3 +1,7 @@
+[readitlater](https://addons.mozilla.org/firefox/downloads/latest/7661/addon-7661-latest.xpi?src=collection&collection_id=9c098dfd-d353-0183-46c0-f124fc245e12)
+[gTranslate](https://addons.mozilla.org/firefox/downloads/latest/918/addon-918-latest.xpi?src=cb-dl-users)
+
+
 List extensions
 
 about:support
