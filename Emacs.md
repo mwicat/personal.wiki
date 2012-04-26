@@ -125,3 +125,5 @@ There you have Split Window Preferred Function, Split Height Threshold and Split
 
 (global-set-key [f5] 'refresh-file)
 ```
+
+```M-x auto-revert-mode```
