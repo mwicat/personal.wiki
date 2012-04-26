@@ -114,3 +114,14 @@ There you have Split Window Preferred Function, Split Height Threshold and Split
 (setq tramp-default-method "ssh")
 (add-to-list 'tramp-default-proxies-alist '("bs-r" nil "/ssh:mwicat@bs.mwicat.com:"))
 ```
+
+## Refresh with emacs
+
+```lisp
+(defun refresh-file ()
+  (interactive)
+  (revert-buffer t t t)
+  )
+
+(global-set-key [f5] 'refresh-file)
+```
