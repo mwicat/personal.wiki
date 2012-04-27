@@ -54,3 +54,9 @@ sudo stdbuf -o0 tcpdump -s 1500 -w- 'not port 22' > capture
 ## Test TFTP
 
 ``atftp -g -r test.txt -l /dev/stdout localhost``
+
+## LDAP
+
+``sudo apt-get install ldapscripts``
+
+ldapsearch -x -LLL -D "$user" -b "$base" -w "$passw" -h "$host"($query)" samaccountname
