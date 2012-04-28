@@ -15,3 +15,7 @@ Further libraries
 -m64 - compiler option
 —host=x86_64-pc-linux-gnu - configure option
 -L /usr/lib64 - here are libraries for 64-bit
+
+## Extract DEB
+
+``ar vx filename.deb``
