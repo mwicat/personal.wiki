@@ -60,3 +60,14 @@ sudo stdbuf -o0 tcpdump -s 1500 -w- 'not port 22' > capture
 ``sudo apt-get install ldapscripts``
 
 ldapsearch -x -LLL -D "$user" -b "$base" -w "$passw" -h "$host"($query)" samaccountname
+
+## Scraping
+
+``xurl http://www.emailman.com/ldap/public.html | grep linkname -m1 | xargs tsocks wget --referer=http://www.emailman.com/ldap/public.html``
+
+/etc/tsocks.conf:
+```
+server = 127.0.0.1
+server_type = 5
+server_port = 8989
+```
