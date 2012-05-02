@@ -31,3 +31,7 @@ Emacs:
 ``M-x package-install slime-repl``
 
 ``M-x clojure-jack-in``
+
+## Cheatsheet
+
+list symbols: ``(keys (ns-map 'user))``
