@@ -15,4 +15,5 @@ create project.clj:
 
 ``(defproject helloworld "0.1")``
 
+``M-x el-get-install clojure``
 ``M-x clojure-jack-in``
