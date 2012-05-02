@@ -1,3 +1,7 @@
+## Installation
+
+``sudo apt-get install clojure1.3 leiningen``
+
 ## Leiningen
 
 ```
