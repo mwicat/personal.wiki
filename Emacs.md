@@ -3,12 +3,13 @@
 ``sudo apt-get install cvs subversion git bzr``
 
 ```
-mkdir -p ~/src ~/.emacs.d/$USERNAME
+emacs_user_dir=~/.emacs.d/`whoami`
+mkdir -p ~/src "$emacs_user_dir"
 cd ~/src
 git clone https://github.com/technomancy/emacs-starter-kit.git -b master
 rsync -Cavz emacs-starter-kit/ ~/.emacs.d/
-mkdir ~/.emacs.d/$USERNAME
-wget -O ~/.emacs.d/$USERNAME/kicker-config.el https://github.com/mwicat/emacs-kicker/raw/master/init.el
+mkdir "$emacs_user_dir"
+wget -O "$emacs_user_dir/kicker-config.el" https://github.com/mwicat/emacs-kicker/raw/master/init.el
 ```
 
 ``M-x el-get-install RET dired+``
