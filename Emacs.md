@@ -1,6 +1,6 @@
 ## Startup configuration
 
-``sudo apt-get install cvs subversion git bzr``
+``sudo apt-get install cvs subversion git bzr texinfo``
 
 ```
 emacs_user_dir=~/.emacs.d/`whoami`
