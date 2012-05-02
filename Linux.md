@@ -73,3 +73,7 @@ python /usr/share/doc/python-webkit/examples/browser.py "$@"
 ### Copy to clipboard
 
 ``xclip -sel clip < ~/.ssh/id_rsa.pub``
+
+### Write ISO on pendrive
+
+``sudo apt-get install unetbootin``
