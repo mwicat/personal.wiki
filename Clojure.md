@@ -2,6 +2,18 @@
 
 ``sudo apt-get install clojure1.3 leiningen``
 
+## Workflow
+
+``M-x package-install clojure-mode``
+``M-x package-install clojure-test-mode``
+
+Switch test/implementation: ``C-c t``
+Run tests: ``C-c C-,``
+
+src/clojoop/core.clj ns clojoop.core
+test/clojoop/test/core.clj ns clojoop.test.core
+
+
 ## Leiningen
 
 ```
