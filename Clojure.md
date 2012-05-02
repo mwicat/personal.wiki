@@ -16,4 +16,18 @@ create project.clj:
 ``(defproject helloworld "0.1")``
 
 ``M-x el-get-install clojure``
+
+## Slime
+
+project.clj:
+
+http://clojars.org/lein-swank
+
+``:dev-dependencies [[lein-swank "1.4.4"]]``
+
+Emacs:
+
+``M-x package-install slime``
+``M-x package-install slime-repl``
+
 ``M-x clojure-jack-in``
