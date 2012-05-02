@@ -3,8 +3,8 @@
 ``sudo apt-get install cvs subversion git bzr``
 
 ```
-mkdir -p ~/.emacs.d/$USERNAME
-cd src
+mkdir -p ~/src ~/.emacs.d/$USERNAME
+cd ~/src
 git clone https://github.com/technomancy/emacs-starter-kit.git -b master
 rsync -Cavz emacs-starter-kit/ ~/.emacs.d/
 wget -O ~/.emacs.d/$USERNAME/kicker-config.el https://github.com/mwicat/emacs-kicker/raw/master/init.el
