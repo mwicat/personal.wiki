@@ -2,12 +2,19 @@
 
 ``sudo apt-get install cvs subversion git bzr texinfo``
 
+``emacs_user_dir=~/.emacs.d/`whoami```
+
+### Starter-kit
+
 ```
-emacs_user_dir=~/.emacs.d/`whoami`
 mkdir -p ~/src "$emacs_user_dir"
 cd ~/src
 git clone https://github.com/technomancy/emacs-starter-kit.git -b master
 rsync -Cavz emacs-starter-kit/ ~/.emacs.d/
+
+### Kicker
+
+```
 wget -O "$emacs_user_dir/kicker-config.el" https://github.com/mwicat/emacs-kicker/raw/master/init.el
 ```
 
