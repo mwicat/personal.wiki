@@ -11,6 +11,7 @@ mkdir -p ~/src "$emacs_user_dir"
 cd ~/src
 git clone https://github.com/technomancy/emacs-starter-kit.git -b master
 rsync -Cavz emacs-starter-kit/ ~/.emacs.d/
+```
 
 ### Kicker
 
