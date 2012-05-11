@@ -19,3 +19,7 @@ Further libraries
 ## Extract DEB
 
 ``ar vx filename.deb``
+
+## List of installed packages
+
+``grep -w install /var/log/dpkg.log | awk '{print $4}' > packages.lst``
