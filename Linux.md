@@ -77,3 +77,9 @@ python /usr/share/doc/python-webkit/examples/browser.py "$@"
 ### Write ISO on pendrive
 
 ``sudo apt-get install unetbootin``
+
+### Boot options to ignore ide drives
+
+http://www.opensourcery.com/blog/chad-granum/disable-ide-linux-install-newer-sata-laptop
+
+``hda=none hdb=none hdc=none hdd=none ide0=0x168,0x36e,10``
