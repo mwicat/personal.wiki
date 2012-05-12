@@ -22,4 +22,4 @@ Further libraries
 
 ## List of installed packages
 
-``grep -w install /var/log/dpkg.log | awk '{print $4}' > packages.lst``
+awk '$3 == "install" { print $4}' < dpkg.log > packages.lst
