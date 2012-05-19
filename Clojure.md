@@ -2,6 +2,8 @@
 
 ``sudo apt-get install clojure1.3 leiningen``
 
+Eval file - ``(load-file "marek.clj") 
+
 ## Workflow
 
 ``M-x package-install clojure-mode``
@@ -49,3 +51,4 @@ Emacs:
 ## Cheatsheet
 
 list symbols: ``(keys (ns-map 'user))``
+
