@@ -1,3 +1,7 @@
+## Autotools debugging
+
+``./configure CFLAGS="-ggdb3 -O0" CXXFLAGS="-ggdb3 -O0" LDFLAGS="-ggdb3"``
+
 ## GDB
 
 ### Subsitute path
