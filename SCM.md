@@ -25,3 +25,7 @@ Show local changes
 Show last changes
 
 ``git diff HEAD^``
+
+Cancel local changes
+
+``git checkout .``
