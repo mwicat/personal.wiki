@@ -17,3 +17,11 @@ The look and feel of the blame annotation editor ruler can be configured from th
 Create patch from single commit
 
 ``git format-patch -1 7adbbcec773d555f9aedd93ccdd1eef3b96a8186 --stdout``
+
+Show local changes
+
+``git diff HEAD``
+
+Show last changes
+
+``git diff HEAD^``
