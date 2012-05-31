@@ -1,3 +1,14 @@
+## Share history
+
+```
+shopt -s histappend
+export PROMPT_COMMAND="history -a"
+```
+
+Then for read:
+
+``history -n``
+
 ## Screen
 
 ```
