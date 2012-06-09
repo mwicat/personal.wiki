@@ -89,9 +89,15 @@ NAT Setup
 
 ``sudo iptables -t nat -A PREROUTING -p tcp -m tcp -i wlan0 --dport 7777 -j REDIRECT --to-port 8888``
 
+``sudo iptables -t nat -A POSTROUTING -s 192.168.0.101 -d 0.0.0.0/0 -j SNAT --to-source 192.168.0.103``
+
 ## Transparent SSH proxy
 
 ``sudo apt-get install python-pip python-dev``
 ``sudo pip install mitmproxy``
 
 connect to proxy port 8080
+
+## SSL sniffing
+
+[key and cert generation](http://www.dest-unreach.org/socat/doc/socat-openssl.txt)
