@@ -101,3 +101,7 @@ connect to proxy port 8080
 ## SSL sniffing
 
 [key and cert generation](http://www.dest-unreach.org/socat/doc/socat-openssl.txt)
+
+## Block forwarding on destination port
+
+``sudo iptables -A FORWARD -p tcp -m tcp -i wlan0 --dport 2121 -j REJECT``
