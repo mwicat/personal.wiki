@@ -93,3 +93,5 @@ NAT Setup
 
 ``sudo apt-get install python-pip python-dev``
 ``sudo pip install mitmproxy``
+
+connect to proxy port 8080
