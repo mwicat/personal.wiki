@@ -15,3 +15,24 @@
 [jad](http://www.varaneckas.com/jad/jad158e.linux.static.zip)
 
 ``for f in `find . -name '*.class'`; do ~/Downloads/jad -d $(dirname $f) -s java -lnc $f; done``
+
+## SSH
+
+Root required
+
+install SSHDroid
+user: root
+password: admin
+
+## Sniffing
+
+ssh into phone
+
+```
+route del default
+route add default gw 192.168.0.103
+```
+
+on PC
+
+``sudo sysctl -w net.ipv4.ip_forward=1``
