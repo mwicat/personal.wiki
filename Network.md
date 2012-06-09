@@ -88,3 +88,8 @@ NAT Setup
 ## Transparent proxy 
 
 ``sudo iptables -t nat -A PREROUTING -p tcp -m tcp -i wlan0 --dport 7777 -j REDIRECT --to-port 8888``
+
+## Transparent SSH proxy
+
+``sudo apt-get install python-pip python-dev``
+``sudo pip install mitmproxy``
