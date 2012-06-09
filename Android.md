@@ -39,4 +39,4 @@ on PC
 
 Wireshark filter:
 
-``ip host 192.168.0.101``
+``ip host 192.168.0.101 and not port 2222``
