@@ -36,3 +36,7 @@ route add default gw 192.168.0.103
 on PC
 
 ``sudo sysctl -w net.ipv4.ip_forward=1``
+
+Wireshark filter:
+
+``ip host 192.168.0.101``
