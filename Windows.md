@@ -1,5 +1,7 @@
 ## USB Install
 
+### From windows
+
     diskpart
     select disk 1
     clean
@@ -13,6 +15,12 @@
 
 
 Read more: Install Windows Vista from Bootable USB Flash Memory Drive http://www.techmixer.com/install-windows-vista-from-bootable-usb-flash-memory-drive/#ixzz1kUwuDacL
+
+### From Linux
+
+http://www.webupd8.org/2010/10/create-bootable-windows-7-usb-drive.html
+
+``sudo apt-get install ntfs-3g gparted unetbootin``
 
 
 ## Environment
