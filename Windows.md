@@ -22,6 +22,13 @@ http://www.webupd8.org/2010/10/create-bootable-windows-7-usb-drive.html
 
 ``sudo apt-get install ntfs-3g gparted unetbootin``
 
+``
+sudo fdisk /dev/sdb
+sudo mkfs.ntfs -f /dev/sdb1
+sudo lilo -M /dev/sdb mbr
+mount -o loop win7.iso /mnt/iso
+mount /dev/sdb1 /mnt/usb
+``
 
 ## Environment
 
