@@ -6,5 +6,5 @@
 
 ## AWK
 
-``NR % 3 == 0 {print ""} 1`` Insert blank line every N line
-``{printf "%s ", $0}`` Replace newlines with space
+* ``NR % 3 == 0 {print ""} 1`` Insert blank line every N line
+* ``{printf "%s ", $0}`` Replace newlines with space
