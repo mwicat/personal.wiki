@@ -1,0 +1,1 @@
+``/^$/d`` Remove blank lines
