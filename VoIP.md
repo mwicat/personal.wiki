@@ -35,6 +35,8 @@ Convert to wav
 
 ### Convert anything to mulaw
 
+``sox mp3/dwa.mp3 -r 8000 -c 1 -b 8 -t al alaw/dwa.alaw``
+
 ``sox something.wav something.raw -t ul channels 1 rate 64k``
 
 ``ffmpeg -i something.wav -ar 8000 -ac 1 -ab 64000 -f mulaw something.raw``
