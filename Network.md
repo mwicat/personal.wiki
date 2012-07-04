@@ -105,3 +105,17 @@ connect to proxy port 8080
 ## Block forwarding on destination port
 
 ``sudo iptables -A FORWARD -p tcp -m tcp -i wlan0 --dport 2121 -j REJECT``
+
+## VLAN
+
+``sudo apt-get install vlan``
+
+```
+sudo modprobe 8021q
+sudo vconfig add eth1 19
+sudo dhclient -d eth1.19
+```
+
+``sudo vconfig rem eth1.19``
+
+``sudo route del -net 0.0.0.0 dev eth1.19``
