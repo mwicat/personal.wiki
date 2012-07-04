@@ -108,7 +108,11 @@ connect to proxy port 8080
 
 ## VLAN
 
+Install
+
 ``sudo apt-get install vlan``
+
+Add vlan 19 tagging for eth1
 
 ```
 sudo modprobe 8021q
@@ -116,6 +120,10 @@ sudo vconfig add eth1 19
 sudo dhclient -d eth1.19
 ```
 
+Remove vlan 19 tagging for eth1
+
 ``sudo vconfig rem eth1.19``
+
+Remove unnecessary route added by dhclient
 
 ``sudo route del -net 0.0.0.0 dev eth1.19``
