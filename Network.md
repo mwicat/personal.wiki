@@ -10,11 +10,13 @@ http://freecode.com/projects/force_bind
 
 ## tftpd
 
-## dnsmasq
+## DHCP
 
 ### Show DHCP leases
 
 ``cat /var/lib/misc/dnsmasq.leases``
+
+``cat /var/lib/dhcp/dhcpd.leases``
 
 ### Log file
 
