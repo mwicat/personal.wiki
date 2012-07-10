@@ -73,5 +73,7 @@ Play
 
 ### Stream sound to phone
 
-gst-launch audiotestsrc ! audioconvert ! audioresample ! mulawenc ! rtppcmupay max-ptime=20000000 ! udpsink host=10.19.0.77 port=6788
+``gst-launch audiotestsrc ! audioconvert ! audioresample ! mulawenc ! rtppcmupay max-ptime=20000000 ! udpsink host=10.19.0.77 port=6788``
+
+``gst-launch filesrc location=bozenka.mp3 ! mad ! audioconvert ! audioresample ! mulawenc ! rtppcmupay max-ptime=20000000 ! udpsink host=10.19.0.77 port=6788``
 
