@@ -64,3 +64,14 @@ Play
 ### Port range
 
 16384-32767
+
+## GStreamer
+
+### Get pipe properties
+
+``gst-inspect rtppcmupay``
+
+### Stream sound to phone
+
+gst-launch audiotestsrc ! audioconvert ! audioresample ! mulawenc ! rtppcmupay max-ptime=20000000 ! udpsink host=10.19.0.77 port=6788
+
