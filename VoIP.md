@@ -85,4 +85,13 @@ http://gstreamer.freedesktop.org/data/doc/gstreamer/head/gst-plugins-good-plugin
 
 ### Stream sound to multiple phones
 
-``gst-launch filesrc location=bozenka.ulaw ! rtppcmupay max-ptime=20000000 pt=0 ! tee name=tee ! udpsink host=10.19.0.77 port=6788 tee. ! queue ! udpsink host=10.19.0.70 port=6788``
+``gst-launch filesrc location=bozenka.ulaw ! rtppcmupay max-ptime=20000000 pt=0 ! tee name=tee ! udpsink 
+host=10.19.0.77 port=6788 tee. ! queue ! udpsink host=10.19.0.70 port=6788``
+
+### Stream flv to mp3
+
+``sudo apt-get install gstreamer0.10-plugins-ugly-multiverse``
+
+``gst-launch souphttpsrc location="http://o-o.preferred.dialog-waw1.v12.lscache4.c.youtube.com/videoplayback?upn=e88svMx5I3o&sparams=algorithm%2Cburst%2Ccp%2Cfactor%2Cid%2Cip%2Cipbits%2Citag%2Csource%2Cupn%2Cexpire&fexp=900147%2C907217%2C907335%2C921602%2C919306%2C922600%2C919316%2C920704%2C924500%2C924700%2C913542%2C919324%2C920706%2C907344%2C912706%2C902518&mt=1341930977&ms=au&algorithm=throttle-factor&itag=35&ip=78.0.0.0&burst=40&sver=3&signature=983BEC5EE13EF007E69AA6193119969409C86163.D8C0E35B268EB5E7B4744619E52CDAB6567DE277&source=youtube&expire=1341953626&key=yt1&ipbits=8&factor=1.25&cp=U0hTRllQUV9HUENOM19RSlVHOmVYaFEzUkJaaHVt&id=1871d2568893c118" ! decodebin ! audioconvert ! lamemp3enc ! filesink location=file.mp3``
+
+``gst-launch souphttpsrc location="http://o-o.preferred.dialog-waw1.v12.lscache4.c.youtube.com/videoplayback?upn=e88svMx5I3o&sparams=algorithm%2Cburst%2Ccp%2Cfactor%2Cid%2Cip%2Cipbits%2Citag%2Csource%2Cupn%2Cexpire&fexp=900147%2C907217%2C907335%2C921602%2C919306%2C922600%2C919316%2C920704%2C924500%2C924700%2C913542%2C919324%2C920706%2C907344%2C912706%2C902518&mt=1341930977&ms=au&algorithm=throttle-factor&itag=35&ip=78.0.0.0&burst=40&sver=3&signature=983BEC5EE13EF007E69AA6193119969409C86163.D8C0E35B268EB5E7B4744619E52CDAB6567DE277&source=youtube&expire=1341953626&key=yt1&ipbits=8&factor=1.25&cp=U0hTRllQUV9HUENOM19RSlVHOmVYaFEzUkJaaHVt&id=1871d2568893c118" ! decodebin ! audioconvert ! alsasink``
