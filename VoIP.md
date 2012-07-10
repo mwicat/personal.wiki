@@ -43,6 +43,8 @@ Convert to wav
 
 ``ffmpeg -i ans.wav -ar 8000 -ac 1 -ab 64000 -acodec pcm_mulaw ans_raw.wav``
 
+``gst-launch filesrc location=file.mp3 ! decodebin2 ! audioconvert ! audioresample ! mulawenc ! audio/x-mulaw,rate=8000,channels=1 ! filesink location=file.raw``
+
 Play
 
 ``vlc -vvv tetris.wav --sout '#rtp{dst=192.168.0.2,port-audio=24590}'``
