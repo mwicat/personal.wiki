@@ -77,5 +77,7 @@ Play
 
 ``gst-launch filesrc location=bozenka.mp3 ! mad ! audioconvert ! audioresample ! mulawenc ! rtppcmupay max-ptime=20000000 ! udpsink host=10.19.0.77 port=6788``
 
+``gst-launch filesrc location=test.ulaw ! rtppcmupay max-ptime=20000000 pt=0 ! udpsink host=10.19.0.77 port=6788``
+
 http://gstreamer.freedesktop.org/data/doc/gstreamer/head/gst-plugins-good-plugins/html/gst-plugins-good-plugins-plugin-rtp.html
 
