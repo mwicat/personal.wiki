@@ -83,3 +83,6 @@ Play
 
 http://gstreamer.freedesktop.org/data/doc/gstreamer/head/gst-plugins-good-plugins/html/gst-plugins-good-plugins-plugin-rtp.html
 
+### Stream sound to multiple phones
+
+``gst-launch filesrc location=bozenka.ulaw ! rtppcmupay max-ptime=20000000 pt=0 ! tee name=tee ! udpsink host=10.19.0.77 port=6788 tee. ! queue ! udpsink host=10.19.0.70 port=6788``
