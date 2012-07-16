@@ -129,3 +129,37 @@ Remove vlan 19 tagging for eth1
 Remove unnecessary route added by dhclient
 
 ``sudo route del -net 0.0.0.0 dev eth1.19``
+
+## LDAP
+
+Download DEB file from http://directory.apache.org/apacheds/2.0/download/download-linux-deb.html
+
+sudo apt-get install ldap-utils
+ldapadd -f test/test.ldif -x -h 127.0.0.1 -p 10389
+
+sudo apt-get install python-ldaptor
+python /usr/share/pyshared/ldaptor/protocols/ldap/ldapserver.py < test.ldif
+
+test.ldif:
+
+```
+dn: dc=example,dc=com
+dc: example
+description: My wonderful company as much text as you want to place 
+objectClass: dcObject
+objectClass: organization
+o: Example, Inc.
+
+dn: ou=people, dc=example,dc=com
+ou: people
+description: All people in organisation
+objectclass: organizationalunit
+
+dn: cn=Robert Smith,ou=people,dc=example,dc=com
+objectclass: inetOrgPerson
+cn: Robert Smith
+givenName: Robert
+sn: Smith
+telephoneNumber: 1234
+ou: Sales
+```
