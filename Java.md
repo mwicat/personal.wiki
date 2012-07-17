@@ -2,6 +2,11 @@
 
 ``find . -name '*.class' -execdir jad -s .java {} \;``
 
+## Debug
+
+Listen: -Xdebug -Xrunjdwp:transport= dt_socket,address=1044,server=y,suspend=n
+Attach: -Xdebug -Xrunjdwp:transport= dt_socket,address=1044,server=n
+
 ## Netx
 
 java -Xbootclasspath/a:/usr/share/icedtea-web/netx.jar -Xms8m -classpath /usr/lib/jvm/java-6-openjdk/jre/lib/rt.jar -Dicedtea-web.bin.name=javaws -Dicedtea-web.bin.location=/usr/bin/javaws net.sourceforge.jnlp.runtime.Boot http://j-ftp.sourceforge.net/jftp.jnlp
