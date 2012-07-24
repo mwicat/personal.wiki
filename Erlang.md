@@ -33,12 +33,22 @@ For R14B02:
 
 For R14B04:
 
-``./kerl build R14B04 r14b04``
-mkdir ~/erl; cd ~/erl; kerl install r14b04 r14b04
+```
+./kerl build R14B04 r14b04``
+mkdir ~/erl
+cd ~/erl
+kerl install r14b04 r14b04
+```
 
-Activate R14B04:
+### Activate R14B04:
 
 ``. /home/mwicat/erl/r14b04/activate``
+
+## Installing modules in global mode
+
+Get library dir with code:lib_dir()
+
+``rsync -avz ebin/ LIB_DIR/mymodule-0.1/``
 
 ## Mnesia
 
