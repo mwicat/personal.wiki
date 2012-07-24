@@ -9,7 +9,7 @@ code:load_abs(os:getenv("HOME") ++ "/erl/user_default").
 
 ## Debian build deps
 
-build-essential wx-common wx2.8-headers libwxgtk2.8-dev unixodbc-dev libncurses-dev fop freeglut3-dev flex bison perl5 libsctp-dev libcrypto-dev libssl-dev
+``sudo apt-get install build-essential wx-common wx2.8-headers libwxgtk2.8-dev unixodbc-dev libncurses-dev fop freeglut3-dev flex bison perl5 libsctp-dev libcrypto-dev libssl-dev``
 
 ## From source
 
