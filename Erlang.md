@@ -25,7 +25,6 @@ chmod a+x rebar
 ```
 cd ~/src
 git clone https://github.com/spawngrid/kerl.git
-git clone https://github.com/agner/agner.git
 ```
 
 ```
@@ -47,9 +46,18 @@ cd ~/erl
 kerl install r14b04 r14b04
 ```
 
+### Installing agner
+
+Agner included in erlang r14b04 is broken, better check out from git but release - not HEAD
+
+```
+git clone https://github.com/agner/agner.git
+git checkout v0.4.17
+```
+
 ### Activate R14B04:
 
-``. /home/mwicat/erl/r14b04/activate``
+``. ~/erl/r14b04/activate``
 
 ## Installing modules in global mode
 
