@@ -17,11 +17,13 @@ Install libssl-dev or else loading module crypto will fail!
 ## From source
 
 ```
+cd ~/bin
 wget https://github.com/downloads/basho/rebar/rebar
 chmod a+x rebar
 ```
 
 ```
+cd ~/src
 git clone https://github.com/spawngrid/kerl.git
 git clone https://github.com/agner/agner.git
 ```
@@ -37,7 +39,9 @@ For R14B02:
 For R14B04:
 
 ```
-./kerl build R14B04 r14b04``
+cd kerl
+cp kerl ~/bin
+kerl build R14B04 r14b04
 mkdir ~/erl
 cd ~/erl
 kerl install r14b04 r14b04
