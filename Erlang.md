@@ -53,6 +53,10 @@ Get library dir with code:lib_dir()
 
 ``rsync -avz ebin/ LIB_DIR/mymodule-0.1/``
 
+eg.
+
+``rsync -avz ebin/ ~/erl/r14b04-mwicat/lib/mymodule-0.1/``
+
 ## Mnesia
 
 ### Open DB
