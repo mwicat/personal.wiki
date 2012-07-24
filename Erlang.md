@@ -13,22 +13,32 @@ build-essential wx-common wx2.8-headers libwxgtk2.8-dev unixodbc-dev libncurses-
 
 ## From source
 
+```
 wget https://github.com/downloads/basho/rebar/rebar
 chmod a+x rebar
+```
 
+```
 git clone https://github.com/spawngrid/kerl.git
 git clone https://github.com/agner/agner.git
+```
 
+```
 sudo apt-get build-dep erlang
+```
 
-build-essential wx-common wx2.8-headers libwxgtk2.8-dev unixodbc-dev libncurses-dev fop freeglut3-dev flex bison perl5 libsctp-dev libcrypto-dev libssl-dev
+For R14B02:
 
-KERL_CONFIGURE_OPTIONS="—enable-dynamic-ssl-lib" ./kerl build R14B02 r14b02
+``KERL_CONFIGURE_OPTIONS="—enable-dynamic-ssl-lib" ./kerl build R14B02 r14b02``
 
-./kerl build R14B04 r14b04
+For R14B04:
+
+``./kerl build R14B04 r14b04``
 mkdir ~/erl; cd ~/erl; kerl install r14b04 r14b04
 
-. /home/mwicat/erl/r14b04/activate
+Activate R14B04:
+
+``. /home/mwicat/erl/r14b04/activate``
 
 ## Mnesia
 
