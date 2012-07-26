@@ -4,8 +4,8 @@
 
 ## Debug
 
-Listen: -Xdebug -Xrunjdwp:transport= dt_socket,address=1044,server=y,suspend=n
-Attach: -Xdebug -Xrunjdwp:transport= dt_socket,address=1044,server=n
+* Listen: ``-Xdebug -Xrunjdwp:transport= dt_socket,address=1044,server=y,suspend=n``
+* Attach: ``-Xdebug -Xrunjdwp:transport= dt_socket,address=1044,server=n``
 
 ## Netx
 
