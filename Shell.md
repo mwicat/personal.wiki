@@ -41,6 +41,13 @@ split one file into many smaller chunks
 
 ## Sending SMS
 
+.smsrc:
+
+```
+username=john
+password=smith
+```
+
 ```
 cd ~/src
 svn checkout http://skrypty-sms.googlecode.com/svn/trunk/ skrypty-sms-read-only
