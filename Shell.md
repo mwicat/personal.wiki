@@ -57,6 +57,10 @@ wget -O ~/bin/send_sms.sh https://gist.github.com/raw/2337010/b989addb9bcfa9c3f5
 chmod +x ~/bin/send_sms.sh
 ```
 
+Usage:
+
+``echo czesc tu marek | ~/bin/send_sms.sh 345345354345``
+
 ## Midnight commander
 
 ''C-\'' directory hotlist
