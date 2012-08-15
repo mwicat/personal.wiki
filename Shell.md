@@ -42,6 +42,7 @@ split one file into many smaller chunks
 ## Sending SMS
 
 .smsrc:
+Your auth data to https://www1.plus.pl/sso/konto/edycja/:
 
 ```
 username=john
