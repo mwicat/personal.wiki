@@ -1,7 +1,7 @@
-C
-Algorithms and data structures
+!! Compare directories
 
-http://c-algorithms.sourceforge.net/ — C Algorithms, good implementations of common data structures
+``kdiff3 dir_a dir_b``
+
 Java
 Working with arrays
 
