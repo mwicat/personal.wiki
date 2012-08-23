@@ -1,4 +1,4 @@
-!! Compare directories
+## Compare directories
 
 ``kdiff3 dir_a dir_b``
 
