@@ -8,3 +8,11 @@
 * Thunderbird
 * Terminal
 * Firefox
+
+
+# Thunderbird
+
+* MinimizeToTray
+* FireTray
+
+``empathy -h``
