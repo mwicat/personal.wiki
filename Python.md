@@ -14,3 +14,17 @@ on windows - http://www.voidspace.org.uk/python/modules.shtml#pycrypto
 ### Arguments parsing
 
 argh
+
+### Debian package installation
+
+```
+sudo apt-get install python-stdeb
+sudo pypi-install my_package
+```
+
+### Profiling
+
+```
+python -m cProfile -o profile_data.pyprof sql_distribution.py
+pyprof2calltree -i profile_data.pyprof -k
+```
