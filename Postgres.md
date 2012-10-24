@@ -1,6 +1,6 @@
 ## Change default schema
 
-``''SET search_path = new_schema;``
+``SET search_path = new_schema;``
 
 ## Get function source
 
