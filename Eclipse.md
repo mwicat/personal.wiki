@@ -1,3 +1,7 @@
+## Colors in console
+
+``http://www.mihai-nita.net/eclipse``
+
 ## Useful packages
 
 ```
