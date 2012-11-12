@@ -34,3 +34,11 @@ pyprof2calltree -i profile_data.pyprof -k
 tornado.ioloop.IOLoop.instance().add_timeout(time.time() + 2, handler)
 
 ### Python memory profiling
+
+[Heapy tutorial](http://www.smira.ru/wp-content/uploads/2011/08/heapy.html)
+
+```
+from guppy import hpy; h=hpy()
+h.heap()
+h.byrcs
+```
