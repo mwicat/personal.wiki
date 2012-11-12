@@ -31,7 +31,7 @@ pyprof2calltree -i profile_data.pyprof -k
 
 ### Tornado timeout
 
-tornado.ioloop.IOLoop.instance().add_timeout(time.time() + 2, handler)
+```tornado.ioloop.IOLoop.instance().add_timeout(time.time() + 2, handler)```
 
 ### Python memory profiling
 
