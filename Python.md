@@ -28,3 +28,9 @@ sudo pypi-install my_package
 python -m cProfile -o profile_data.pyprof sql_distribution.py
 pyprof2calltree -i profile_data.pyprof -k
 ```
+
+### Tornado timeout
+
+tornado.ioloop.IOLoop.instance().add_timeout(time.time() + 2, handler)
+
+### Python memory profiling
