@@ -22,6 +22,10 @@ sudo apt-get install python-stdeb
 sudo pypi-install my_package
 ```
 
+### IPython
+
+``from IPython import embed; embed()``
+
 ### Profiling
 
 ```
@@ -41,4 +45,21 @@ pyprof2calltree -i profile_data.pyprof -k
 from guppy import hpy; h=hpy()
 h.heap()
 h.byrcs
+```
+
+### Torando profiling
+
+```
+import time
+from tornado.ioloop import IOLoop
+
+from guppy import hpy; h=hpy()
+
+def stop_handler():
+    print 'stopping tornado'
+    IOLoop.instance().stop()
+    h.heap()
+    from IPython import embed; embed()
+
+IOLoop.instance().add_timeout(time.time() + 5, stop_handler)
 ```
