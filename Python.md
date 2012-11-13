@@ -58,7 +58,9 @@ from guppy import hpy; h=hpy()
 def stop_handler():
     print 'stopping tornado'
     IOLoop.instance().stop()
+    print 'snapshot'
     h.heap()
+    print 'starting ipython'
     from IPython import embed; embed()
 
 IOLoop.instance().add_timeout(time.time() + 5, stop_handler)
