@@ -26,7 +26,7 @@ sudo pypi-install my_package
 
 ``from IPython import embed; embed()``
 
-### Profiling
+### CPU Profiling
 
 ```
 python -m cProfile -o profile_data.pyprof sql_distribution.py
@@ -37,9 +37,10 @@ pyprof2calltree -i profile_data.pyprof -k
 
 ``tornado.ioloop.IOLoop.instance().add_timeout(time.time() + 2, handler)``
 
-### Python memory profiling
+### Memory profiling
 
 [Heapy tutorial](http://www.smira.ru/wp-content/uploads/2011/08/heapy.html)
+[Hunting memleaks](http://mg.pov.lt/blog/hunting-python-memleaks)
 
 ```
 from guppy import hpy; h=hpy()
