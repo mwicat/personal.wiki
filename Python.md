@@ -39,8 +39,9 @@ pyprof2calltree -i profile_data.pyprof -k
 
 ### Memory profiling
 
-[Heapy tutorial](http://www.smira.ru/wp-content/uploads/2011/08/heapy.html)
-[Hunting memleaks](http://mg.pov.lt/blog/hunting-python-memleaks)
+* [Heapy tutorial](http://www.smira.ru/wp-content/uploads/2011/08/heapy.html)
+* [Hunting memleaks](http://mg.pov.lt/blog/hunting-python-memleaks)
+* [Dowser](http://www.aminus.net/wiki/Dowser)
 
 ```
 from guppy import hpy; h=hpy()
