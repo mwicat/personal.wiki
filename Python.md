@@ -50,18 +50,13 @@ h.byrcs
 ### Torando profiling
 
 ```
-import time
-from tornado.ioloop import IOLoop
-
-from guppy import hpy; h=hpy()
+from guppy import hpy; hp=hpy()
 
 def stop_handler():
     print 'stopping tornado'
     IOLoop.instance().stop()
     print 'snapshot'
-    h.heap()
+    h = hp.heap()
     print 'starting ipython'
     from IPython import embed; embed()
-
-IOLoop.instance().add_timeout(time.time() + 5, stop_handler)
 ```
