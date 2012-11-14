@@ -1,3 +1,16 @@
+## Date in filename
+
+``echo "filename_$(date +%d%m%y%H%M)"``
+
+## Robust scripts
+
+http://www.davidpashley.com/articles/writing-robust-shell-scripts.html
+
+```bash
+set nounset
+set errexit
+```
+
 ## Share history
 
 ```
