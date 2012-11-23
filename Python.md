@@ -62,3 +62,10 @@ def stop_handler():
     print 'starting ipython'
     from IPython import embed; embed()
 ```
+
+### Fabric
+
+```
+import paramiko
+paramiko.util.log_to_file('ssh.log')
+```
