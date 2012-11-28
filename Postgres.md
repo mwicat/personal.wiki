@@ -8,4 +8,8 @@
 
 ## Move data between dbs
 
-``copy (select * from adnetsys.tevent_type limit 1) to stdout;``
+source:
+``copy (select * from tbl limit 1) to stdout;``
+
+dest:
+``copy tbl from stdin;``
