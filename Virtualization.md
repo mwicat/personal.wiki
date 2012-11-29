@@ -1,3 +1,9 @@
+## VServer
+
+``sudo apt-get install debian-archive-keyring``
+
+``sudo vserver maszynka build -m debootstrap -n maszynka --hostname maszynka --force --context 3 --interface dummy0:10.255.255.3/32 -- -d squeeze -m "http://ftp.pl.debian.org/debian" -- --arch amd64``
+
 ## Mount VDI
 
 ``sudo apt-get install qemu-kvm``
