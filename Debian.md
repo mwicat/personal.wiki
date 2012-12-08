@@ -23,3 +23,16 @@ Further libraries
 ## List of installed packages
 
 awk '$3 == "install" { print $4}' < dpkg.log > packages.lst
+
+## Proxy for apt
+
+```
+sudo apt-get install apt-cacher
+ln /var/cache/apt/archives/* /var/cache/apt-cacher/import
+/usr/share/apt-cacher/apt-cacher-import.pl
+```
+
+Change apt mirror from:
+http://ftp.pl.debian.org/debian
+to:
+http://YOUR_PROXY:3142/ftp.pl.debian.org/debian
