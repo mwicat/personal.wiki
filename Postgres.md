@@ -40,7 +40,8 @@ http://www.thegeekstuff.com/2009/05/15-advanced-postgresql-commands-with-example
 * http://www.postgresql.org/docs/current/interactive/populate.html
 * http://www.depesz.com/2007/07/05/how-to-insert-data-to-database-as-fast-as-possible/
 
-Change configuration:
+* Use binary format - architecture and postgresql versions must match
+* Change configuration:
 
 ```
 wal_level = minimal
@@ -51,6 +52,5 @@ maintenance_work_mem = 1GB
 checkpoint_segments = 1000
 ```
 
-Drop Indexes: ``DROP INDEX myidx``
-
-After import: ``ANALYZE``
+* Drop Indexes: ``DROP INDEX myidx``
+* After import: ``ANALYZE``
