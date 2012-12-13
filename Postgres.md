@@ -18,4 +18,8 @@ dest:
 
 ``SELECT datname,procpid,current_query FROM pg_stat_activity;``
 
+## No folding
+
+``PAGER='less -S -F' psql``
+
 http://www.thegeekstuff.com/2009/05/15-advanced-postgresql-commands-with-examples/
