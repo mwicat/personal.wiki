@@ -27,3 +27,5 @@ http://www.thegeekstuff.com/2009/05/15-advanced-postgresql-commands-with-example
 ## Sizes
 
 ``SELECT pg_size_pretty(pg_relation_size('ranking.tsummary'));``
+
+``pg_size_pretty(pg_total_relation_size('ranking.tsummary'));``
