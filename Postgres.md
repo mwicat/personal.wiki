@@ -6,6 +6,10 @@
 
 ``select proname, prosrc from pg_proc where proname='myproc';``
 
+## Show config option
+
+``SHOW option``
+
 ## Move data between dbs
 
 source:
