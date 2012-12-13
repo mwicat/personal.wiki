@@ -41,6 +41,7 @@ http://www.thegeekstuff.com/2009/05/15-advanced-postgresql-commands-with-example
 * http://www.depesz.com/2007/07/05/how-to-insert-data-to-database-as-fast-as-possible/
 
 * Pass ``-1`` to psql for single transaction
+* Use truncate together with copy within transaction
 * Use binary format - architecture and postgresql versions must match
 * Change configuration:
 
