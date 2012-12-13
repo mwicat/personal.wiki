@@ -14,4 +14,8 @@ source:
 dest:
 ``copy tbl from stdin;``
 
+## Current activity
+
+``SELECT datname,procpid,current_query FROM pg_stat_activity;``
+
 http://www.thegeekstuff.com/2009/05/15-advanced-postgresql-commands-with-examples/
