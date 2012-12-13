@@ -36,7 +36,7 @@ http://www.thegeekstuff.com/2009/05/15-advanced-postgresql-commands-with-example
 
 ## Tuning up DB import
 
-Maybe use pg_bulkload
+Maybe use pg_bulkload?
 
 * http://stackoverflow.com/questions/12206600/how-to-speed-up-insertion-performance-in-postgresql/12207237#12207237
 * http://www.postgresql.org/docs/current/interactive/populate.html
@@ -58,5 +58,7 @@ maintenance_work_mem = 1GB
 checkpoint_segments = 1000
 ```
 
+* Disable triggers: ``ALTER TABLE tblname DISABLE TRIGGER USER``
 * Drop Indexes: ``DROP INDEX myidx``
 * After import: ``ANALYZE``
+
