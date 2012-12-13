@@ -23,3 +23,7 @@ dest:
 ``PAGER='less -S -F' psql``
 
 http://www.thegeekstuff.com/2009/05/15-advanced-postgresql-commands-with-examples/
+
+## Sizes
+
+``SELECT pg_size_pretty(pg_relation_size('ranking.tsummary'));``
