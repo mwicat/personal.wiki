@@ -36,8 +36,8 @@ http://www.thegeekstuff.com/2009/05/15-advanced-postgresql-commands-with-example
 
 ## Tuning up DB import
 
-http://stackoverflow.com/questions/12206600/how-to-speed-up-insertion-performance-in-postgresql/12207237#12207237
-http://www.postgresql.org/docs/current/interactive/populate.html
-http://www.depesz.com/2007/07/05/how-to-insert-data-to-database-as-fast-as-possible/
+* http://stackoverflow.com/questions/12206600/how-to-speed-up-insertion-performance-in-postgresql/12207237#12207237
+* http://www.postgresql.org/docs/current/interactive/populate.html
+* http://www.depesz.com/2007/07/05/how-to-insert-data-to-database-as-fast-as-possible/
 
 
