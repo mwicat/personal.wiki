@@ -40,4 +40,17 @@ http://www.thegeekstuff.com/2009/05/15-advanced-postgresql-commands-with-example
 * http://www.postgresql.org/docs/current/interactive/populate.html
 * http://www.depesz.com/2007/07/05/how-to-insert-data-to-database-as-fast-as-possible/
 
+Change configuration:
 
+```
+wal_level = minimal
+archive_mode = off
+max_wal_senders = 0
+
+maintenance_work_mem = 1GB
+checkpoint_segments = 1000
+```
+
+Drop Indexes: ``DROP INDEX myidx``
+
+After import: ``ANALYZE``
