@@ -77,3 +77,6 @@ checkpoint_segments = 1000
 * Drop Indexes: ``DROP INDEX myidx``
 * After import: ``ANALYZE``
 
+## Replication
+
+* http://blog.3dtin.com/2012/07/26/postgresql-replication-and-hot-standby-in-practic/
