@@ -80,3 +80,8 @@ checkpoint_segments = 1000
 ## Replication
 
 * http://blog.3dtin.com/2012/07/26/postgresql-replication-and-hot-standby-in-practic/
+
+## Reload config
+
+``SELECT pg_reload_conf();``
+``pg_ctl reload -D data_dir/``
