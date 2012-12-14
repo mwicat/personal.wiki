@@ -1,3 +1,10 @@
+## Testing
+
+16B * 1000000 = 16MB
+
+``create table test as select '0123456789ABCDE' from generate_series(1,1000000);``
+
+
 ## Change default schema
 
 ``SET search_path to new_schema;``
