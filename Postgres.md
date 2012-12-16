@@ -88,6 +88,7 @@ checkpoint_segments = 1000
 
 * http://blog.3dtin.com/2012/07/26/postgresql-replication-and-hot-standby-in-practic/
 * http://wiki.postgresql.org/wiki/Warm_Standby
+* http://wiki.postgresql.org/wiki/Binary_Replication_Tutorial#Warm_Standby
 
 ## Reload config
 
