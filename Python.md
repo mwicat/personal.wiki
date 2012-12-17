@@ -69,3 +69,22 @@ def stop_handler():
 import paramiko
 paramiko.util.log_to_file('ssh.log')
 ```
+
+### Print stack trace on signal
+
+```
+import code, traceback, signal, sys
+
+def debug(sig, frame):
+    """Interrupt running process, and provide a python prompt for
+    interactive debugging."""
+    d={'_frame':frame}         # Allow access to frame object.
+    d.update(frame.f_globals)  # Unless shadowed by global
+    d.update(frame.f_locals)
+
+    message  = "Signal recieved : entering python shell.\nTraceback:\n"
+    message += ''.join(traceback.format_stack(frame))
+    sys.exit(1)
+
+signal.signal(signal.SIGUSR1, debug)  # Register handler
+```
