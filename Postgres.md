@@ -94,3 +94,29 @@ checkpoint_segments = 1000
 
 ``SELECT pg_reload_conf();``
 ``pg_ctl reload -D data_dir/``
+
+## Show valid indices
+
+```
+select
+    t.relname as table_name,
+    i.relname as index_name
+from
+    pg_class t,
+    pg_class i,
+    pg_index ix,
+    pg_attribute a
+where
+    t.oid = ix.indrelid
+    and i.oid = ix.indexrelid
+    and ix.indisvalid
+    and a.attrelid = t.oid
+    and a.attnum = ANY(ix.indkey)
+    and t.relkind = 'r'
+    and t.relname like 'tsummary'
+group by
+    t.relname, i.relname
+order by
+    t.relname,
+    i.relname;
+```
