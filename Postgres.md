@@ -151,10 +151,7 @@ AND lq.procpid = pgl2.pid;
 
 ```sql
 begin work;
-
 lock table traffic in EXCLUSIVE mode;
-
 select pg_sleep(300);
-
 commit work;
 ```
