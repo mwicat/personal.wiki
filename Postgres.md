@@ -37,7 +37,7 @@ http://www.thegeekstuff.com/2009/05/15-advanced-postgresql-commands-with-example
 
 ## Locking
 
-```
+```sql
    select 
      pg_stat_activity.datname,pg_class.relname,pg_locks.transactionid, pg_locks.mode, pg_locks.granted,
      pg_stat_activity.usename,substr(pg_stat_activity.current_query,1,30), pg_stat_activity.query_start, 
@@ -97,7 +97,7 @@ checkpoint_segments = 1000
 
 ## Show valid indices
 
-```
+```sql
 select
     t.relname as table_name,
     i.relname as index_name
@@ -125,7 +125,7 @@ order by
 
 * http://pylab.blogspot.com/2007/04/determining-whos-blocking-who-in.html
 
-```
+```sql
 SELECT
 bl.procpid as blocked_pid,
 bl.usename as blocked_user,
