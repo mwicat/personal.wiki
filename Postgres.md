@@ -120,3 +120,41 @@ order by
     t.relname,
     i.relname;
 ```
+
+## Blocking queries
+
+* http://pylab.blogspot.com/2007/04/determining-whos-blocking-who-in.html
+
+```
+SELECT
+bl.procpid as blocked_pid,
+bl.usename as blocked_user,
+bl.current_query as blocked_query,
+bl.query_start as blocked_start,
+relname as blocked_on ,
+lq.procpid as blocking_pid,
+lq.usename as blocking_user,
+lq.current_query as blocking_query,
+lq.query_start as blocking_start,
+pgl2.mode as blocking_lock_type
+FROM pg_stat_activity bl, pg_locks pgl1,
+pg_stat_activity lq, pg_locks pgl2, pg_class
+WHERE bl.procpid = pgl1.pid
+AND not pgl1.granted
+AND pg_class.oid = pgl1.relation
+AND pgl2.relation = pgl1.relation
+AND pgl2.granted
+AND lq.procpid = pgl2.pid;
+```
+
+### Testing
+
+```sql
+begin work;
+
+lock table traffic in EXCLUSIVE mode;
+
+select pg_sleep(300);
+
+commit work;
+```
