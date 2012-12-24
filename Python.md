@@ -16,8 +16,8 @@ on windows - http://www.voidspace.org.uk/python/modules.shtml#pycrypto
 ```python
 from argh import *
 
-@command
-def another_echo(text='hi there'):
+@arg('text', default='hello world')
+def another_echo(text):
     print text
 
 parser = ArghParser()
