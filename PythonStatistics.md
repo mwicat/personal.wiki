@@ -1,3 +1,9 @@
+## Number frequency
+
+``df.x.value_counts()``
+
+## Bin frequency
+
 ```python
 df = pd.DataFrame([10, 20, 30, 91], columns=['x'])
 bins = np.arange(0, 101, 10)
