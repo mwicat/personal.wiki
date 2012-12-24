@@ -13,7 +13,19 @@ on windows - http://www.voidspace.org.uk/python/modules.shtml#pycrypto
 
 ### Arguments parsing
 
-argh
+```python
+from argh import *
+
+@command
+def another_echo(text='hi there'):
+    print text
+
+parser = ArghParser()
+parser.add_commands([echo, another_echo])
+
+if __name__ == '__main__':
+    parser.dispatch()
+```
 
 ### Debian package installation
 
