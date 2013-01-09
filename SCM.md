@@ -12,6 +12,12 @@ Selecting the Team > Show Annotations action on file selections will open the ed
 
 The look and feel of the blame annotation editor ruler can be configured from the Revisions sub-menu available from the ruler context-menu. 
 
+## Mercurial
+
+Search revs with keyword
+
+``hg log -k '#13238 ' | perl -nle '/^changeset:\s*(.*)/ && print $1'``
+
 ## GIT
 
 Create patch from single commit
