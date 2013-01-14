@@ -18,3 +18,8 @@ sudo ./wifite.py
 ``gedit /etc/modprobe.d/blacklist.conf``
 
 ``blacklist nouveau``
+
+```
+./devdriver_4.2_linux_64_295.41.run
+./cudatoolkit_4.2.9_linux_64_ubuntu10.04.run
+```
