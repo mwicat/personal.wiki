@@ -100,3 +100,7 @@ def debug(sig, frame):
 
 signal.signal(signal.SIGUSR1, debug)  # Register handler
 ```
+
+### To small /tmp
+
+``pip install --download-cache tmp -b tmp lxml``
