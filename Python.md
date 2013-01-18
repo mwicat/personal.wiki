@@ -136,3 +136,18 @@ C:
 ``instances = [obj for obj in gc.get_objects() if isinstance(obj, data.bcspell.BCspell)]``
 
 ``gc.get_referrers(instances[0])``
+
+## Reuse Twisted protocols
+
+```
+from twisted.protocols import basic
+from twisted.internet import protocol
+rec = basic.NetstringReceiver()
+
+from StringIO import StringIO
+s = StringIO()
+transport = protocol.FileWrapper(s)
+rec.makeConnection(transport)
+rec.sendString('marek')
+s.getvalue()
+```
