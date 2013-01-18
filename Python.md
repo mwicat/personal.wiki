@@ -134,3 +134,5 @@ C:
 ### Get all instances of a class
 
 ``instances = [obj for obj in gc.get_objects() if isinstance(obj, data.bcspell.BCspell)]``
+
+``gc.get_referrers(instances[0])``
