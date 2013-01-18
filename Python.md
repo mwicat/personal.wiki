@@ -111,21 +111,17 @@ pip install --download-cache tmp -b tmp lxml```
 
 ``sudo pip install rfoo``
 
-s:
 ```
 from rfoo.utils import rconsole
 rconsole.spawn_server()
 ```
 
-c:
 ``rconsole``
 
 ### Remote debugging
 
 ``sudo pip install winpdb``
 
-s:
 ``rpdb2 -s -d -r script.py``
 
-c:
 ``winpdb -olocalhost -a script.py``
