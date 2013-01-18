@@ -106,3 +106,26 @@ signal.signal(signal.SIGUSR1, debug)  # Register handler
 ```
 export TMPDIR=`pwd`/tmp
 pip install --download-cache tmp -b tmp lxml```
+
+### Remote console
+
+``sudo pip install rfoo``
+
+s:
+```
+from rfoo.utils import rconsole
+rconsole.spawn_server()
+```
+
+c:
+``rconsole``
+
+### Remote debugging
+
+``sudo pip install winpdb``
+
+s:
+``rpdb2 -s -d -r script.py``
+
+c:
+``winpdb -olocalhost -a script.py``
