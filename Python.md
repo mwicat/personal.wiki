@@ -130,3 +130,7 @@ S:
 
 C:
 ``winpdb -olocalhost -a script.py``
+
+### Get all instances of a class
+
+``instances = [obj for obj in gc.get_objects() if isinstance(obj, data.bcspell.BCspell)]``
