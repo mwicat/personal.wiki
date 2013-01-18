@@ -56,9 +56,9 @@ pyprof2calltree -i profile_data.pyprof -k
 * [Dowser](http://www.aminus.net/wiki/Dowser)
 
 ```
-from guppy import hpy; h=hpy()
-hp=h.heap()
-hp.byrcs
+from guppy import hpy; hp=hpy()
+h=hp.heap()
+h.byrcs
 ```
 
 ### Torando profiling
