@@ -57,8 +57,8 @@ pyprof2calltree -i profile_data.pyprof -k
 
 ```
 from guppy import hpy; h=hpy()
-h.heap()
-h.byrcs
+hp=h.heap()
+hp.byrcs
 ```
 
 ### Torando profiling
