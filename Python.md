@@ -101,27 +101,32 @@ def debug(sig, frame):
 signal.signal(signal.SIGUSR1, debug)  # Register handler
 ```
 
-### To small /tmp
+### Too small /tmp
 
 ```
 export TMPDIR=`pwd`/tmp
-pip install --download-cache tmp -b tmp lxml```
+pip install --download-cache tmp -b tmp lxml
+```
 
 ### Remote console
 
 ``sudo pip install rfoo``
 
+S:
 ```
 from rfoo.utils import rconsole
 rconsole.spawn_server()
 ```
 
+C:
 ``rconsole``
 
 ### Remote debugging
 
 ``sudo pip install winpdb``
 
+S:
 ``rpdb2 -s -d -r script.py``
 
+C:
 ``winpdb -olocalhost -a script.py``
