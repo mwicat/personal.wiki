@@ -163,3 +163,8 @@ sn: Smith
 telephoneNumber: 1234
 ou: Sales
 ```
+
+### Statsd emulation
+
+
+``ncat -ulp 8125 | stdbuf tr '|' $'\n'``
