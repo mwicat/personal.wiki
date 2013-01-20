@@ -104,8 +104,8 @@ signal.signal(signal.SIGUSR1, debug)  # Register handler
 ### Too small /tmp
 
 ```
-export TMPDIR=`pwd`/tmp
-pip install --download-cache tmp -b tmp lxml
+export TMPDIR=$HOME/tmp
+pip install --download-cache $HOME/tmp -b $HOME/tmp lxml
 ```
 
 ### Remote console
