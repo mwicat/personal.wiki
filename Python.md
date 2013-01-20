@@ -83,6 +83,20 @@ import paramiko
 paramiko.util.log_to_file('ssh.log')
 ```
 
+### Print object count on signal
+
+```
+import signal, gc
+
+def debug(sig, frame):
+    gc.collect()
+    count0, count1, count2 = gc.get_count()
+    count = count0 + count1 + count2
+    statsd.gauge('memory.object_count', count)
+
+signal.signal(signal.SIGUSR1, debug)  # Register handler
+```
+
 ### Print stack trace on signal
 
 ```
