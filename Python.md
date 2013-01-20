@@ -107,6 +107,8 @@ signal.signal(signal.SIGUSR1, debug)  # Register handler
 ```
 export TMPDIR=$HOME/tmp
 pip install --download-cache $HOME/tmp -b $HOME/tmp lxml
+
+alias pip-install='pip install --download-cache ~/tmp -b ~/tmp'
 ```
 
 ### Remote console
