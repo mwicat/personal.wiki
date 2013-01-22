@@ -87,3 +87,7 @@ http://www.opensourcery.com/blog/chad-granum/disable-ide-linux-install-newer-sat
 ### Dual monitor
 
 ``xrandr --auto --output LVDS --right-of HDMI-0``
+
+### Compression
+
+``pv -c 0.tch | 7za a dummy -mx=7 -si -tbzip2 -so | pv -c > shard.tar.bz2``
