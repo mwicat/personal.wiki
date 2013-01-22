@@ -168,3 +168,18 @@ rec.makeConnection(transport)
 rec.sendString('marek')
 s.getvalue()
 ```
+
+### Pyro
+
+``python -m Pyro4.naming``
+
+```
+import Pyro4, nltk
+Pyro4.Daemon.serveSimple({nltk.tokenize: 'tokenize'}, ns=True)
+```
+
+```
+import Pyro4
+tokenize=Pyro4.Proxy('PYRONAME:tokenize')
+tokenize.word_tokenize('fajnie, co nie?')
+```
