@@ -8,7 +8,6 @@ function read_sync(url) {
   req.open('GET', filename, false);   
   req.send(null);  
   if (req.status != 0) {
-    UnPlug2.log("Cannot open " + filename);
     throw "Cannot open " + filename;
   }
   var xmldoc = req.responseXML;
