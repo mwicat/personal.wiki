@@ -1,3 +1,7 @@
+## Reload without restart
+
+``pg_ctl reload -D /dane/postgres/data``
+
 ## Testing
 
 16B * 1000000 = 16MB
