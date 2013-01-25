@@ -14,3 +14,22 @@ function read_sync(url) {
   return xmldoc;
 }
 ```
+
+## Select box
+
+### GET
+
+```
+$('select[name=advertiser]').val()
+$('select[name=advertiser] option:selected')
+$('select[name=advertiser] option:selected').map(function() { return $(this).attr('value') })
+$('select[name=advertiser] option:not(:selected)').map(function() { return $(this).attr('value') })
+```
+
+### SET
+
+```
+$('select[name=advertiser] option').attr('selected','selected');
+$('select[name=advertiser] option').attr('selected', '');
+$('select[name=advertiser] option[value=1925]').attr('selected', '')
+```
