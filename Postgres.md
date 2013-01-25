@@ -1,3 +1,10 @@
+## Last vacuum / analyse
+
+``select relname, last_vacuum, last_analyze
+from pg_stat_all_tables
+where schemaname = 'public'
+``
+
 ## Reload without restart
 
 ``pg_ctl reload -D /dane/postgres/data``
