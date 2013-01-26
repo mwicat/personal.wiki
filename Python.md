@@ -147,7 +147,7 @@ C:
 ``import pdb; pdb.set_trace()``
 
 ### Remote debugging
-port: 4444
+port: 51000
 http://winpdb.org/docs/embedded-debugging/
 
 ``sudo pip install winpdb``
