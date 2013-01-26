@@ -1,3 +1,7 @@
+## Reload module list
+
+``import pkg_resouces; pkg_resources.get_distribution('winpdb2').activate()``
+
 ## Python 2.5 Compilation
 
 http://www.talino.org/tutorials/install-python-261-without-trashing-ubuntu/
