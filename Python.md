@@ -138,6 +138,10 @@ rconsole.spawn_server()
 C:
 ``rconsole``
 
+### Debugging
+
+``import pdb; pdb.set_trace()``
+
 ### Remote debugging
 
 http://winpdb.org/docs/embedded-debugging/
