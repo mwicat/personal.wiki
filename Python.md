@@ -197,3 +197,7 @@ import Pyro4
 tokenize=Pyro4.Proxy('PYRONAME:tokenize')
 tokenize.word_tokenize('fajnie, co nie?')
 ```
+
+### Run code in tornado thread
+
+``ioloop.IOLoop.instance.add_callback(f)``
