@@ -151,6 +151,10 @@ http://winpdb.org/docs/embedded-debugging/
 S:
 ``rpdb2 -s -d -r script.py``
 
+or
+
+``import rpdb2; rpdb2.start_embedded_debugger('haslo')``
+
 C:
 ``winpdb -olocalhost -a script.py``
 
