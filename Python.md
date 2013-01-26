@@ -140,6 +140,8 @@ C:
 
 ### Remote debugging
 
+http://winpdb.org/docs/embedded-debugging/
+
 ``sudo pip install winpdb``
 
 S:
