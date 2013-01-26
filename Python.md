@@ -185,6 +185,8 @@ s.getvalue()
 
 ### Pyro
 
+#### With nameserver
+
 ``python -m Pyro4.naming``
 
 ```
@@ -195,6 +197,19 @@ Pyro4.Daemon.serveSimple({nltk.tokenize: 'tokenize'}, ns=True)
 ```
 import Pyro4
 tokenize=Pyro4.Proxy('PYRONAME:tokenize')
+tokenize.word_tokenize('fajnie, co nie?')
+```
+
+#### Without nameserver
+
+```
+import Pyro4, nltk
+Pyro4.Daemon.serveSimple({nltk.tokenize: 'tokenize'}, ns=False, port=4433)
+```
+
+```
+import Pyro4
+tokenize=Pyro4.Proxy('PYRO:tokenize@localhost:4433')
 tokenize.word_tokenize('fajnie, co nie?')
 ```
 
