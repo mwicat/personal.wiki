@@ -201,3 +201,7 @@ tokenize.word_tokenize('fajnie, co nie?')
 ### Run code in tornado thread
 
 ``ioloop.IOLoop.instance.add_callback(f)``
+
+## Current traceback
+
+``import traceback; print ''.join(traceback.format_stack())``
