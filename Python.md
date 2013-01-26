@@ -153,7 +153,7 @@ S:
 
 or
 
-``import rpdb2; rpdb2.start_embedded_debugger('haslo')``
+``import rpdb2; rpdb2.start_embedded_debugger('haslo', fAllowRemote=True, timeout=60)``
 
 C:
 ``winpdb -olocalhost -a script.py``
