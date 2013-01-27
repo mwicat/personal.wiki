@@ -9,6 +9,8 @@ where schemaname = 'public'
 
 ``pg_ctl reload -D /dane/postgres/data``
 
+``pg_ctlcluster 9.0 main reload``
+
 ## Testing
 
 16B * 1000000 = 16MB
