@@ -4,7 +4,7 @@
 
 ``/home/mwiewiorski/opt/aptana/plugins/org.python.pydev_2.7.0.2012080220/pysrc/pydevd.py``
 
-``sudo cp /home/mwiewiorski/opt/aptana/plugins/org.python.pydev_2.7.0.2012080220/pysrc/pydevd.py /usr/local/lib/python2.7/dist-packages/``
+``export PYTHONPATH=/home/mwiewiorski/opt/aptana/plugins/org.python.pydev_2.7.0.2012080220/pysrc``
 
 ``import pydevd; pydevd.settrace()``
 
