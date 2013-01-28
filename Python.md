@@ -1,3 +1,13 @@
+## Remote pydev debugging
+
+``locate pydevd.py``
+
+``/home/mwiewiorski/opt/aptana/plugins/org.python.pydev_2.7.0.2012080220/pysrc/pydevd.py``
+
+``sudo cp /home/mwiewiorski/opt/aptana/plugins/org.python.pydev_2.7.0.2012080220/pysrc/pydevd.py /usr/local/lib/python2.7/dist-packages/``
+
+``import pydevd; pydevd.settrace()``
+
 ## Reload module list
 
 ``import pkg_resouces; pkg_resources.get_distribution('winpdb2').activate()``
