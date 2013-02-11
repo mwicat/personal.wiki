@@ -1,3 +1,16 @@
+## VirtualBox
+
+/etc/apt/sources.list
+
+```
+deb http://download.virtualbox.org/virtualbox/debian precise contrib
+```
+
+```
+wget -q http://download.virtualbox.org/virtualbox/debian/oracle_vbox.asc -O- | sudo apt-key add -
+```
+
+
 ## VServer
 
 ``sudo apt-get install debian-archive-keyring``
