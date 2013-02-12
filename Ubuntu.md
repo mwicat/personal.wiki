@@ -95,6 +95,5 @@ http://YOUR_PROXY:3142/ftp.pl.debian.org/debian
 ## Packages
 
 ```
-
-
+sudo apt-get install --no-remove -y keepass2 chromium-browser emacs mercurial git subversion cvs
 ```
