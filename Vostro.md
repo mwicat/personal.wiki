@@ -30,3 +30,8 @@ make && sudo make install && sudo modprobe alx
 ```
 
 ## Wifi
+
+```
+wget http://jas.gemnetworks.com/debian/pool/main/w/wireless-bcm43142/wireless-bcm43142-dkms_6.20.55.19-1_amd64.deb
+sudo dpkg -i wireless-bcm43142-dkms_6.20.55.19-1_amd64.deb
+```
