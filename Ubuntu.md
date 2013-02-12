@@ -52,3 +52,42 @@ http://www.mybinarylife.net/2011/07/ubuntu-1104-custom-ubiquity-installer.html
 debconf-set-selections /preseed.conf
 ubiquity --automatic -d --desktop --gtk-ui
 ```
+
+## Cross compiling for 64-bit
+
+libc6-amd64 - Standard library for 64-bit
+
+lib64stdc++6
+lib64gcc1
+
+These are for compilers
+
+gcc-multilib
+g++-multilib
+
+Further libraries
+
+-m64 - compiler option
+—host=x86_64-pc-linux-gnu - configure option
+-L /usr/lib64 - here are libraries for 64-bit
+
+## Extract DEB
+
+``ar vx filename.deb``
+
+## List of installed packages
+
+awk '$3 == "install" { print $4}' < dpkg.log > packages.lst
+
+## Proxy for apt
+
+```
+sudo apt-get install apt-cacher
+ln /var/cache/apt/archives/* /var/cache/apt-cacher/import
+/usr/share/apt-cacher/apt-cacher-import.pl
+```
+
+Change apt mirror from:
+http://ftp.pl.debian.org/debian
+to:
+http://YOUR_PROXY:3142/ftp.pl.debian.org/debian
