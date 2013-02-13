@@ -1,3 +1,7 @@
+## HTTP/HTTPS gateway
+
+``socat tcp-l:8080,reuseaddr,fork ssl:google.com:443,verify=0``
+
 ## Send UDP to multiple destinations
 
 [Samplicator](http://code.google.com/p/samplicator/)
