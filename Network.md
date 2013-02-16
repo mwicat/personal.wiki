@@ -82,7 +82,9 @@ server_type = 5
 server_port = 8989
 ```
 
-NAT Setup
+## NAT Setup
+
+``sudo apt-get install dnsmasq``
 
 ``sudo ip addr add 192.168.0.1/24 dev eth0``
 
