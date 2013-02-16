@@ -1,3 +1,7 @@
+## NAT Router
+
+
+
 ## HTTP/HTTPS gateway
 
 ``socat tcp-l:8080,reuseaddr,fork ssl:google.com:443,verify=0``
@@ -85,10 +89,14 @@ NAT Setup
 
 ``echo 1 > /proc/sys/net/ipv4/ip_forward``
 
+``echo net.ipv4.ip_forward=1 | sudo tee -a /etc/sysctl.conf``
+
 ```
-/sbin/iptables -t nat -A POSTROUTING -o eth0 -j MASQUERADE
-/sbin/iptables -A FORWARD -i eth0 -o eth1 -m state --state RELATED,ESTABLISHED -j ACCEPT
-/sbin/iptables -A FORWARD -i eth1 -o eth0 -j ACCEPT
+extif=eth0
+intif=eth1
+/sbin/iptables -t nat -A POSTROUTING -o $extif -j MASQUERADE
+/sbin/iptables -A FORWARD -i $extif -o $intif -m state --state RELATED,ESTABLISHED -j ACCEPT
+/sbin/iptables -A FORWARD -i $intif -o $extif -j ACCEPT
 ```
 
 ## Transparent proxy 
