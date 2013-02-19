@@ -184,3 +184,12 @@ ou: Sales
 
 
 ``ncat -ulp 8125 | stdbuf tr '|' $'\n'``
+
+GPRS
+
+```
+wget -o sakis3g.tar.gz 'https://docs.google.com/file/d/0Bw6OvlF_GlN9R01PNWtFdjFCVkU/edit?usp=sharing'
+tar zxf sakis3g.tar.gz
+chmod +x sakis3g
+sudo ./sakis3g --interactive
+```
