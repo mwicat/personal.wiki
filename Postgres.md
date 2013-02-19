@@ -50,6 +50,8 @@ http://www.thegeekstuff.com/2009/05/15-advanced-postgresql-commands-with-example
 
 ## Locking
 
+### Show what locks what
+
 ```sql
    select 
      pg_stat_activity.datname,pg_class.relname,pg_locks.transactionid, pg_locks.mode, pg_locks.granted,
@@ -62,6 +64,31 @@ http://www.thegeekstuff.com/2009/05/15-advanced-postgresql-commands-with-example
 
 * http://www.postgresql.org/docs/9.1/static/explicit-locking.html
 * http://wiki.postgresql.org/wiki/Lock_Monitoring
+
+## Show locks on a particular relation
+
+```sql
+SELECT
+relname as blocked_on,
+st.procpid as blocking_pid,
+st.usename as blocking_user,
+substr(st.current_query, 0, 50) as blocking_query,
+st.query_start as blocking_start,
+pgl.mode as blocking_lock_type
+
+FROM 
+pg_stat_activity st, 
+pg_locks pgl, 
+pg_class
+
+WHERE 
+pgl.mode = 'AccessExclusiveLock'
+AND st.procpid = pgl.pid
+AND relname = 'tevent_log'
+
+ORDER BY relname;
+```
+
 
 ## Sizes
 
