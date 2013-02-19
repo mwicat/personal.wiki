@@ -1,3 +1,7 @@
+## Quick install
+
+``sudo apt-get install linux-backports-modules-cw-3.6-quantal-generic firmware-addon-dell``
+
 ```
 $ lspci -nn
 00:00.0 Host bridge [0600]: Intel Corporation 3rd Gen Core processor DRAM Controller [8086:0154] (rev 09)
