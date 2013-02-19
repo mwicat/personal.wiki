@@ -101,6 +101,8 @@ intif=eth1
 /sbin/iptables -A FORWARD -i $intif -o $extif -j ACCEPT
 ```
 
+``sudo apt-get install iptables-persistent``
+
 ## Transparent proxy 
 
 ``sudo iptables -t nat -A PREROUTING -p tcp -m tcp -i wlan0 --dport 7777 -j REDIRECT --to-port 8888``
