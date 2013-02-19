@@ -65,7 +65,7 @@ http://www.thegeekstuff.com/2009/05/15-advanced-postgresql-commands-with-example
 * http://www.postgresql.org/docs/9.1/static/explicit-locking.html
 * http://wiki.postgresql.org/wiki/Lock_Monitoring
 
-## Show locks on a particular relation
+### Show locks on a particular relation
 
 ```sql
 SELECT
