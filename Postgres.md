@@ -96,6 +96,18 @@ ORDER BY relname;
 
 ``pg_size_pretty(pg_total_relation_size('ranking.tsummary'));``
 
+## Top 30 sizes
+
+```
+SELECT nspname || '.' || relname AS "relation",
+    pg_size_pretty(pg_relation_size(C.oid)) AS "size"
+  FROM pg_class C
+  LEFT JOIN pg_namespace N ON (N.oid = C.relnamespace)
+  WHERE nspname NOT IN ('pg_catalog', 'information_schema')
+  ORDER BY pg_relation_size(C.oid) DESC
+  LIMIT 30;
+```
+
 ## Tuning up DB import
 
 Maybe use pg_bulkload?
