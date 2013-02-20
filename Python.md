@@ -133,10 +133,9 @@ signal.signal(signal.SIGUSR1, debug)  # Register handler
 ### Too small /tmp
 
 ```
+mkdir -p $HOME/tmp
 export TMPDIR=$HOME/tmp
-pip install --download-cache $HOME/tmp -b $HOME/tmp lxml
-
-alias pip-install='pip install --download-cache ~/tmp -b ~/tmp'
+export PIP_DOWNLOAD_CACHE= $HOME/tmp
 ```
 
 ### Remote console
