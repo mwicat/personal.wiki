@@ -40,3 +40,11 @@ wget http://jas.gemnetworks.com/debian/pool/main/w/wireless-bcm43142/wireless-bc
 sudo dpkg -i wireless-bcm43142-dkms_6.20.55.19-1_amd64.deb
 sudo halt -r
 ```
+
+## GFX
+
+```
+sudo apt-add-repository ppa:ubuntu-x-swat/x-updates
+sudo apt-get update
+sudo apt-get install nvidia-current
+```
