@@ -135,7 +135,7 @@ signal.signal(signal.SIGUSR1, debug)  # Register handler
 ```
 mkdir -p $HOME/tmp
 export TMPDIR=$HOME/tmp
-export PIP_DOWNLOAD_CACHE= $HOME/tmp
+export PIP_DOWNLOAD_CACHE=$HOME/tmp
 ```
 
 ### Remote console
