@@ -1,3 +1,9 @@
+## Show installation candidates
+
+``apt-cache policy package``
+
+``apt-get install -t repo package``
+
 ## Cross compiling for 64-bit
 
 libc6-amd64 - Standard library for 64-bit
