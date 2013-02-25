@@ -17,6 +17,10 @@ wget -q http://download.virtualbox.org/virtualbox/debian/oracle_vbox.asc -O- | s
 
 ``sudo vserver maszynka build -m debootstrap -n maszynka --hostname maszynka --force --context 3 --interface dummy0:10.255.255.3/32 -- -d squeeze -m "http://ftp.pl.debian.org/debian" -- --arch amd64``
 
+## Resize VDI
+
+``VBoxManage modifyhd "path-of-disk-file" --resize 20000``
+
 ## Mount VDI
 
 ``sudo apt-get install qemu-kvm``
