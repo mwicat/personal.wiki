@@ -5,6 +5,16 @@ from pg_stat_all_tables
 where schemaname = 'public'
 ``
 
+## List procedures from namespace
+
+```sql
+SELECT  proname, prosrc
+FROM    pg_catalog.pg_namespace n
+JOIN    pg_catalog.pg_proc p
+ON      pronamespace = n.oid
+WHERE   nspname = 'public'
+```
+
 ## Reload without restart
 
 ``pg_ctl reload -D /dane/postgres/data``
