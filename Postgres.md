@@ -5,6 +5,12 @@ from pg_stat_all_tables
 where schemaname = 'public'
 ``
 
+## List procedure source
+
+```sql
+select prosrc from pg_proc where proname = 'import_click';
+```
+
 ## List procedures with reference to...
 
 ```
