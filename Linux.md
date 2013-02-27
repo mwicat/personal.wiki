@@ -91,3 +91,7 @@ http://www.opensourcery.com/blog/chad-granum/disable-ide-linux-install-newer-sat
 ### Compression
 
 ``pv -c 0.tch | 7za a dummy -mx=7 -si -tbzip2 -so | pv -c > shard.tar.bz2``
+
+### Show executable scripts
+
+``find  -type f -perm -o+rx``
