@@ -1,3 +1,7 @@
+## Estimated number of records
+
+``SELECT reltuples FROM pg_class WHERE relname='{{ table_name }}'``
+
 ## Last vacuum / analyse
 
 ``select relname, last_vacuum, last_analyze
