@@ -233,3 +233,23 @@ lock table traffic in EXCLUSIVE mode;
 select pg_sleep(300);
 commit work;
 ```
+
+### Settings for populate
+
+```
+wal_level = minimal
+wal_buffers = 16MB
+archive_mode = off
+max_wal_senders = 0
+
+checkpoint_timeout=1800s
+archive_command=''
+
+fsync=off
+synchronous_commit=off
+
+maintenance_work_mem=1GB
+checkpoint_segments=256
+
+autovacuum=off
+```
