@@ -1,6 +1,6 @@
 ## Estimated number of records
 
-``SELECT reltuples FROM pg_class WHERE relname='table_name'``
+``SELECT pg_size_pretty(cast(reltuples as int)) FROM pg_class WHERE relname='table';``
 
 ## Last vacuum / analyse
 
