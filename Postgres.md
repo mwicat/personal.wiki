@@ -1,6 +1,6 @@
 ## Estimated number of records
 
-``SELECT reltuples FROM pg_class WHERE relname='{{ table_name }}'``
+``SELECT reltuples FROM pg_class WHERE relname='table_name'``
 
 ## Last vacuum / analyse
 
