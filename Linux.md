@@ -94,7 +94,7 @@ http://www.opensourcery.com/blog/chad-granum/disable-ide-linux-install-newer-sat
 
 ### Repack archive
 
-``pv -c archive.gz | 7z x -mx=7 -si -tgzip -so | 7za a dummy -mx=7 -si -tbzip2 -so | pv -c > archive.bz2``
+``pv -c archive.gz | 7z x -si -tgzip -so | 7za a dummy -mx=7 -si -tbzip2 -so | pv -c > archive.bz2``
 
 ### Show executable scripts
 
