@@ -258,6 +258,11 @@ checkpoint_segments=256
 autovacuum=off
 ```
 
+```
+sudo sysctl -w kernel.shmmax=1000000000
+sudo sysctl -w kernel.shmall=1000000000
+```
+
 ``include '/home/stats/projects/stats/scripts/rank1/postgresql_populate.conf'``
 
 ### Dump part of table
