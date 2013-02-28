@@ -267,6 +267,6 @@ ROLLBACK;
 
 ### Get COPY section from sql
 
-```bash
-awk '/^COPY ttype/, /^\\\\.$/'
+```
+zcat backup-201302280433.sql.gz | awk '/^COPY rewrite_map/, /^\\.$/ {print; seen=1} seen && /^\\.$/ {exit}'
 ```
