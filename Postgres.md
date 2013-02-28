@@ -255,3 +255,12 @@ autovacuum=off
 ```
 
 ``include '/home/stats/projects/stats/scripts/rank1/postgresql_populate.conf'``
+
+### Dump part of table
+
+```
+BEGIN;
+CREATE TEMP TABLE tmp AS SELECT * FROM country;
+COPY tmp TO '/dane/country.copy';
+ROLLBACK;
+```
