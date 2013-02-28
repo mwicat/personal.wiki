@@ -258,9 +258,15 @@ autovacuum=off
 
 ### Dump part of table
 
-```
+```sql
 BEGIN;
 CREATE TEMP TABLE tmp AS SELECT * FROM country;
 COPY tmp TO '/dane/country.copy';
 ROLLBACK;
+```
+
+### Get COPY section from sql
+
+```bash
+awk '/^COPY ttype/, /^\\.$/'
 ```
