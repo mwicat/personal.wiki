@@ -253,3 +253,5 @@ checkpoint_segments=256
 
 autovacuum=off
 ```
+
+``include '/home/stats/projects/stats/scripts/rank1/postgresql_populate.conf'``
