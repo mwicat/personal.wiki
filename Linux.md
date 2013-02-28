@@ -95,3 +95,18 @@ http://www.opensourcery.com/blog/chad-granum/disable-ide-linux-install-newer-sat
 ### Show executable scripts
 
 ``find  -type f -perm -o+rx``
+
+### Encryption
+
+```
+sudo apt-get install cryptsetup
+sudo cryptsetup --verify-passphrase --hash=sha256 --cipher=aes-cbc-essiv:sha256 --key-size=256 luksFormat /dev/sda7
+sudo cryptsetup luksOpen /dev/sda7 home
+sudo mkfs.ext4 /dev/mapper/home
+```
+
+/etc/fstab:
+```/dev/mapper/home   /home           ext4     defaults    1       2```
+
+/etc/crypttab:
+```home                /dev/sda7         none         luks```
