@@ -268,5 +268,5 @@ ROLLBACK;
 ### Get COPY section from sql
 
 ```bash
-awk '/^COPY ttype/, /^\\.$/'
+awk '/^COPY ttype/, /^\\\\.$/'
 ```
