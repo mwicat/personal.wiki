@@ -283,3 +283,7 @@ zcat backup-201302280433.sql.gz | awk '/^COPY rewrite_map/, /^\\\\.$/ {print; se
 ### Disable output formatting
 
 ``psql -At``
+
+### Manual pg_ctlcluster
+
+``/usr/lib/postgresql/9.0/bin/pg_ctl start -D /dane/postgres/data -s -o  '-c config_file="/etc/postgresql/9.0/main/postgresql.conf"'``
