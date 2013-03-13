@@ -283,7 +283,7 @@ zcat backup-201302280433.sql.gz | awk '/^COPY rewrite_map/, /^\\\\.$/ {print; se
 ### Get until
 
 ```
-zcat backup-201302280433.sql.gz | awk -F '\t' '$2 ~ /^2013-03-12 00:33/ {exit} {print}'
+zcat backup-201302280433.sql.gz | awk -F '\t' '$2 ~ /^2013-03-12 12/ {exit} {print}'
 ```
 
 
