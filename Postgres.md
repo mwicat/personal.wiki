@@ -294,3 +294,8 @@ zcat backup-201302280433.sql.gz | awk -F '\t' '$2 ~ /^2013-03-12 12/ {exit} {pri
 ### Manual pg_ctlcluster
 
 ``/usr/lib/postgresql/9.0/bin/pg_ctl start -D /dane/postgres/data -s -o  '-c config_file="/etc/postgresql/9.0/main/postgresql.conf"'``
+
+### Tunneling
+
+socat: ``socat tcp-l:5433,reuseaddr,fork EXEC:'ssh host socat STDIO UNIX-CONNECT\:/var/run/postgresql/.s.PGSQL.5432'``
+socat: ``socat tcp-l:5433,reuseaddr,fork EXEC:'ssh host nc -U /var/run/postgresql/.s.PGSQL.5432'``
