@@ -280,6 +280,13 @@ ROLLBACK;
 zcat backup-201302280433.sql.gz | awk '/^COPY rewrite_map/, /^\\\\.$/ {print; seen=1} seen && /^\\\\.$/ {exit}'
 ```
 
+### Get until
+
+```
+zcat backup-201302280433.sql.gz | awk -F '\t' '{print} $2 ~ /^2013-03-12 00:33/ {exit}'
+```
+
+
 ### Disable output formatting
 
 ``psql -At``
