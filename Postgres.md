@@ -265,6 +265,24 @@ sudo sysctl -w kernel.shmall=1000000000
 
 ``include 'populate.conf'``
 
+### Settings for populate
+
+```
+shared_buffers = 8GB
+temp_buffers = 100MB
+work_mem = 200MB
+maintenance_work_mem = 200MB
+max_stack_depth = 5MB
+
+bgwriter_delay = 150ms
+bgwriter_lru_maxpages = 1000
+bgwriter_lru_multiplier = 4.0
+
+enable_seqscan = off
+
+effective_cache_size = 20GB
+```
+
 ### Dump part of table
 
 ```sql
