@@ -265,7 +265,7 @@ sudo sysctl -w kernel.shmall=1000000000
 
 ``include 'populate.conf'``
 
-### Settings for populate
+### Settings for performance
 
 ```
 shared_buffers = 8GB
@@ -282,6 +282,8 @@ enable_seqscan = off
 
 effective_cache_size = 20GB
 ```
+
+``include 'performance.conf'``
 
 ### Dump part of table
 
