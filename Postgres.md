@@ -297,5 +297,12 @@ zcat backup-201302280433.sql.gz | awk -F '\t' '$2 ~ /^2013-03-12 12/ {exit} {pri
 
 ### Tunneling
 
-socat: ``socat tcp-l:5433,reuseaddr,fork EXEC:'ssh host socat STDIO UNIX-CONNECT\:/var/run/postgresql/.s.PGSQL.5432'``
-socat: ``socat tcp-l:5433,reuseaddr,fork EXEC:'ssh host nc -U /var/run/postgresql/.s.PGSQL.5432'``
+#### socat \
+```socat tcp-l:5433,reuseaddr,fork EXEC:'ssh host socat STDIO UNIX-CONNECT\:/var/run/postgresql/.s.PGSQL.5432'```
+#### nc
+```socat tcp-l:5433,reuseaddr,fork EXEC:'ssh host nc -U /var/run/postgresql/.s.PGSQL.5432'```
+
+### sqltun
+
+```su postgres -c "socat STDIO unix-connect:/var/run/postgresql/.s.PGSQL.5432"```
+```socat tcp-l:5433,reuseaddr,fork EXEC:'ssh bc-wtf1 ./sqltun'```
