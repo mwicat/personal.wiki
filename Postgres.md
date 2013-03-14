@@ -311,6 +311,11 @@ zcat backup-201302280433.sql.gz | awk -F '\t' '$2 ~ /^2013-03-12 12/ {exit} {pri
 
 ``psql -At``
 
+```
+\a
+\t
+```
+
 ### Manual pg_ctlcluster
 
 ``/usr/lib/postgresql/9.0/bin/pg_ctl start -D /dane/postgres/data -s -o  '-c config_file="/etc/postgresql/9.0/main/postgresql.conf"'``
