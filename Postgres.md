@@ -335,8 +335,13 @@ socat tcp-l:5433,reuseaddr,fork EXEC:'ssh host nc -U /var/run/postgresql/.s.PGSQ
 
 #### sqltun
 
-```su postgres -c "socat STDIO unix-connect:/var/run/postgresql/.s.PGSQL.5432"```
-```socat tcp-l:5433,reuseaddr,fork EXEC:'ssh bc-wtf1 ./sqltun'```
+```
+su postgres -c "socat STDIO unix-connect:/var/run/postgresql/.s.PGSQL.5432"
+```
+
+```
+socat tcp-l:5433,reuseaddr,fork EXEC:'ssh bc-wtf1 ./sqltun'
+```
 
 ### Test function
 
