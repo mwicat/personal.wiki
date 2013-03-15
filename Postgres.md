@@ -325,9 +325,13 @@ set record separator: \pset recordsep
 ### Tunneling
 
 #### socat 
-```socat tcp-l:5433,reuseaddr,fork EXEC:'ssh host socat STDIO UNIX-CONNECT\:/var/run/postgresql/.s.PGSQL.5432'```
+```
+socat tcp-l:5433,reuseaddr,fork EXEC:'ssh host socat STDIO UNIX-CONNECT\:/var/run/postgresql/.s.PGSQL.5432'
+```
 #### nc
-```socat tcp-l:5433,reuseaddr,fork EXEC:'ssh host nc -U /var/run/postgresql/.s.PGSQL.5432'```
+```
+socat tcp-l:5433,reuseaddr,fork EXEC:'ssh host nc -U /var/run/postgresql/.s.PGSQL.5432'
+```
 
 #### sqltun
 
