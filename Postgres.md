@@ -346,15 +346,12 @@ socat tcp-l:5433,reuseaddr,fork EXEC:'ssh bc-wtf1 ./sqltun'
 ### Test function
 
 ```sql
-CREATE OR REPLACE FUNCTION test_fun()
-  RETURNS void AS
-$BODY$
+CREATE OR REPLACE FUNCTION test_fun() RETURNS void AS $$
 declare
 begin
 raise warning 'test output';
 end;
-$BODY$
-  LANGUAGE plpgsql IMMUTABLE;
+$$ LANGUAGE plpgsql IMMUTABLE;
 select * from test_fun();
 DROP FUNCTION test_fun();
 ```
