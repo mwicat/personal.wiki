@@ -1,3 +1,12 @@
+## Setup
+
+```
+deb http://archive.ubuntu.com/ubuntu quantal universe multiverse
+deb-src http://archive.ubuntu.com/ubuntu quantal universe multiverse
+```
+
+``sudo apt-get install ffmpeg libavcodec-unstripped-52``
+
 ## Easy transcoding
 
 sudo apt-get install h264enc
