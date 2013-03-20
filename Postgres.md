@@ -9,6 +9,32 @@ from pg_stat_all_tables
 where schemaname = 'public'
 ``
 
+## Index ownership
+
+```sql
+select
+    t.relname as table_name,
+    i.relname as index_name,
+    array_to_string(array_agg(a.attname), ', ') as column_names
+from
+    pg_class t,
+    pg_class i,
+    pg_index ix,
+    pg_attribute a
+where
+    t.oid = ix.indrelid
+    and i.oid = ix.indexrelid
+    and a.attrelid = t.oid
+    and a.attnum = ANY(ix.indkey)
+    and t.relkind = 'r'
+group by
+    t.relname,
+    i.relname
+order by
+    t.relname,
+    i.relname;
+```
+
 ## List procedure source
 
 ```sql
