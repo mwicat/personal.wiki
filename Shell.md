@@ -77,3 +77,19 @@ Usage:
 ## Midnight commander
 
 ''C-\'' directory hotlist
+
+## Options
+
+```bash
+dbhost=localhost
+dbname=mydb
+
+while getopts h:d: name; do
+    case "$name" in
+	h) dbhost="$OPTARG";;
+    esac
+done
+
+shift $(($OPTIND - 1))
+host="$1"
+```
