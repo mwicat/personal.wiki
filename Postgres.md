@@ -384,4 +384,5 @@ DROP FUNCTION test_fun();
 
 ### DB diff
 
-``while read t0 t1 pkey; do echo "select * from (select * from $t0 except select * from $t1) q1 join (select * from $t1 except select * from $t0) q2 using ($pkey)"; done``
+```
+while read t0 t1 pkey; do echo "select * from (select * from $t0 except select * from $t1) q1 join (select * from $t1 except select * from $t0) q2 using ($pkey)"; done```
