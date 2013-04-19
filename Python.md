@@ -231,3 +231,7 @@ tokenize.word_tokenize('fajnie, co nie?')
 ## Current traceback
 
 ``import traceback; print ''.join(traceback.format_stack())``
+
+## Time
+
+``import time; time.strftime("%Y%m%d%H%M%S", time.localtime())``
