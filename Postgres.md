@@ -1,3 +1,12 @@
+## psycopg2
+
+```python
+import psycopg2
+conn = psycopg2.connect("dbname=db user=postgres password=pass host=localhost port=5433")
+conn.set_isolation_level(psycopg2.extensions.ISOLATION_LEVEL_AUTOCOMMIT)
+cur = conn.cursor()
+```
+
 ## Estimated number of records
 
 ``SELECT pg_size_pretty(cast(reltuples as int)) FROM pg_class WHERE relname='table';``
