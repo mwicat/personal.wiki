@@ -1,3 +1,20 @@
+## Progressbar
+
+``pip install progressbar``
+
+```python
+WIDGETS = [progressbar.FormatLabel('%(value)d/%(max)d'), ' ', progressbar.Percentage(), ' ', 
+           progressbar.Bar(), ' ', progressbar.FileTransferSpeed(''), ' ', progressbar.ETA()]
+
+def pbar(*args, **kw):
+    kw['widgets'] = WIDGETS
+    return progressbar.ProgressBar(*args, **kw)
+
+seq = [1, 2, 3]
+for x in pbar()(seq):
+   print x
+```
+
 ## Remote pydev debugging
 
 ``locate pydevd.py``
