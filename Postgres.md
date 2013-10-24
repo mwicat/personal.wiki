@@ -2,9 +2,10 @@
 
 ```python
 import psycopg2
+import psycopg2.extras
 conn = psycopg2.connect("dbname=db user=postgres password=pass host=localhost port=5433")
 conn.set_isolation_level(psycopg2.extensions.ISOLATION_LEVEL_AUTOCOMMIT)
-cur = conn.cursor()
+cur = conn.cursor(cursor_factory=psycopg2.extras.DictCursor)
 ```
 
 ## Estimated number of records
