@@ -69,3 +69,10 @@ seq.start_sequencer()
 
 play(sorted(event for track in pat for event in track))
 ```
+
+### Render
+
+``sudo apt-get install fluidsynth fluid-soundfont-gm``
+
+```python
+```
