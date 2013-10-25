@@ -62,6 +62,7 @@ seq.subscribe_port(128, 0)
 seq.start_sequencer()
 
 for event in notes:
- if seq.event_write(event, tick=True) < 1000:
+ if seq.event_write(event, False, False, True) < 1000:
    time.sleep(.5)
+
 ```
