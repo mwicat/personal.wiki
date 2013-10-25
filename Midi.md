@@ -52,17 +52,20 @@ notes = sorted(event for track in pat for event in track if type(event) in [midi
 ```python
 import time
 import midi
+import midi.sequencer as sequencer
+
+def play(notes):
+ for event in notes:
+  buf = seq.event_write(event, tick=True)
+  if buf is not None and buf < 1000:
+    time.sleep(.5)
+
 pat = midi.read_midifile('/media/mwiewiorski/multimedia/muzyka_materialy/midi/OFFSPRING_THE_-_Feelings.mid')
 pat.make_ticks_abs()
-notes = sorted(event for track in pat for event in track)
 
-import midi.sequencer as sequencer
 seq = sequencer.SequencerWrite(sequencer_resolution=pat.resolution)
 seq.subscribe_port(128, 0)
 seq.start_sequencer()
 
-for event in notes:
- if seq.event_write(event, False, False, True) < 1000:
-   time.sleep(.5)
-
+play(sorted(event for track in pat for event in track))
 ```
