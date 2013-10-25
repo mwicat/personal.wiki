@@ -50,6 +50,7 @@ notes = sorted(event for track in pat for event in track if type(event) in [midi
 ### Play
 
 ```python
+import time
 import midi
 pat = midi.read_midifile('/media/mwiewiorski/multimedia/muzyka_materialy/midi/OFFSPRING_THE_-_Feelings.mid')
 pat.make_ticks_abs()
