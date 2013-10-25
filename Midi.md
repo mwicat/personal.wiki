@@ -33,3 +33,26 @@ p.play(pat)
         }
     }
 ```
+
+## Editing
+
+```
+sudo apt-get install libasound2-dev
+sudo pip install -e git+https://github.com/vishnubob/python-midi#egg=mid
+```
+
+```python
+import midi
+pat = midi.read_midifile('/media/mwiewiorski/multimedia/muzyka_materialy/midi/OFFSPRING_THE_-_Feelings.mid')
+notes = sorted(event for track in pat for event in track if type(event) in [midi.NoteOnEvent, midi.NoteOffEvent])
+```
+
+### Play
+
+```python
+import midi.sequencer as sequencer
+seq = sequencer.SequencerWrite(sequencer_resolution=pat.resolution)
+seq.subscribe_port(128, 0)
+seq.start_sequencer()
+seq.event_write(event, tick=True)
+```
