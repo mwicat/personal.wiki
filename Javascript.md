@@ -1,4 +1,30 @@
-Read synchronously
+## JQuery UI
+
+```html
+<link rel="stylesheet" href="http://code.jquery.com/ui/1.10.3/themes/smoothness/jquery-ui.css" />
+<script src="http://code.jquery.com/jquery-1.9.1.js"></script>
+<script src="http://code.jquery.com/ui/1.10.3/jquery-ui.js"></script>
+
+<div id="scale"></div>
+
+<script>
+
+function addScaleButton(num) {
+	  $("#scale").append('<a data-role="button" class="scale' + num + '">' + num + '</a>');
+      $("#scale").find("a[data-role='button'].scale" + num).button().click(function() {
+      	alert('hello' + num);
+      });
+}
+
+$(function () {
+	for (var i = 1; i <= 8; i++) {
+		addScaleButton(i);
+	}
+});
+</script>
+```
+
+##Read synchronously
 
 ```javascript
 function read_sync(url) {
