@@ -13,7 +13,7 @@
 		$('<a />', {
 			text : num,
 			'class' : clsname
-		}).appendTo($('#scale'));
+		}).appendTo('#scale');
 		$("#scale").find('.' + clsname).button().click(function() {
 			alert('hello' + num);
 		});
