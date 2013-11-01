@@ -8,19 +8,22 @@
 <div id="scale"></div>
 
 <script>
-
-function addScaleButton(num) {
-	  $("#scale").append('<a data-role="button" class="scale' + num + '">' + num + '</a>');
-      $("#scale").find("a[data-role='button'].scale" + num).button().click(function() {
-      	alert('hello' + num);
-      });
-}
-
-$(function () {
-	for (var i = 1; i <= 8; i++) {
-		addScaleButton(i);
+	function addScaleButton(num) {
+		var clsname = 'scale' + num;
+		$('<a />', {
+			text : num,
+			'class' : clsname
+		}).appendTo($('#scale'));
+		$("#scale").find('.' + clsname).button().click(function() {
+			alert('hello' + num);
+		});
 	}
-});
+
+	$(function() {
+		for (var i = 1; i <= 8; i++) {
+			addScaleButton(i);
+		}
+	}); 
 </script>
 ```
 
