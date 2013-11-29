@@ -26,6 +26,14 @@ midi.init()
 list(enumerate(midi.get_device_info(i) for i in range(midi.get_count())))
 ```
 
+### Read events
+
+```python
+midi.init()
+inp = midi.Input(2)
+inp.read(256)
+```
+
 ## Midi csv extract channel
 
 ```perl
