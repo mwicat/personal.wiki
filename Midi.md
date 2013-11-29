@@ -16,6 +16,16 @@ print pat.getMusicString()
 p.play(pat)
 ```
 
+## Read device
+
+### Get devices
+
+```python
+from pygame import midi
+midi.init()
+list(enumerate(midi.get_device_info(i) for i in range(midi.get_count())))
+```
+
 ## Midi csv extract channel
 
 ```perl
