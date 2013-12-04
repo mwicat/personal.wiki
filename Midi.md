@@ -56,6 +56,7 @@ inp.read(256)
 
 ```
 sudo apt-get install libasound2-dev swig python-dev
+
 sudo pip install -e git+https://github.com/vishnubob/python-midi#egg=midi
 ```
 
