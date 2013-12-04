@@ -45,7 +45,7 @@ outp = midi.Output(6)
 outp.set_instrument(0)
 outp.note_on(60, 127)
 time.sleep(5)
-outp.note_off()
+outp.note_off(60)
 ```
 
 ## Midi csv extract channel
