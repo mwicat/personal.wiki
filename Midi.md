@@ -23,7 +23,9 @@ p.play(pat)
 ```python
 from pygame import midi
 midi.init()
-list(enumerate(midi.get_device_info(i) for i in range(midi.get_count())))
+devices = list(enumerate(midi.get_device_info(i) for i in range(midi.get_count())))
+output_devices = [d for pos, d in devices if d[3] == 1]
+input_devices = [d for pos, d in devices if d[2] == 1]
 ```
 
 ### Read events
