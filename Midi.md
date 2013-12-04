@@ -109,3 +109,17 @@ play(sorted(event for track in pat for event in track))
 
 ```python
 ```
+
+### Name to pitch
+
+
+```python
+NOTE_POS = 'C C# D D# E F F# G G# A A# B'.split()
+
+def name_to_pitch(name):
+    octave = int(name[-1])
+    short_name = name[:-1]
+    pos = NOTE_POS.index(short_name)
+    pitch = octave * 12 + pos
+    return pitch
+```
