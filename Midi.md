@@ -107,8 +107,6 @@ play(sorted(event for track in pat for event in track))
 
 ``sudo apt-get install fluidsynth fluid-soundfont-gm``
 
-```python
-```
 
 ### Name to pitch
 
