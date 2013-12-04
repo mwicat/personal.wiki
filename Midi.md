@@ -36,6 +36,18 @@ inp = midi.Input(2)
 inp.read(256)
 ```
 
+### Write events
+
+```python
+import time
+midi.init()
+outp = midi.Output(6)
+outp.set_instrument(0)
+outp.note_on(60, 127)
+time.sleep(5)
+outp.note_off()
+```
+
 ## Midi csv extract channel
 
 ```perl
