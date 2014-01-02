@@ -1,3 +1,14 @@
+## Music21
+
+``import music21 as m21``
+
+### Read midi
+
+```
+mf = m21.converter.parse('file.mid')
+mf.getKeySignatures()[0]
+```
+
 ## Jython jfugue
 
 ```python
