@@ -4,7 +4,7 @@
 
 ### Read midi
 
-```
+```python
 mf = m21.converter.parse('file.mid')
 k = mf.analyze('key')
 getdeg = k.getScaleDegreeFromPitch
@@ -12,9 +12,20 @@ notes = mf.parts[0].notes
 getdeg(notes[0])
 ```
 
-### Get key signature
+### Transpose
 
-```k = mf.getKeySignatures()[0]```
+```python
+def transpose(score, key=None):
+    if key is None:
+        key = score.parts[0].getKeySignatures()[0]
+    keyPitch, keyMode = key.pitchAndMode
+    basenote = m21.pitch.Pitch('c' if keyMode == 'major' else 'a')
+    ival = m21.interval.Interval(keyPitch, basenote)
+    key.transpose(ival, inPlace=True)
+    score.parts[0].transpose(ival, inPlace=True)
+    steps = int(ival.cents) / 100
+    return steps
+```
 
 ## Jython jfugue
 
