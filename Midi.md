@@ -69,6 +69,15 @@ def play(n, tm=0.5):
 
 ```
 
+## Play audio
+
+```
+from pygame import mixer
+mixer.init()
+mpf = mixer.Sound('file.wav')
+mpf.play()
+```
+
 ## Midi csv extract channel
 
 ```perl
