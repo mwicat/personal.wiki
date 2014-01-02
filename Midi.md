@@ -7,7 +7,9 @@
 ```
 mf = m21.converter.parse('file.mid')
 k = mf.analyze('key')
-k.getScaleDegreeFromPitch(mf.parts[0].notes[0])
+getdeg = k.getScaleDegreeFromPitch
+notes = mf.parts[0].notes[0]
+getdeg(notes[0])
 ```
 
 ### Get key signature
