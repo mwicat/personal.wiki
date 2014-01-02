@@ -8,7 +8,7 @@
 mf = m21.converter.parse('file.mid')
 k = mf.analyze('key')
 getdeg = k.getScaleDegreeFromPitch
-notes = mf.parts[0].notes[0]
+notes = mf.parts[0].notes
 getdeg(notes[0])
 ```
 
