@@ -61,9 +61,12 @@ from pygame import midi
 midi.init()
 outp = midi.Output(midi.get_default_output_id())
 outp.set_instrument(0)
-outp.note_on(60, 127)
-import time; time.sleep(5)
-outp.note_off(60)
+
+def play(n, tm=0.5):
+ outp.note_on(n, 127)
+ import time; time.sleep(tm)
+ outp.note_off(n)
+
 ```
 
 ## Midi csv extract channel
