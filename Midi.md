@@ -6,8 +6,13 @@
 
 ```
 mf = m21.converter.parse('file.mid')
-mf.getKeySignatures()[0]
+k = mf.analyze('key')
+k.getScaleDegreeFromPitch(mf.parts[0].notes[0])
 ```
+
+### Get key signature
+
+```k = mf.getKeySignatures()[0]```
 
 ## Jython jfugue
 
