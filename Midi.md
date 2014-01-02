@@ -57,12 +57,12 @@ inp.read(256)
 ### Write events
 
 ```python
-import time
+from pygame import midi
 midi.init()
-outp = midi.Output(6)
+outp = midi.Output(midi.get_default_output_id())
 outp.set_instrument(0)
 outp.note_on(60, 127)
-time.sleep(5)
+import time; time.sleep(5)
 outp.note_off(60)
 ```
 
