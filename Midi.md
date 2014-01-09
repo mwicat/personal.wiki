@@ -162,3 +162,12 @@ def name_to_pitch(name):
     pitch = octave * 12 + pos
     return pitch
 ```
+
+
+### Mididings
+
+```
+sudo apt-get install libglib2.0-dev libasound2-dev libjack-jackd2-dev libboost-dev libboost-python-dev libboost-thread-dev
+sudo pip install decorator
+```
+
