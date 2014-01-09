@@ -24,3 +24,22 @@ tar zxf sakis3g.tar.gz
 chmod +x sakis3g
 sudo ./sakis3g --interactive
 ```
+
+## Audio
+
+### USB Audio
+
+http://wiki.linuxaudio.org/wiki/raspberrypi
+
+/etc/modprobe.d/alsa-base.conf:
+
+```
+options snd-usb-audio index=0 
+```
+### Jack
+
+```
+wget -q -O - http://rpi.autostatic.com/autostatic.gpg.key | sudo apt-key add -
+sudo wget -q -O /etc/apt/sources.list.d/autostatic-audio-raspbian.list http://rpi.autostatic.com/autostatic-audio-raspbian.list
+sudo apt-get update
+```
