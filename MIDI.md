@@ -1,3 +1,10 @@
+## Octaves
+
+Keyrig 60 = C3
+FL Studio 60 = C5
+Wavosaur 60 = C4
+MIDI 60 = C5
+
 ## Music21
 
 ``import music21 as m21``
