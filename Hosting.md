@@ -14,7 +14,11 @@ sudo uwsgi --plugin=python --uid=www-data --gid=www-data -s /tmp/uwsgi.sock webn
 
 
 /etc/nginx/sites-available/default:
+
 ```
+server {
+        server_name n.mwicat.com;
+
         location @uwsgi {
                 include uwsgi_params;
                 uwsgi_pass unix:///tmp/uwsgi.sock;
@@ -22,10 +26,8 @@ sudo uwsgi --plugin=python --uid=www-data --gid=www-data -s /tmp/uwsgi.sock webn
 
 
         location / {
-                # First attempt to serve request as file, then
-                # as directory, then fall back to displaying a 404.
                 try_files $uri $uri/ @uwsgi;
-                # Uncomment to enable naxsi on this location
-                # include /etc/nginx/naxsi.rules
         }
+
+}
 ```
