@@ -3,6 +3,6 @@ Install script dependencies:
 ```bash
 wget http://beyondgrep.com/ack-2.12-single-file -O ~/bin/ack
 wget https://raw.github.com/miyagawa/cpanminus/master/cpanm -O ~/bin/cpanm
-perl -c sms.miastoplusa.pl 2>&1 | ack -i "Can't locate ((\w+\/)*(\w+)).pm" --output='$1' | perl -pe "s{/}{::}g" | cpanm
+perl -c sms.miastoplusa.pl 2>&1 | ack -i "Can't locate ((\w+\/)*(\w+)).pm" --output='$1' | perl -pe "s{/}{::}g" | sudo cpanm
 ```
 
