@@ -97,3 +97,17 @@ http://YOUR_PROXY:3142/ftp.pl.debian.org/debian
 ```
 sudo apt-get install --no-remove -y keepass2 chromium-browser emacs mercurial git subversion cvs pavucontrol 
 ```
+
+
+## Hide grub
+
+``sudo vi /etc/default/grub``
+
+```
+GRUB_TIMEOUT=0
+GRUB_HIDDEN_TIMEOUT=0
+GRUB_HIDDEN_TIMEOUT_QUIET=true
+GRUB_DEFAULT=0
+```
+
+``sudo update-grub``
