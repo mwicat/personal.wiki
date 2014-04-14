@@ -39,3 +39,9 @@ mount /dev/nbd0p1 /mnt
 umount /mnt
 qemu-nbd -d /dev/nbd0
 ```
+
+### Sync dirs
+
+```
+iwatch -rc "rsync -Cuav "$dir" host:destdir; ssh testfront1 /etc/init.d/uwsgi reload" "$dir"
+```
