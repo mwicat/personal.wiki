@@ -3,15 +3,17 @@
 ``pip install progressbar``
 
 ```python
+import progressbar
+
 WIDGETS = [progressbar.FormatLabel('%(value)d/%(max)d'), ' ', progressbar.Percentage(), ' ', 
            progressbar.Bar(), ' ', progressbar.FileTransferSpeed(''), ' ', progressbar.ETA()]
 
-def pbar(*args, **kw):
+def pbar(seq, *args, **kw):
     kw['widgets'] = WIDGETS
-    return progressbar.ProgressBar(*args, **kw)
+    return progressbar.ProgressBar(*args, **kw)(seq)
 
 seq = [1, 2, 3]
-for x in pbar()(seq):
+for x in pbar(seq):
    print x
 ```
 
