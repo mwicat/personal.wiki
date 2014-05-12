@@ -6,3 +6,27 @@ user = User.objects.create_user(username='johndoe', email="",  password="yourpw"
 user.groups.add(name='groupname')
 user.get_all_permissions()
 ```
+
+
+## Debug middleware
+
+middleware.py:
+
+```
+import traceback
+import sys
+
+class ProcessExceptionMiddleware(object):
+    def process_response(self, request, response):
+        if response.status_code != 200:                
+            print '\n'.join(traceback.format_exception(*sys.exc_info()))
+        return response
+```
+
+settings.py:
+
+```
+MIDDLEWARE_CLASSES = (
+    'sync.api.middleware.ProcessExceptionMiddleware',
+)
+```
