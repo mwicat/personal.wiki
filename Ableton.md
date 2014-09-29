@@ -10,3 +10,7 @@ Remote scripts:
 
 * windows
 `C:\ProgramData\Ableton\Live 9 Suite\Resources\MIDI Remote Scripts`
+
+Python version
+
+* 2.0.6 - 2.5.6
