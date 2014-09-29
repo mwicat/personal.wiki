@@ -5,3 +5,8 @@ Log file:
 
 * windows
 `%HOMEPATH%\AppData\Roaming\Ableton\Live 9.0.4\Preferences\Log.txt`
+
+Remote scripts:
+
+* windows
+`C:\ProgramData\Ableton\Live 9 Suite\Resources\MIDI Remote Scripts`
