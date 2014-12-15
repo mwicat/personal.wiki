@@ -2,11 +2,11 @@
 
 ```echo "deploys.test.myservice:1|c" | nc -w 1 -u localhost 8125```
 
-## Dump metric in whisper
+## Dump metric data in whisper
 
 ```whisper-dump.py  /opt/graphite/storage/whisper/mymetric/counters/nginx/response/200/count.wsp```
 
-## Show last 10 values for metric
+## Show last 10 values for metric in console
 
 ```curl 'http://myhost/render/?target=mymetric.counters.nginx.response.200.count&format=csv' -s | tail -10```
 
