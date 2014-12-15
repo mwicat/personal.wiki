@@ -1,0 +1,21 @@
+## Send test metric to graphite
+
+```echo "deploys.test.myservice:1|c" | nc -w 1 -u graphite.af.ams.osa 8125```
+
+## Dump metric in whisper
+
+```whisper-dump.py  /opt/graphite/storage/whisper/mymetric/counters/nginx/response/200/count.wsp```
+
+## Show last 10 values for metric
+
+```curl 'http://stats.sync.ams.osa/render/?target=mymetric.counters.nginx.response.200.count&format=csv' -s | tail -10```
+
+## Remove metric
+
+```rm -rf /opt/graphite/storage/whisper/mymetric```
+
+If you want to get rid of metric, stop service e.g. diamon from pushing it and also remember to restart statsd because it will keep pushing empty values and thus recreating metric in whisper!
+
+## Watch logs
+
+```find /opt/graphite -name '*.log' | xargs tail -F```
