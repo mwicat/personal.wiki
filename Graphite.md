@@ -8,7 +8,7 @@
 
 ## Show last 10 values for metric
 
-```curl 'http://stats.sync.ams.osa/render/?target=mymetric.counters.nginx.response.200.count&format=csv' -s | tail -10```
+```curl 'http://myhost/render/?target=mymetric.counters.nginx.response.200.count&format=csv' -s | tail -10```
 
 ## Remove metric
 
