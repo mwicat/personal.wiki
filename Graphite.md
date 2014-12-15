@@ -1,6 +1,6 @@
-## Send test metric to graphite
+## Send test metric to graphite via local statsd
 
-```echo "deploys.test.myservice:1|c" | nc -w 1 -u myhost 8125```
+```echo "deploys.test.myservice:1|c" | nc -w 1 -u localhost 8125```
 
 ## Dump metric in whisper
 
