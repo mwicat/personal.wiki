@@ -1,6 +1,6 @@
 ## Send test metric to graphite
 
-```echo "deploys.test.myservice:1|c" | nc -w 1 -u graphite.af.ams.osa 8125```
+```echo "deploys.test.myservice:1|c" | nc -w 1 -u myhost 8125```
 
 ## Dump metric in whisper
 
