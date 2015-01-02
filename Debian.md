@@ -54,6 +54,7 @@ wget -q -O - https://dl-ssl.google.com/linux/linux_signing_key.pub | sudo apt-ke
 wget -q -O - http://www.rabbitmq.com/rabbitmq-signing-key-public.asc | sudo apt-key add -
 sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10
 sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 94558F59
+wget -q https://www.virtualbox.org/download/oracle_vbox.asc -O- | sudo apt-key add -
 ```
 
 ```
@@ -61,4 +62,7 @@ deb http://dl.google.com/linux/chrome/deb/ stable main
 deb http://downloads-distro.mongodb.org/repo/ubuntu-upstart dist 10gen
 deb http://www.rabbitmq.com/debian/ testing main
 deb http://repository.spotify.com stable non-free
+deb http://download.virtualbox.org/virtualbox/debian trusty contrib
 ```
+
+```sudo apt-get install spotify-client google-chrome-stable virtualbox-4.3 rabbitmq-server mongodb```
