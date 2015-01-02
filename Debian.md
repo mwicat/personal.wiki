@@ -65,4 +65,4 @@ deb http://repository.spotify.com stable non-free
 deb http://download.virtualbox.org/virtualbox/debian trusty contrib
 ```
 
-``sudo apt-get install spotify-client google-chrome-stable virtualbox-4.3 rabbitmq-server mongodb keepassx emacs pidgin``
+``sudo apt-get install spotify-client google-chrome-stable virtualbox-4.3 rabbitmq-server mongodb keepassx emacs pidgin default-jdk default-jre``
