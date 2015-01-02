@@ -46,3 +46,11 @@ http://YOUR_PROXY:3142/ftp.pl.debian.org/debian
 ## List packages in repo
 
 ``grep -h ^Package /var/lib/apt/lists/REPO``
+
+## Sources list
+
+```
+deb http://dl.google.com/linux/chrome/deb/ stable main
+deb http://downloads-distro.mongodb.org/repo/ubuntu-upstart dist 10gen
+deb http://www.rabbitmq.com/debian/ testing main
+```
