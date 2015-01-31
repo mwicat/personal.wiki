@@ -253,4 +253,4 @@ tokenize.word_tokenize('fajnie, co nie?')
 
 ## Time
 
-``import time; time.strftime("%Y%m%d%H%M%S", time.localtime())``
+``import time; time.strftime("%d%m%y_%H%M%S", time.localtime())``
