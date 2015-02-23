@@ -254,3 +254,12 @@ tokenize.word_tokenize('fajnie, co nie?')
 ## Time
 
 ``import time; time.strftime("%d%m%y_%H%M%S", time.localtime())``
+
+## Parse dates
+
+``sudo pip install python-dateutil``
+
+```python
+from dateutil import parse
+parse(timestamp)
+```
