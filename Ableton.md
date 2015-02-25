@@ -5,6 +5,10 @@ Log file:
 
 ``tail -f ~/Library/Preferences/Ableton/Live*/Log.txt``
 
+live api docs
+
+http://julienbayle.net/PythonLiveAPI_documentation/Live9.1.4.xml
+
 * windows
 `%HOMEPATH%\AppData\Roaming\Ableton\Live 9.0.4\Preferences\Log.txt`
 
