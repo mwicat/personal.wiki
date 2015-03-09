@@ -1,3 +1,7 @@
+## Start synth on port with soundfont
+
+``fluidsynth Pro53\ Lead.sf2 -p fluidsynth``
+
 ## Octaves
 
 * Keyrig 60 = C3
