@@ -1,3 +1,7 @@
+## Locate
+
+``sudo ln -s /usr/libexec/locate.updatedb /usr/local/bin/updatedb``
+
 ## Soundflower
 
 ```bash
