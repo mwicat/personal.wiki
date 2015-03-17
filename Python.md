@@ -1,6 +1,6 @@
 ## Progressbar
 
-``pip install progressbar``
+``sudo pip install progressbar2``
 
 ```python
 import progressbar
