@@ -1,3 +1,5 @@
+## FCB1010 configuration
+
 ```
 Select pedal
 
