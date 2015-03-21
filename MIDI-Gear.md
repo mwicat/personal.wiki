@@ -1,4 +1,4 @@
-``
+```
 Select pedal
 
 H D
@@ -32,4 +32,4 @@ Enter 127
 P U
 
 H D
-``
+```
