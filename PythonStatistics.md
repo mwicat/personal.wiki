@@ -1,3 +1,10 @@
+## Install ipython notebook
+
+```
+sudo apt-get install pkg-config libfreetype6-dev libpng12-dev
+sudo pip install ipython pyzmq jinja2 tornado jsonschema functools32 terminado matplotlib pandas numpy
+```
+
 ## Number frequency
 
 ``df.x.value_counts()``
