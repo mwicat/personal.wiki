@@ -10,7 +10,7 @@
 
     conn.commit()
     conn.close()
-```python
+```
 
 ## Install ipython notebook
 
