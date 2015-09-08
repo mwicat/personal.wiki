@@ -23,6 +23,14 @@ df.to_pickle('storage.pkl')
 df = pd.read_pickle('storage.pkl')
 ```
 
+## Read DataFrame from sqlite
+
+```python
+from sqlalchemy import create_engine
+engine = create_engine('sqlite:///%s' % args.file)
+df = pd.read_sql('storage', engine)
+```
+
 ## Install ipython notebook
 
 ```
