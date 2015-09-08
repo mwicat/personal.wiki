@@ -1,15 +1,24 @@
 ## Put data into sqlite
 
 ```python
-    import sqlite3
-    conn = sqlite3.connect('/var/tmp/storage.sqlite')
+import sqlite3
+conn = sqlite3.connect('/var/tmp/storage.sqlite')
 
-    c = conn.cursor()
-    c.execute('CREATE TABLE if not exists storage(user_id text, data_type integer, count integer, size integer)')
-    c.executemany('INSERT INTO storage VALUES (?,?,?,?)', stats)
+c = conn.cursor()
+c.execute('CREATE TABLE if not exists storage(user_id text, data_type integer, count integer, size integer)')
+c.executemany('INSERT INTO storage VALUES (?,?,?,?)', stats)
 
-    conn.commit()
-    conn.close()
+conn.commit()
+conn.close()
+```
+
+## Put data into DataFrame
+
+
+```python
+import pandas as pd
+df = pd.DataFrame(stats, columns=['user_id', 'data_type', 'count', 'size'])
+df.to_pickle('storage.pkl')
 ```
 
 ## Install ipython notebook
