@@ -19,6 +19,8 @@ conn.close()
 import pandas as pd
 df = pd.DataFrame(stats, columns=['user_id', 'data_type', 'count', 'size'])
 df.to_pickle('storage.pkl')
+
+df = pd.read_pickle('storage.pkl')
 ```
 
 ## Install ipython notebook
