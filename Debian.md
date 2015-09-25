@@ -2,6 +2,14 @@
 
 ``sudo apt-get install sysv-rc-config``
 
+enable:
+
+``sudo update-rc.d service defaults``
+
+disable:
+
+``sudo update-rc.d service remove``
+
 
 ## Show installation candidates
 
