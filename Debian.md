@@ -1,3 +1,8 @@
+## Runlevel editor
+
+``sudo apt-get install sysv-rc-config``
+
+
 ## Show installation candidates
 
 ``apt-cache policy package``
