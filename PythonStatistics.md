@@ -51,3 +51,11 @@ counts, edges = np.histogram(df['x'], bins)
 tbl_data = sorted(zip(edges, counts), reverse=True)
 tbl_str = '\n'.join(['>= %d%%\t%d' % (x, y) for x, y in tbl_data])
 ```
+
+## List of dicts to DataFrame
+
+```python
+    df = pd.DataFrame(
+        (row.__dict__ for row in user_entities),
+        columns=user_entities[0].__dict__.keys())
+```
