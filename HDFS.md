@@ -42,3 +42,24 @@ namenode: http://localhost:50070/
 datanode: http://localhost:50075/
 
 webhdfs: http://localhost:50070/webhdfs/v1/?op=GETHOMEDIRECTORY
+
+mount hdfs:
+
+ubuntu >= 14:
+```sudo wget 'https://archive.cloudera.com/cdh5/ubuntu/trusty/amd64/cdh/cloudera.list' \
+    -O /etc/apt/sources.list.d/cloudera.list
+```
+
+debian wheezy:
+```
+sudo wget 'https://archive.cloudera.com/cdh5/debian/wheezy/amd64/cdh/cloudera.list' \
+    -O /etc/apt/sources.list.d/cloudera.list 
+```
+
+``sudo apt-get install hadoop-hdfs-namenode``
+
+
+```
+mkdir ~/hdfs
+hadoop-fuse-dfs dfs://localhost:9000 ~/hdfs
+```
