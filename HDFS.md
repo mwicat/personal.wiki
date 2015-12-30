@@ -41,4 +41,4 @@ namenode: http://localhost:50070/
 
 datanode: http://localhost:50075/
 
-
+wehdfs: http://localhost:50070/webhdfs/v1/?op=GETHOMEDIRECTORY
