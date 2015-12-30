@@ -34,6 +34,7 @@ start:
 ``sbin/start-dfs.sh``
 
 namenode: http://localhost:50070/
+
 datanode: http://localhost:50075/
 
 
