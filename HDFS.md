@@ -23,3 +23,17 @@ etc/hadoop/core-site.xml:
     </property>
 </configuration>
 ```
+
+format:
+``bin/hdfs namenode -format``
+
+list nodes:
+``bin/hdfs dfsadmin -report``
+
+start:
+``sbin/start-dfs.sh``
+
+namenode: http://localhost:50070/
+datanode: http://localhost:50075/
+
+
