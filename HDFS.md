@@ -11,7 +11,7 @@ etc/hadoop/core-site.xml:
 </configuration>
 ```
 
-/etc/hadoop/hdfs-site.xml:
+etc/hadoop/hdfs-site.xml:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
