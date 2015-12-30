@@ -57,7 +57,7 @@ sudo wget 'https://archive.cloudera.com/cdh5/debian/wheezy/amd64/cdh/cloudera.li
     -O /etc/apt/sources.list.d/cloudera.list 
 ```
 
-``sudo apt-get install hadoop-hdfs-namenode``
+``sudo apt-get install hadoop-hdfs-fuse``
 
 
 ```
