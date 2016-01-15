@@ -10,7 +10,7 @@ etc/hadoop/core-site.xml:
     </property>
     <property>
         <name>hadoop.tmp.dir</name>
-        <value>/hdfs</value>
+        <value>/storage/hadoop</value>
     </property>
 </configuration>
 ```
