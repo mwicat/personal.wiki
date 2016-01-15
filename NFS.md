@@ -2,6 +2,9 @@
 
 
 /etc/exports
-``/export       192.168.1.0/24(rw,fsid=0,insecure,no_subtree_check,async)``
+``/export       10.0.0.0/8(rw,fsid=0,insecure,no_subtree_check,async)``
 
 ``sudo exportfs -ra``
+
+
+``sudo mount 192.168.1.42:/export /mnt``
