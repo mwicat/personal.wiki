@@ -8,6 +8,10 @@ etc/hadoop/core-site.xml:
         <name>fs.defaultFS</name>
         <value>hdfs://localhost:9000</value>
     </property>
+    <property>
+        <name>hadoop.tmp.dir</name>
+        <value>/hdfs</value>
+    </property>
 </configuration>
 ```
 
