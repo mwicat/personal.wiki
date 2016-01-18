@@ -29,6 +29,14 @@ etc/hadoop/hdfs-site.xml:
         <name>dfs.webhdfs.enabled</name>
         <value>true</value>
     </property>
+    <property>
+         <name>dfs.namenode.http-address</name>
+         <value>localhost:50070</value>
+    </property>
+    <property>
+         <name>dfs.namenode.secondary.http-address</name>
+         <value>localhost:50090</value>
+    </property>
 </configuration>
 ```
 
