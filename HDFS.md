@@ -76,3 +76,10 @@ sudo wget 'https://archive.cloudera.com/cdh5/debian/wheezy/amd64/cdh/cloudera.li
 mkdir ~/hdfs
 sudo hadoop-fuse-dfs dfs://localhost:9000 ~/hdfs
 ```
+
+## Reset hdfs
+
+```
+rm -rf /storage/hadoop/*
+bin/hdfs namenode -format
+```
