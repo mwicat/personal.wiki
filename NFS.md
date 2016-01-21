@@ -12,3 +12,7 @@ Restart:
 Mount:
 
 ``sudo mount 192.168.1.42:/export /mnt``
+
+Fstab:
+
+``192.168.1.42:/export /mnt nfs auto 0 0``
