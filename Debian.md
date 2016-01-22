@@ -80,10 +80,16 @@ deb http://download.virtualbox.org/virtualbox/debian trusty contrib
 
 ``sudo apt-get install spotify-client google-chrome-stable virtualbox-4.3 rabbitmq-server mongodb keepassx emacs pidgin default-jdk default-jre``
 
-## Build debian package
+## Build debian package from source without manifest
 
 ```
 sudo apt-get install build-essential fakeroot devscripts debhelper
 dch --create -v 0.11.1 --package circus
 fakeroot debian/rules binary
+```
+
+## Build debian package from manifest (debian/*)
+
+```
+dpkg-buildpackage -us -uc
 ```
