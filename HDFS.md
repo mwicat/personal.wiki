@@ -83,6 +83,10 @@ mkdir ~/hdfs
 sudo hadoop-fuse-dfs dfs://localhost:9000 ~/hdfs
 ```
 
+/etc/fstab:
+
+``hadoop-fuse-dfs#dfs://localhost:9000 /storage/hdfs fuse allow_other,usetrash,rw 2 0``
+
 ## Reset hdfs
 
 ```
