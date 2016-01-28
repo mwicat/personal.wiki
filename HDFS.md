@@ -64,13 +64,18 @@ webhdfs: http://localhost:50070/webhdfs/v1/?op=GETHOMEDIRECTORY
 ## mount hdfs:
 
 ubuntu >= 14:
-```
+
+```	
+wget https://archive.cloudera.com/cdh5/ubuntu/trusty/amd64/cdh/archive.key -O archive.key
+sudo apt-key add archive.key
 sudo wget 'https://archive.cloudera.com/cdh5/ubuntu/trusty/amd64/cdh/cloudera.list' \
     -O /etc/apt/sources.list.d/cloudera.list
 ```
 
 debian wheezy:
 ```
+wget https://archive.cloudera.com/cdh5/debian/wheezy/amd64/cdh/archive.key -O archive.key
+sudo apt-key add archive.key
 sudo wget 'https://archive.cloudera.com/cdh5/debian/wheezy/amd64/cdh/cloudera.list' \
     -O /etc/apt/sources.list.d/cloudera.list 
 ```
