@@ -1,3 +1,5 @@
+## Hadoop config
+
 etc/hadoop/core-site.xml:
 
 ```xml
@@ -40,6 +42,8 @@ etc/hadoop/hdfs-site.xml:
 </configuration>
 ```
 
+## Operations
+
 format:
 ``bin/hdfs namenode -format``
 
@@ -49,13 +53,15 @@ list nodes:
 start:
 ``sbin/start-dfs.sh``
 
+## URLs
+
 namenode: http://localhost:50070/
 
 datanode: http://localhost:50075/
 
 webhdfs: http://localhost:50070/webhdfs/v1/?op=GETHOMEDIRECTORY
 
-mount hdfs:
+## mount hdfs:
 
 ubuntu >= 14:
 ```
