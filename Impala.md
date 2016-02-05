@@ -26,3 +26,8 @@ sudo apt-get install hive hive-metastore hive-server2
 <description>MetaStore Client socket timeout in seconds</description>
 </property>
 ```
+
+```bash
+cd /opt/hadoop/etc/hadoop/
+cp core-site.xml hdfs-site.xml /etc/impala/conf
+```
