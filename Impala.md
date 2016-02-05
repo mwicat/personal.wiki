@@ -12,3 +12,17 @@ sudo apt-get install impala impala-server impala-state-store impala-catalog
 ```bash
 sudo apt-get install hive hive-metastore hive-server2
 ```
+
+/etc/impala/hive-site.xml
+
+```
+<property>
+<name>hive.metastore.uris</name>
+<value>thrift://localhost:9083</value>
+</property>
+<property>
+<name>hive.metastore.client.socket.timeout</name>
+<value>3600</value>
+<description>MetaStore Client socket timeout in seconds</description>
+</property>
+```
