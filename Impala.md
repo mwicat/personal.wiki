@@ -6,3 +6,9 @@ sudo wget http://archive.cloudera.com/impala/debian/wheezy/amd64/impala/cloudera
 apt-get update
 sudo apt-get install impala impala-server impala-state-store impala-catalog
 ```
+
+### Install Hive
+
+```bash
+sudo apt-get install hive hive-metastore hive-server2
+```
