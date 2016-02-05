@@ -15,7 +15,7 @@ sudo apt-get install hive hive-metastore hive-server2
 
 /etc/impala/hive-site.xml
 
-```
+```xml
 <property>
 <name>hive.metastore.uris</name>
 <value>thrift://localhost:9083</value>
