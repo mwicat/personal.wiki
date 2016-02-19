@@ -46,3 +46,11 @@ sudo apt-get install hive hive-metastore hive-server2
 cd /opt/hadoop/etc/hadoop/
 cp core-site.xml hdfs-site.xml /etc/impala/conf
 ```
+
+## Start Impala
+
+```bash
+sudo /etc/init.d/impala-state-store start
+sudo /etc/init.d/impala-catalog start
+sudo /etc/init.d/impala-server start
+```
