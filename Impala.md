@@ -1,3 +1,6 @@
+http://www.cloudera.com/documentation/cdh/5-1-x/Impala/Installing-and-Using-Impala/ciiu_cm_installation.html#cm_installation
+http://www.cloudera.com/documentation/cdh/5-1-x/Impala/Installing-and-Using-Impala/ciiu_noncm_installation.html#noncm_installation
+
 ## Install
 
 ```bash
