@@ -20,6 +20,17 @@ apt-get update
 sudo apt-get install impala impala-server impala-state-store impala-catalog impala-shell
 ```
 
+### Install postgres metastore
+
+http://www.cloudera.com/documentation/enterprise/latest/topics/cm_ig_extrnl_pstgrs.html?scroll=cmig_topic_5_6
+
+```bash
+sudo apt-get install postgresql
+sudo service postgresql start
+sudo service postgresql initdb
+echo 'host all all 127.0.0.1/32 md5' | sudo tee -a /var/lib/pgsql/data or /etc/postgresql/8.4/main
+```
+
 ### Install Hive
 
 http://www.cloudera.com/documentation/enterprise/latest/topics/cdh_ig_hive_install.html
