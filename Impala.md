@@ -28,7 +28,7 @@ http://www.cloudera.com/documentation/enterprise/latest/topics/cdh_ig_hive_insta
 sudo apt-get install hive hive-metastore hive-server2
 ```
 
-/etc/impala/hive-site.xml
+/etc/impala/conf/hive-site.xml
 
 ```xml
 <property>
@@ -50,7 +50,16 @@ cp core-site.xml hdfs-site.xml /etc/impala/conf
 ## Start Impala
 
 ```bash
-sudo /etc/init.d/impala-state-store start
-sudo /etc/init.d/impala-catalog start
-sudo /etc/init.d/impala-server start
+sudo /etc/init.d/impala-state-store start # one node
+sudo /etc/init.d/impala-catalog start # one node
+sudo /etc/init.d/impala-server start # all nodes
 ```
+
+## Using Impala
+
+- http://www.cloudera.com/documentation/cdh/5-1-x/Impala/Installing-and-Using-Impala/ciiu_tutorial.html#tutorial
+- 
+
+## Debugging
+
+/var/logs/impalad/
