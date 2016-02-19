@@ -8,7 +8,7 @@ etc/hadoop/core-site.xml:
 <configuration>
     <property>
         <name>fs.defaultFS</name>
-        <value>hdfs://localhost:9000</value>
+        <value>hdfs://localhost:8020</value>
     </property>
     <property>
         <name>hadoop.tmp.dir</name>
@@ -87,12 +87,12 @@ sudo apt-get install hadoop-hdfs-fuse
 
 ```
 mkdir ~/hdfs
-sudo hadoop-fuse-dfs dfs://localhost:9000 ~/hdfs
+sudo hadoop-fuse-dfs dfs://localhost:8020 ~/hdfs
 ```
 
 /etc/fstab:
 
-``hadoop-fuse-dfs#dfs://localhost:9000 /storage/hdfs fuse allow_other,usetrash,rw 2 0``
+``hadoop-fuse-dfs#dfs://localhost:8020 /storage/hdfs fuse allow_other,usetrash,rw 2 0``
 
 ## Reset hdfs
 
