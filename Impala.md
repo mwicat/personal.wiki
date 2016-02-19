@@ -12,6 +12,8 @@ sudo apt-get install impala impala-server impala-state-store impala-catalog
 
 ### Install Hive
 
+http://www.cloudera.com/documentation/enterprise/latest/topics/cdh_ig_hive_install.html
+
 ```bash
 sudo apt-get install hive hive-metastore hive-server2
 ```
