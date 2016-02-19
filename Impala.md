@@ -29,6 +29,8 @@ sudo apt-get install postgresql
 sudo service postgresql start
 sudo service postgresql initdb
 echo 'host all all 127.0.0.1/32 md5' | sudo tee -a /var/lib/pgsql/data or /etc/postgresql/8.4/main
+sudo chkconfig postgresql on
+sudo service postgresql restart
 ```
 
 ### Install Hive
