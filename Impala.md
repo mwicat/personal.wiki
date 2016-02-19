@@ -1,13 +1,23 @@
-- http://www.cloudera.com/documentation/cdh/5-1-x/Impala/Installing-and-Using-Impala/ciiu_cm_installation.html#cm_installation
-- http://www.cloudera.com/documentation/cdh/5-1-x/Impala/Installing-and-Using-Impala/ciiu_noncm_installation.html#noncm_installation
 
-## Install
+## Install Cloudera Hadoop
+
+http://www.cloudera.com/documentation/enterprise/latest/topics/cdh_ig_cdh5_install.html
+
+```bash
+cd /etc/apt/sources.list.d/
+sudo wget https://archive.cloudera.com/cdh5/debian/wheezy/amd64/cdh/cloudera.list -O cloudera.list
+apt-get update
+```
+
+## Install Cloudera Impala
+
+http://www.cloudera.com/documentation/cdh/5-1-x/Impala/Installing-and-Using-Impala/ciiu_noncm_installation.html#noncm_installation
 
 ```bash
 cd /etc/apt/sources.list.d/
 sudo wget http://archive.cloudera.com/impala/debian/wheezy/amd64/impala/cloudera.list -O cloudera-impala.list
 apt-get update
-sudo apt-get install impala impala-server impala-state-store impala-catalog
+sudo apt-get install impala impala-server impala-state-store impala-catalog impala-shell
 ```
 
 ### Install Hive
