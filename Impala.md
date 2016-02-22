@@ -87,3 +87,7 @@ sudo /etc/init.d/impala-server start # all nodes
 Web interface:
 
 http://localhost:25000/
+
+## Optimization
+
+(http://www.cloudera.com/documentation/enterprise/5-4-x/topics/impala_perf_hdfs_caching.html)
