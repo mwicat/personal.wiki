@@ -76,3 +76,7 @@ sudo /etc/init.d/impala-server start # all nodes
 ## Debugging
 
 /var/logs/impalad/
+
+Web interface:
+
+http://localhost:25000/
