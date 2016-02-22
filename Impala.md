@@ -95,4 +95,5 @@ http://localhost:25000/
 ```
 /opt/hadoop/bin/hdfs cacheadmin -addPool sync_cache -owner impala -limit 8000000000
 impala-shell -q "alter table ranks set cached in 'sync_cache' with replication = 2;"
+/opt/hadoop/bin/hdfs cacheadmin -listDirectives -stats
 ```
