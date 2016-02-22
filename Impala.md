@@ -60,6 +60,13 @@ ln -sfn /opt/hadoop/etc/hadoop/core-site.xml /etc/impala/conf/core-site.xml
 ln -sfn /opt/hadoop/etc/hadoop/hdfs-site.xml /etc/impala/conf/hdfs-site.xml
 ```
 
+edit /etc/default/impala:
+
+```
+IMPALA_CATALOG_SERVICE_HOST=127.0.0.1
+IMPALA_STATE_STORE_HOST=127.0.0.1
+```
+
 ## Start Impala
 
 ```bash
