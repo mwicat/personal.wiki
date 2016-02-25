@@ -15,8 +15,9 @@ apt-get install maven protobuf-compiler  build-essential g++ autoconf automake l
 wget 'http://ftp.piotrkosoft.net/pub/mirrors/ftp.apache.org/hadoop/common/hadoop-2.6.2/hadoop-2.6.2-src.tar.gz'
 tar zxf hadoop-2.6.2-src.tar.gz
 cd hadoop-2.6.2
+export JAVA_HOME=/usr/lib/jvm/java-7-oracle
 mvn package -Pdist,native -DskipTests -Dtar
-cp ./hadoop-dist/target/hadoop-2.6.2/lib/native/libhadoop.so ./hadoop-dist/target/hadoop-2.6.2/lib/native/libhdfs.so /usr/local/lib
+cp ./hadoop-dist/target/hadoop-2.6.2/lib/native/* /opt/hadoop/lib/native/
 ```
 
 ## Hadoop config
