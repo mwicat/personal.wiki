@@ -1,7 +1,7 @@
 ## Building native library
 
 ```
-apt-get install maven
+apt-get install maven protobuf-compiler
 wget 'http://ftp.piotrkosoft.net/pub/mirrors/ftp.apache.org/hadoop/common/hadoop-2.6.2/hadoop-2.6.2-src.tar.gz'
 tar zxf hadoop-2.6.2-src.tar.gz
 cd hadoop-2.6.2
