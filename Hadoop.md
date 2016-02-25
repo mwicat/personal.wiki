@@ -109,3 +109,7 @@ bin/hdfs namenode -format
 
 ``/opt/hadoop/bin/hadoop fs -cat /var/tmp/syncanalyst/ranks/part-r-02068-35e5e2a6-0a0f-4fd0-8f26-82b481fa2ba8.snappy.parquet``
 
+
+## Add file to cache
+
+``hdfs cacheadmin -addDirective -path /myfile -pool testPool``
