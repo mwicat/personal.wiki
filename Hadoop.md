@@ -112,4 +112,4 @@ bin/hdfs namenode -format
 
 ## Add file to cache
 
-``hdfs cacheadmin -addDirective -path /myfile -pool testPool``
+``/opt/hadoop/bin/hdfs cacheadmin -addDirective -path /myfile -pool testPool``
