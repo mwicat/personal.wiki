@@ -94,6 +94,7 @@ http://hadoop.apache.org/docs/r2.6.1/hadoop-project-dist/hadoop-hdfs/Centralized
 http://www.cloudera.com/documentation/enterprise/5-4-x/topics/impala_perf_hdfs_caching.html
 
 ```
+/opt/hadoop/bin/hdfs dfsadmin -report
 /opt/hadoop/bin/hdfs cacheadmin -addPool sync_cache -owner impala -limit 8000000000
 impala-shell -q "alter table ranks set cached in 'sync_cache' with replication = 2;"
 /opt/hadoop/bin/hdfs cacheadmin -listDirectives -stats
