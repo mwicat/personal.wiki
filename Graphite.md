@@ -20,6 +20,10 @@ If you want to get rid of metric, stop service e.g. diamon from pushing it and a
 
 ``find /opt/graphite -name '*.log' | xargs tail -F``
 
-## Sniff what is being sent
+## Sniff what is being sent to graphite
 
 ``tcpdump -s0 -w- tcp dst port 2003 | strings``
+
+## Sniff what is being sent to statsd
+
+``tcpdump -s0 -w- udp dst port 8125 | strings``
