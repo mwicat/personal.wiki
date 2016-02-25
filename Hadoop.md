@@ -1,7 +1,18 @@
 ## Building native library
 
+### protobuf 2.5.0
+
 ```
-apt-get install maven protobuf-compiler
+wget 'https://github.com/google/protobuf/releases/download/v2.5.0/protobuf-2.5.0.tar.gz'
+tar xzvf protobuf-2.5.0.tar.gz
+cd protobuf-2.5.0
+./configure
+make
+sudo make install
+```
+
+```
+apt-get install maven protobuf-compiler  build-essential g++ autoconf automake libtool cmake zlib1g-dev pkg-config libssl-dev
 wget 'http://ftp.piotrkosoft.net/pub/mirrors/ftp.apache.org/hadoop/common/hadoop-2.6.2/hadoop-2.6.2-src.tar.gz'
 tar zxf hadoop-2.6.2-src.tar.gz
 cd hadoop-2.6.2
