@@ -1,3 +1,13 @@
+## Building native library
+
+```
+apt-get install maven
+wget 'http://ftp.piotrkosoft.net/pub/mirrors/ftp.apache.org/hadoop/common/hadoop-2.6.2/hadoop-2.6.2-src.tar.gz'
+tar zxf hadoop-2.6.2-src.tar.gz
+cd hadoop-2.6.2
+mvn package -Pdist,native -DskipTests -Dtar
+```
+
 ## Hadoop config
 
 etc/hadoop/core-site.xml:
@@ -39,8 +49,13 @@ etc/hadoop/hdfs-site.xml:
          <name>dfs.namenode.secondary.http-address</name>
          <value>localhost:50090</value>
     </property>
+    <property>
+         <name>dfs.datanode.max.locked.memory</name>
+         <value>8000000000</value>
+    </property>
 </configuration>
 ```
+
 
 ## Operations
 
