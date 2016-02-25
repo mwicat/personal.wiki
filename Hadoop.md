@@ -16,6 +16,7 @@ wget 'http://ftp.piotrkosoft.net/pub/mirrors/ftp.apache.org/hadoop/common/hadoop
 tar zxf hadoop-2.6.2-src.tar.gz
 cd hadoop-2.6.2
 mvn package -Pdist,native -DskipTests -Dtar
+cp ./hadoop-dist/target/hadoop-2.6.2/lib/native/libhadoop.so ./hadoop-dist/target/hadoop-2.6.2/lib/native/libhdfs.so /usr/local/lib
 ```
 
 ## Hadoop config
