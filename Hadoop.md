@@ -36,6 +36,15 @@ etc/hadoop/core-site.xml:
         <name>hadoop.tmp.dir</name>
         <value>/storage/hadoop</value>
     </property>
+<property>
+  <name>dfs.client.read.shortcircuit</name>
+  <value>true</value>
+</property&gt
+
+<property>
+  <name>dfsclient.read.shortcircuit.skip.checksum</name>
+  <value>false</value>
+</property
 </configuration>
 ```
 
@@ -65,6 +74,10 @@ etc/hadoop/hdfs-site.xml:
          <name>dfs.datanode.max.locked.memory</name>
          <value>8000000000</value>
     </property>
+<property>
+  <name>dfs.datanode.hdfs-blocks-metadata.enabled</name>
+  <value>true</value>
+</property>
 </configuration>
 ```
 
