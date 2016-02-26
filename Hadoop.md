@@ -39,12 +39,12 @@ etc/hadoop/core-site.xml:
 <property>
   <name>dfs.client.read.shortcircuit</name>
   <value>true</value>
-</property&gt
+</property>
 
 <property>
   <name>dfsclient.read.shortcircuit.skip.checksum</name>
   <value>false</value>
-</property
+</property>
 </configuration>
 ```
 
