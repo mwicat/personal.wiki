@@ -153,3 +153,11 @@ bin/hdfs namenode -format
 ## Add file to cache
 
 ``/opt/hadoop/bin/hdfs cacheadmin -addDirective -path /myfile -pool testPool``
+
+## Parquet tools
+
+```bash
+git clone git@github.com:Parquet/parquet-mr.git
+cd parquet-mr
+mvn install
+```
