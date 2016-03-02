@@ -1,3 +1,9 @@
+# Change GTK shortcuts
+
+sudo apt-get install gconf-editor
+gconf-editor
+/desktop/gnome/interface/can_change_accels
+
 # Startup
 
 * Tomboy
