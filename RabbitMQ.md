@@ -1,0 +1,7 @@
+## Disable queueing
+
+https://www.rabbitmq.com/blog/2014/01/23/preventing-unbounded-buffers-with-rabbitmq/
+
+```bash
+rabbitmqctl set_policy no-queue "^your_queue_name$" '{"max-length":0}' --apply-to queues
+```
