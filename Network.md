@@ -1,5 +1,12 @@
 ## NAT Router
 
+## wireshark in terminal
+
+```
+sudo apt-get install tshark
+tshark -f 'ip host my host' -Tfields -e amqp.method.arguments.routing_key
+```
+
 ## Network speed
 
 box1:
