@@ -4,7 +4,7 @@
 
 ```
 sudo apt-get install tshark
-tshark -f 'ip host my host' -Tfields -e amqp.method.arguments.routing_key
+tshark -l -f 'ip host myhost' -Tfields -e amqp.method.arguments.routing_key -R 'amqp.method.method == 30' | pv -l > /dev/null
 ```
 
 ## Network speed
