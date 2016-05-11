@@ -1,6 +1,18 @@
 ## NAT Router
 
+## Network speed
 
+box1:
+```
+sudo apt-get install iperf
+iperf -s
+```
+
+box2:
+```
+sudo apt-get install iperf
+iperf -c box1
+```
 
 ## HTTP/HTTPS gateway
 
