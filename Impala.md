@@ -7,6 +7,7 @@ http://www.cloudera.com/documentation/enterprise/latest/topics/cdh_ig_cdh5_insta
 cd /etc/apt/sources.list.d/
 sudo wget https://archive.cloudera.com/cdh5/debian/wheezy/amd64/cdh/cloudera.list -O cloudera.list
 apt-get update
+sudo apt-get install hadoop
 ```
 
 ## Install Cloudera Impala
