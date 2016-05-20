@@ -1,6 +1,6 @@
 ## Runlevel editor
 
-``sudo apt-get install sysv-rc-config``
+``sudo apt-get install sysv-rc-config rcconf``
 
 enable:
 
