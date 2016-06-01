@@ -1,6 +1,6 @@
 ## GELF
 
-```
+```ruby
 input {
 
     gelf {
