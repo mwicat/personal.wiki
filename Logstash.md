@@ -1,3 +1,25 @@
+## GELF
+
+```
+input {
+
+    gelf {
+        host    => '0.0.0.0'
+        port    => 12201
+        type    => "gelf"
+    }
+
+}
+
+filter {
+
+}
+	
+output {
+        stdout { codec => 'rubydebug' }
+}
+```
+
 ## Drop event
 
 ```
