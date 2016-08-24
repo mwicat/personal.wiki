@@ -260,6 +260,13 @@ tokenize.word_tokenize('fajnie, co nie?')
 ``sudo pip install python-dateutil``
 
 ```python
-from dateutil.parser import parse
-parse(timestamp)
+from dateutil.parser import parse as parse_date
+parse_date('21 Aug')
+```
+
+``sudo pip install python-datemath``
+
+```python
+from datemath.parser import parse as parse_datemath
+parse_datemath('now-2d')
 ```
