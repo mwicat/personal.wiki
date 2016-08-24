@@ -267,6 +267,6 @@ parse_date('21 Aug')
 ``sudo pip install python-datemath``
 
 ```python
-from datemath.parser import parse as parse_datemath
+from datemath import parse as parse_datemath
 parse_datemath('now-2d')
 ```
