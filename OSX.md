@@ -1,3 +1,7 @@
+## Bootstrap
+
+``brew install ffmpeg gnu-sed parallel wine p7zip wget htop``
+
 ## Locate
 
 ``sudo ln -s /usr/libexec/locate.updatedb /usr/local/bin/updatedb``
