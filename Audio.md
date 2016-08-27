@@ -1,3 +1,7 @@
+## Transcode files
+
+ls *ogg | parallel ffmpeg -i {} ../wav/{.}.wav
+
 ## Guess file format
 
 http://www.headbands.com/gspot/v26x/GSpot270a.zip
