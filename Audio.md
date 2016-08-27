@@ -2,6 +2,10 @@
 
 http://www.headbands.com/gspot/v26x/GSpot270a.zip
 
+## Convert flstudio ogg-wav to ogg
+
+``def conv(fn): d = open(fn, 'rb').read(); open(fn.replace('wav', 'ogg'), 'wb').write(d[d.find('OggS'):])``
+
 ## Disable pulseaudio
 
 Edit /etc/pulse/client.conf:
