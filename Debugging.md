@@ -71,3 +71,11 @@ Does not include preprocessor macro info.
 ### Disable breakpoint
 
 ``disable N``
+
+### Sysdig
+
+```
+wget https://s3.amazonaws.com/download.draios.com/stable/deb/stable-amd64/sysdig-0.10.1-x86_64.deb
+sudo apt-get install dkms linux-headers-`uname -r`
+sudo dpkg -i sysdig-0.10.1-x86_64.deb
+```
