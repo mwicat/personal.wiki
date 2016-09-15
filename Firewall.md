@@ -1,7 +1,11 @@
 ## block incoming http except ip
 
-``iptables -A INPUT -p tcp --destination-port 80 -j DROP -s ! 1.2.3.4``
+```
+iptables -A INPUT ! -s myip -p tcp --destination-port 80 -j DROP
+```
 
 ## remove rule
 
-``iptables -D INPUT -p tcp --destination-port 80 -j DROP -s ! 1.2.3.4``
+```
+iptables -D INPUT ! -s myip -p tcp --destination-port 80 -j DROP
+```
