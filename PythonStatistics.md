@@ -74,3 +74,29 @@ s2 = s.cumsum()
 s2.plot(grid=True)
 plt.show()
 ```
+
+## Show multiple time datas
+
+```python
+import pandas as pd
+import matplotlib.pyplot as plt
+import matplotlib
+matplotlib.style.use('ggplot')
+
+dfs = []
+
+for num, statfile in enumerate(args.statfiles):
+    stats = pickle.load(open(statfile))
+    ts = stats['timestamps']
+    s = pd.Series(index=[x-ts[0] for x in ts], data=1)
+    s2 = s.cumsum()
+    dfs.append(s2.to_frame(statfile))
+
+df = pd.concat(dfs).sort_index().fillna(method='ffill')
+
+ax = df.plot(grid=True)
+ax.set_xlabel("time [s]")
+ax.set_ylabel("# requests")
+
+plt.show()
+```
