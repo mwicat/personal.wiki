@@ -59,3 +59,18 @@ tbl_str = '\n'.join(['>= %d%%\t%d' % (x, y) for x, y in tbl_data])
         (row.__dict__ for row in user_entities),
         columns=user_entities[0].__dict__.keys())
 ```
+
+## Show time data
+
+```python
+import pandas as pd
+import matplotlib.pyplot as plt
+import matplotlib
+matplotlib.style.use('ggplot')
+stats = pickle.load(open(args.stats))
+ts = stats['timestamps']
+s = pd.Series(index=[pd.to_datetime(x, unit='s') for x in ts], data=1)
+s2 = s.cumsum()
+s2.plot(grid=True)
+plt.show()
+```
