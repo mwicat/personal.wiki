@@ -16,8 +16,12 @@ conn.close()
 
 
 ```python
+from collections import namedtuple
+User = namedtuple('User', 'user_id data_type count size')
+users = [User('user', 10, 20, 30) for _ in xrange(10)]
+
 import pandas as pd
-df = pd.DataFrame(stats, columns=['user_id', 'data_type', 'count', 'size'])
+df = pd.DataFrame(users, columns=User._fields)
 df.to_pickle('storage.pkl')
 
 df = pd.read_pickle('storage.pkl')
