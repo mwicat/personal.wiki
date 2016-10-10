@@ -104,3 +104,8 @@ ax.set_ylabel("# requests")
 
 plt.show()
 ```
+
+## Filter dataframe
+
+``df[(df.A == 1) & (df.D == 6)]``
+``df.query('a>0 and 0<b<2')``
