@@ -2,7 +2,7 @@
 
 ``ls * | parallel ffmpeg -i {} wav/{.}.wav``
 
-``ls * | parallel ffmpeg -b:a 256k -i {} mp3/{.}.mp3``
+``ls * | parallel ffmpeg -i {} -b:a 256k mp3/{.}.mp3``
 
 ## Guess file format
 
