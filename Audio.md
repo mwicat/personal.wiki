@@ -1,6 +1,8 @@
 ## Transcode files
 
-ls *ogg | parallel ffmpeg -i {} ../wav/{.}.wav
+``ls * | parallel ffmpeg -i {} wav/{.}.wav``
+
+``ls * | parallel ffmpeg -b:a 256k -i {} mp3/{.}.mp3``
 
 ## Guess file format
 
