@@ -1,3 +1,12 @@
+## Process limits
+
+### list
+``cat /proc/`pgrep -f org.apache.spark.deploy.worker.Worker`/limits``
+
+### set
+
+``ulimit -n 10240``
+
 ## Available memory
 
 ``free -mk``
