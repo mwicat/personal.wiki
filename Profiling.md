@@ -9,5 +9,5 @@ print h
 
 ```python
 import objgraph
-objgraph.by_type('myclass')
+objs = objgraph.by_type('myclass')
 ```
