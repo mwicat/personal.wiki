@@ -10,4 +10,5 @@ print h
 ```python
 import objgraph
 objs = objgraph.by_type('myclass')
+objgraph.show_backrefs(objgraph.by_type('myclass')[0])
 ```
