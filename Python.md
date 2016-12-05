@@ -270,3 +270,31 @@ parse_date('21 Aug')
 from datemath import parse as parse_datemath
 parse_datemath('now-2d')
 ```
+
+## setup.py
+
+```python
+#!/usr/bin/env python
+
+from setuptools import find_packages, setup
+
+setup(name='relmaker',
+      version='0.0.1',
+      description='a tool',
+      author='mwicat',
+      author_email='mwicat at gmail.com',
+      url='http://URL',
+      packages=find_packages(),
+      package_data={'relmaker': ['templates/*']},
+      include_package_data=True,
+      zip_safe=False,
+      install_requires=[
+          'argh>=0.24.1',
+          'argcomplete',
+          'requests',
+          'pygments'
+      ],
+      entry_points={'console_scripts': [
+          'relmaker = relmaker.main:main'],
+      })
+```
