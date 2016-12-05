@@ -88,14 +88,16 @@ Usage:
 
 ```bash
 logging=0
+jump=
 
 if [ "$#" -eq 0 ]; then
     show_usage >&2; exit
 fi
 
-while getopts "lch" opt; do
+while getopts "lj:h" opt; do
     case "$opt" in
     l) logging=1 ;;
+    j) jump="$OPTARG" ;;
     h) show_usage >&2; exit ;;
     esac
 done
