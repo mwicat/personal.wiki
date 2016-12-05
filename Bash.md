@@ -87,15 +87,18 @@ Usage:
 ## Options
 
 ```bash
-dbhost=localhost
-dbname=mydb
+logging=0
 
-while getopts h:d: name; do
-    case "$name" in
-	h) dbhost="$OPTARG";;
+if [ "$#" -eq 0 ]; then
+    show_usage >&2; exit
+fi
+
+while getopts "lch" opt; do
+    case "$opt" in
+    l) logging=1 ;;
+    h) show_usage >&2; exit ;;
     esac
 done
 
-shift $(($OPTIND - 1))
-host="$1"
+shift $((OPTIND-1))
 ```
