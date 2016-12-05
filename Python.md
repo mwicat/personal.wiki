@@ -298,3 +298,15 @@ setup(name='relmaker',
           'relmaker = relmaker.main:main'],
       })
 ```
+
+### syntax color pygments
+
+
+```python
+from pygments import highlight
+from pygments.lexers import get_lexer_by_name
+from pygments.formatters import get_formatter_by_name
+
+def hl(data, format):
+    return highlight(data, get_lexer_by_name(format), get_formatter_by_name('terminal'))
+```
