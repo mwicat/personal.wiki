@@ -1,4 +1,10 @@
-Install script dependencies:
+## Dump variable
+
+```perl
+use Data::Dumper; print Dumper($foo);
+```
+
+## Install script dependencies
 
 ```bash
 wget http://beyondgrep.com/ack-2.12-single-file -O ~/bin/ack
