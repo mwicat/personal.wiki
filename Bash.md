@@ -5,6 +5,18 @@ SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
 ```
 
 
+## User prompt
+
+```bash
+read -p "OK? (Y/n): " -r
+echo
+if ! [[ $REPLY =~ ^[Nn]$ ]]
+then
+    echo "ok!"
+    exit
+fi
+```
+
 ## Prompt
 
 ```
