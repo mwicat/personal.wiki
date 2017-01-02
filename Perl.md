@@ -1,7 +1,7 @@
 ## Dump variable
 
 ```perl
-use Data::Dumper; print Dumper($foo);
+use Data::Dumper; warn Dumper($foo);
 ```
 
 ## Install script dependencies
