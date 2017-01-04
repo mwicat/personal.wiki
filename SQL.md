@@ -6,7 +6,7 @@ sudo apt-get install python-mysql.connector
 
 ```python
 import mysql.connector
-cnx = mysql.connector.connect(database='download')
+cnx = mysql.connector.connect(user='root', database='download')
 cursor = cnx.cursor()
 query = "SELECT * from download"
 cursor.execute(query)
