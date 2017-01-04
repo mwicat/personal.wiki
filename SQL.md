@@ -15,6 +15,12 @@ for row in cursor:
   print row
 ```
 
+### get columns
+
+```python
+print ', '.join(r[0] for r in cursor.description)
+```
+
 ## sqlite
 ### Update datetime rows
 
