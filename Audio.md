@@ -4,6 +4,12 @@
 
 ``ls * | parallel ffmpeg -i {} -b:a 256k mp3/{.}.mp3``
 
+## Show audio info
+
+### mac
+
+``afinfo *``
+
 ## Guess file format
 
 http://www.headbands.com/gspot/v26x/GSpot270a.zip
