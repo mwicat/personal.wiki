@@ -1,3 +1,20 @@
+## python mysql
+
+```bash
+sudo apt-get install python-mysql.connector
+```
+
+```python
+import mysql.connector
+cnx = mysql.connector.connect(database='download')
+cursor = cnx.cursor()
+query = "SELECT * from download"
+cursor.execute(query)
+
+for row in cursor:
+  print row
+```
+
 ## sqlite
 ### Update datetime rows
 
