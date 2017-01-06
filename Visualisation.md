@@ -3,7 +3,7 @@
 ### Memory usage
 
 ```bash
-sudo apt-get install feedgnuplot
+sudo apt-get install gnuplot feedgnuplot
 while true; do ps -p `pgrep -of Live` -o %cpu; done | feedgnuplot --lines
 ```
 
