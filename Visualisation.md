@@ -3,6 +3,7 @@
 ### Memory usage
 
 ```bash
+# osx brew install gnuplot --with-qt
 sudo apt-get install gnuplot feedgnuplot
 while true; do ps -p `pgrep -of Live` -o %cpu; done | feedgnuplot --lines
 ```
