@@ -4,7 +4,7 @@
 
 ```bash
 sudo apt-get install feedgnuplot
-while true; do echo 5; sleep 1; done | feedgnuplot --lines
+while true; do ps -p `pgrep -of Live` -o %cpu; done | feedgnuplot --lines
 ```
 
 ### Plotutils
