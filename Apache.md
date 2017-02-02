@@ -22,3 +22,31 @@ df = pd.DataFrame(line_parser(line) for line in sys.stdin)
 df.index = df.time_received_datetimeobj
 df.to_msgpack('storage.msg')
 ```
+
+```python
+{'pid': '6113',
+ 'remote_host': '127.0.0.1',
+ 'remote_logname': '-',
+ 'remote_user': '',
+ 'request_first_line': 'GET / HTTP/1.1',
+ 'request_header_referer': 'https://example.com/',
+ 'request_header_user_agent': 'Mozilla/5.0 (X11; U; Linux x86_64; en-US; rv:1.9.2.18)',
+ 'request_header_user_agent__browser__family': 'Other',
+ 'request_header_user_agent__browser__version_string': '',
+ 'request_header_user_agent__is_mobile': False,
+ 'request_header_user_agent__os__family': 'Linux',
+ 'request_header_user_agent__os__version_string': '',
+ 'request_http_ver': '1.1',
+ 'request_method': 'GET',
+ 'request_url': '/',
+ 'response_bytes_clf': '3478',
+ 'status': '200',
+ 'time_received': '[16/Aug/2013:15:45:34 +0000]',
+ 'time_received_datetimeobj': datetime.datetime(2013, 8, 16, 15, 45, 34),
+ 'time_received_isoformat': '2013-08-16T15:45:34',
+ 'time_received_tz_datetimeobj': datetime.datetime(2013, 8, 16, 15, 45, 34, tzinfo='0000'),
+ 'time_received_tz_isoformat': '2013-08-16T15:45:34+00:00',
+ 'time_received_utc_datetimeobj': datetime.datetime(2013, 8, 16, 15, 45, 34, tzinfo='0000'),
+ 'time_received_utc_isoformat': '2013-08-16T15:45:34+00:00',
+ 'time_us': '1966093'}
+```
