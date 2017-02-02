@@ -51,3 +51,50 @@ df.to_msgpack('storage.msg')
  'time_received_utc_isoformat': '2013-08-16T15:45:34+00:00',
  'time_us': '1966093'}
 ```
+
+## Parse with pyspark
+
+```python
+import apache_log_parser
+from pyspark.sql import Row
+
+fn = '/tmp/apache.log'
+line_parser = apache_log_parser.make_parser("%v %h %l %u %t \"%r\" %>s %b \"%{Referer}i\" \"%{User-Agent}i\"")
+
+def parse(line):
+    d = line_parser(line)
+    r = {
+        'date': d['time_received_datetimeobj'].replace(tzinfo=None),
+        'browser_family': d['request_header_user_agent__browser__family'],
+        'browser_version': d['request_header_user_agent__browser__version_string'],
+        'mobile': d['request_header_user_agent__is_mobile'],
+        'browser_os': d['request_header_user_agent__os__family']
+    }
+    return Row(**r)
+
+df = sc.textFile(fn).map(parse).toDF()
+print 'parsed'
+
+df.registerTempTable("logs")
+
+query = """
+select year(date) as year, month(date) as month, count(*) as visits
+from logs
+group by year(date), month(date)
+order by year(date), month(date)
+"""
+
+visits_by_month = sqlContext.sql(query).toPandas()
+print visits_by_browser.to_string(index=False)
+
+
+query = """
+select browser_family, browser_version, mobile, browser_os, count(*) as visits
+from logs
+group by browser_family, browser_version, mobile, browser_os
+order by browser_family, browser_version, mobile, browser_os
+"""
+
+visits_by_browser = sqlContext.sql(query).toPandas()
+print visits_by_browser.nlargest(25, 'visits').to_string(index=False)
+```
