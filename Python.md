@@ -310,3 +310,20 @@ from pygments.formatters import get_formatter_by_name
 def hl(data, format):
     return highlight(data, get_lexer_by_name(format), get_formatter_by_name('terminal'))
 ```
+
+### Parse url query
+
+```python
+import urlparse
+url = 'http://foo.appspot.com/abc?def=ghi'
+parsed = urlparse.urlparse(url)
+u = urlparse.parse_qs(parsed.query)
+print u['def']
+```
+
+```python
+from furl import furl
+url = 'http://www.google.com/?one=1&two=2'
+f = furl(url)
+print f.args['three']
+```
