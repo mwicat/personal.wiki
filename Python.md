@@ -332,7 +332,7 @@ print f.args['three']
 
 http://lxml.de/3.7/api/index.html
 
-```
+```python
 url = 'http://econpy.pythonanywhere.com/ex/001.html'
 params = {'a': 2}
 page = requests.get(url, params=params)
