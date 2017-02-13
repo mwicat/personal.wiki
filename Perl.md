@@ -1,3 +1,10 @@
+## Serialize to json
+
+```perl
+use JSON;
+print to_json($data, { pretty => 1 } );
+```
+
 ## Dump variable
 
 ```perl
