@@ -332,11 +332,14 @@ print f.args['three']
 
 http://lxml.de/3.7/api/index.html
 
+``sudo pip install lxml cssselect``
+
 ```python
+from lxml import html
 url = 'http://econpy.pythonanywhere.com/ex/001.html'
 params = {'a': 2}
 page = requests.get(url, params=params)
 tree = html.fromstring(page.content)
-for div in doc.cssselect('a'):
+for div in tree.cssselect('a'):
     print '%s: %s' % (div.text_content(), div.get('href'))
 ```
