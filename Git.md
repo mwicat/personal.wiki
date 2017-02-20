@@ -5,4 +5,10 @@
 
 # Fetch remote branch
 
-git fetch origin other-branch
+``git fetch origin other-branch``
+
+# Show unpushed commits
+
+``git log origin/master..HEAD``
+
+``git diff origin/master..HEAD``
