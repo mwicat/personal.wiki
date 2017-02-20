@@ -9,6 +9,6 @@
 
 # Show unpushed commits
 
-``git log origin/master..HEAD``
+``git log origin/master..HEAD --stat``
 
 ``git diff origin/master..HEAD``
