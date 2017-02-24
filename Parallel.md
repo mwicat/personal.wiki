@@ -1,3 +1,7 @@
+## parallel command
+
+``cat urls.lst | parallel -j100 wget``
+
 ## parallel ssh
 
 ``parallel-ssh -o results -H host1 -H host2 hostname``
