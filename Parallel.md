@@ -1,6 +1,6 @@
 ## parallel command
 
-``cat urls.lst | parallel -j100 wget``
+``cat urls.lst | parallel -j100 wget {}``
 
 ## parallel ssh
 
