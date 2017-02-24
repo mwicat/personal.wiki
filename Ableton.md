@@ -1,4 +1,10 @@
-Log file:
+## Read ALS project file
+
+```
+gzip -cd Sample\ Creation\ \(alijamieson.co.uk\).als > project.xml
+```
+
+## Log file:
 
 * osx
 `~/Library/Preferences/Ableton/Live 9.0.4/Log.txt`
