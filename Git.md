@@ -12,3 +12,14 @@
 ``git log origin/master..HEAD --stat``
 
 ``git diff origin/master..HEAD``
+
+# Git remove untracked files
+
+## check
+
+``git clean -n``
+
+## force
+
+``git clean -f``
+
