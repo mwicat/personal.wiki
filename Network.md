@@ -212,3 +212,8 @@ tar zxf sakis3g.tar.gz
 chmod +x sakis3g
 sudo ./sakis3g --interactive
 ```
+
+## Ports
+
+- rdesktop 3389
+- vnc 5900
