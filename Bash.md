@@ -109,7 +109,12 @@ Usage:
 logging=0
 jump=
 
-if [ "$#" -eq 0 ]; then
+function show_usage() {
+    echo "Usage: `basename $0` MYARG"
+    echo "Example: `basename $0` myarg"
+}
+
+if [ "$#" -neq 1 ]; then
     show_usage >&2; exit
 fi
 
