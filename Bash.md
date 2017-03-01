@@ -114,7 +114,7 @@ function show_usage() {
     echo "Example: `basename $0` myarg"
 }
 
-if [ "$#" -neq 1 ]; then
+if [ "$#" -ne 1 ]; then
     show_usage >&2; exit
 fi
 
