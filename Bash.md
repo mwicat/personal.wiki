@@ -114,9 +114,6 @@ function show_usage() {
     echo "Example: `basename $0` myarg"
 }
 
-if [ "$#" -ne 1 ]; then
-    show_usage >&2; exit
-fi
 
 while getopts "lj:h" opt; do
     case "$opt" in
@@ -127,4 +124,8 @@ while getopts "lj:h" opt; do
 done
 
 shift $((OPTIND-1))
+
+if [ "$#" -ne 1 ]; then
+    show_usage >&2; exit
+fi
 ```
