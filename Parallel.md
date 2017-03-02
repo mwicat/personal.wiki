@@ -9,3 +9,7 @@
 ## parallel sniff
 
 ``parallel-ssh -h hosts -o results tcpdump -i any -s 0 -U -n -w - 'tcp port 80'``
+
+## rsync
+
+``cat hosts | parallel rsync -avz '{}:/var/log/apache2/other_vhosts_access.log*' {}/``
