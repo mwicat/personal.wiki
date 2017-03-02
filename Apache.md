@@ -1,3 +1,8 @@
+## Gather logs
+
+``cat hosts | parallel rsync -avz '{}:/var/log/apache2/other_vhosts_access.log*' logs/{}/``
+
+
 ## Reload
 
 ``/etc/init.d/apache2/reload``
