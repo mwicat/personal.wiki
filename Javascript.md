@@ -62,3 +62,11 @@ $('select[name=advertiser] option').attr('selected','selected');
 $('select[name=advertiser] option').attr('selected', '');
 $('select[name=advertiser] option[value=1925]').attr('selected', '')
 ```
+
+
+### Foreach
+
+```javascript
+arr.forEach(function (build) {
+});
+```
