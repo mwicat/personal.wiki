@@ -217,3 +217,4 @@ sudo ./sakis3g --interactive
 
 - rdesktop 3389
 - vnc 5900
+- mysql 3306
