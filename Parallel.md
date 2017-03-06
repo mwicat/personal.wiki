@@ -8,6 +8,8 @@
 
 ``parallel-ssh -o results -H host1 -H host2 hostname``
 
+``parallel --no-notice --tagstring {} -k ssh -n {} hostname ::: s{1..15}.mesos.services.ams.osa``
+
 ## parallel sniff
 
 ``parallel-ssh -h hosts -o results tcpdump -i any -s 0 -U -n -w - 'tcp port 80'``
