@@ -8,7 +8,7 @@
 
 ``parallel-ssh -o results -H host1 -H host2 hostname``
 
-``parallel --no-notice --tagstring {} -k ssh -n {} hostname ::: s{1..15}.mesos.services.ams.osa``
+``parallel --no-notice --tagstring {} -k ssh -n {} hostname ::: host{1..4}``
 
 ## parallel sniff
 
