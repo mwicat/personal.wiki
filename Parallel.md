@@ -4,6 +4,8 @@
 
 ## parallel ssh
 
+``parallel -k echo ssh -n {} hostname ::: host{1..4}``
+
 ``parallel-ssh -o results -H host1 -H host2 hostname``
 
 ## parallel sniff
