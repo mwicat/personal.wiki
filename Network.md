@@ -1,3 +1,7 @@
+## Sync directories
+
+``watch -n1 rsync -uavz dir/ host:dir/``
+
 ## NAT Router
 
 ## wireshark in terminal
