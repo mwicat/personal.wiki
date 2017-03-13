@@ -8,7 +8,9 @@
 
 ``parallel-ssh -o results -H host1 -H host2 hostname``
 
-``parallel --no-notice --tagstring {} -k ssh -n {} hostname ::: host{1..4}``
+``parallel --tagstring {} -k ssh -n {} hostname ::: host{1..4}``
+
+``cat hosts | parallel --files --results outdir ssh -n {} 'cat /var/log/* | gzip'``
 
 ## parallel sniff
 
