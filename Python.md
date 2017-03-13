@@ -372,12 +372,15 @@ def prettify_xml(xml_string):
 
 ```python
 import ConfigParser
+import os
 
 RC_NAME = '.nagiosquery'
 RC_FILE = os.path.join(os.path.expanduser('~'), RC_NAME)
 
 cfg = ConfigParser.ConfigParser()
-cfg.read(RC_FILE)
+
+if os.path.exists(RC_FILE):
+    cfg.read(RC_FILE)
 
 try:
     username = cfg.get('credentials', 'username')
