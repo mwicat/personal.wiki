@@ -366,3 +366,23 @@ def prettify_xml(xml_string):
         return = xml.toprettyxml(indent='  ')
 
 ```
+
+## Configuration file
+
+
+```python
+import ConfigParser
+
+RC_NAME = '.nagiosquery'
+RC_FILE = os.path.join(os.path.expanduser('~'), RC_NAME)
+
+cfg = ConfigParser.ConfigParser()
+cfg.read(RC_FILE)
+
+try:
+    username = cfg.get('credentials', 'username')
+    password = cfg.get('credentials', 'password')
+except ConfigParser.Error:
+    username = None
+    password = None
+```
