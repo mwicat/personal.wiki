@@ -21,3 +21,10 @@ Host myhost
      IdentityFile ~/.ssh/id_myhost
 ```
 
+## List ssh keys
+
+``ssh-add -L``
+
+## Remove ssh keys
+
+``ssh-add -D``
