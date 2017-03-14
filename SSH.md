@@ -1,8 +1,12 @@
-Autostart pageant
+## Decrypt ssh key
+
+``openssl rsa -in id_rsa -out id_rsa_dec``
+
+## Autostart pageant
 
 C:\PuTTY\pageant.exe d:\main.key d:\secondary.key
 
-SSH configuration
+## Configuration
 
 ```
 Host *
