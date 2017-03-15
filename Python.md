@@ -389,3 +389,9 @@ except ConfigParser.Error:
     username = None
     password = None
 ```
+
+## Module directory path
+
+```python
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+```
