@@ -93,3 +93,15 @@ fakeroot debian/rules binary
 ```
 dpkg-buildpackage -us -uc
 ```
+
+## Create package from files
+
+https://www.digitalocean.com/community/tutorials/how-to-use-fpm-to-easily-create-packages-in-multiple-formats
+
+```
+sudo apt-get update
+sudo apt-get install ruby-dev build-essential
+sudo gem install fpm
+
+fpm -s dir -t deb -n grafana -v 1.6.1 /var/www/grafana
+```
