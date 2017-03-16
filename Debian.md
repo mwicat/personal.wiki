@@ -105,3 +105,7 @@ sudo gem install fpm
 
 fpm -s dir -t deb -n grafana -v 1.6.1 /var/www/grafana
 ```
+
+## List package contents
+
+``dpkg -c package_file.deb``
