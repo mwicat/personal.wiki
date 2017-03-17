@@ -1,3 +1,14 @@
+## Empty view
+
+```python
+from django.http import HttpResponse
+from django.views import View
+
+class EmptyView(View):
+    def get(self, request):
+        return HttpResponse('')
+```
+
 ## Create user
 
 ```python
