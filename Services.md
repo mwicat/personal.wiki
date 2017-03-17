@@ -1,3 +1,14 @@
+## Ports
+
+- rdesktop 3389
+- vnc 5900
+- mysql 3306
+
+## Directories
+
+- jenkins /var/lib/jenkins
+- mysql /var/lib/mysql/
+
 ## ProFTPd
 
 ### Setup
