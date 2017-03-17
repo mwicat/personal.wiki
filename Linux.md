@@ -123,3 +123,10 @@ sudo mkfs.ext4 /dev/mapper/home
 
 /etc/crypttab:
 ```home                /dev/sda7         none         luks```
+
+### Locate encrypted home
+
+```bash
+export LOCATE_PATH="$HOME/var/mlocate.db"
+alias updatedb2="updatedb -l 0 -o $HOME/var/mlocate.db -U $HOME"
+```
