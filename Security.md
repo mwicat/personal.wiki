@@ -4,7 +4,7 @@ http://www.adercon.com/ac/node/93
 
 ```
 sudo apt-get install ipkungfu
-vi /etc/ipkungfu/services.conf
+sudo vi /etc/ipkungfu/services.conf
 ```
 
 ``ssh:22:tcp:ACCEPT``
