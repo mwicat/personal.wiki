@@ -1,3 +1,14 @@
+## Firewall
+
+http://www.adercon.com/ac/node/93
+
+```
+sudo apt-get install ipkungfu
+vi /etc/ipkungfu/services.conf
+```
+
+``ssh:22:tcp:ACCEPT``
+
 ## Allow only one remote command
 
 .ssh/authorized_keys:
