@@ -1,5 +1,11 @@
 ## Firewall
 
+https://www.howtogeek.com/115116/how-to-configure-ubuntus-built-in-firewall/
+
+```
+sudo apt-get install gufw
+```
+
 https://www.digitalocean.com/community/tutorials/how-to-list-and-delete-iptables-firewall-rules
 
 ### block except ip
@@ -21,15 +27,6 @@ iptables -D INPUT -p tcp --dport 5222 -j REJECT
 iptables -D INPUT -p tcp --dport 443 -s YOUR_IP -j ACCEPT
 iptables -D INPUT -p tcp --dport 443 -j REJECT
 ```
-
-http://www.adercon.com/ac/node/93
-
-```
-sudo apt-get install ipkungfu
-sudo vi /etc/ipkungfu/services.conf
-```
-
-``ssh:22:tcp:ACCEPT``
 
 ## Allow only one remote command
 
