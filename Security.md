@@ -1,5 +1,21 @@
 ## Firewall
 
+### block except ip
+
+iptables -A INPUT -p tcp --dport 5222 -s YOUR_IP -j ACCEPT
+iptables -A INPUT -p tcp --dport 5222 -j REJECT
+
+iptables -A INPUT -p tcp --dport 443 -s YOUR_IP -j ACCEPT
+iptables -A INPUT -p tcp --dport 443 -j REJECT
+
+### unblock ip
+
+iptables -D INPUT -p tcp --dport 5222 -s YOUR_IP -j ACCEPT
+iptables -D INPUT -p tcp --dport 5222 -j REJECT
+
+iptables -D INPUT -p tcp --dport 443 -s YOUR_IP -j ACCEPT
+iptables -D INPUT -p tcp --dport 443 -j REJECT
+
 http://www.adercon.com/ac/node/93
 
 ```
