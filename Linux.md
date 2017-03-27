@@ -1,3 +1,11 @@
+## Full text search
+
+```
+apt-get install codesearch
+cindex /path/dir
+csearch 'my pattern'
+```
+
 ## Add user to group
 
 ``gpasswd -a user group``
