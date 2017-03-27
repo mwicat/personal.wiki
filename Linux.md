@@ -1,3 +1,7 @@
+## Add user to group
+
+``useradd -G group username``
+
 ## Process limits
 
 ### list
