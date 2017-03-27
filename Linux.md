@@ -1,6 +1,6 @@
 ## Add user to group
 
-``useradd -G group username``
+``gpasswd -a user group``
 
 ## Process limits
 
