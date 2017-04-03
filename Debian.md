@@ -10,6 +10,21 @@ disable:
 
 ``sudo update-rc.d service remove``
 
+### GUI
+
+``sudo apt-get install sysv-rc-conf rcconf``
+
+easy:
+
+```
+sudo rcconf
+```
+
+detailed:
+
+```
+sudo sysv-rc-conf
+```
 
 ## Show installation candidates
 
