@@ -23,3 +23,7 @@
 
 ``git clean -f``
 
+# Conflict get ours/theirs
+
+```git checkout --ours -- FILE```
+```git checkout --theirs -- FILE```
