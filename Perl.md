@@ -19,3 +19,10 @@ wget https://raw.github.com/miyagawa/cpanminus/master/cpanm -O ~/bin/cpanm
 perl -c sms.miastoplusa.pl 2>&1 | ack -i "Can't locate ((\w+\/)*(\w+)).pm" --output='$1' | perl -pe "s{/}{::}g" | sudo cpanm
 ```
 
+## Handle errors
+
+```perl
+unless (-e $dest_dir) {
+    mkdir $dest_dir or die "Cannot create path $dest_dir: $!";
+}
+```
