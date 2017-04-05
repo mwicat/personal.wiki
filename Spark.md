@@ -1,3 +1,10 @@
+## Create dataframe
+
+```python
+df = spark.createDataFrame([('alice', 1), ('bob', 2)], ['name', 'age'])
+df.filter(df.name.rlike('alice|bob') & (df.age < 20)).collect()
+```
+
 ## Get first partition:
 
 ```python
