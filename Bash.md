@@ -1,6 +1,8 @@
 ## Default value for variable
 
-```USE_PYSPARK=${USE_PYSPARK:-1}```
+```bash
+USE_PYSPARK=${USE_PYSPARK:-1}
+```
 
 ## Get script directory
 
