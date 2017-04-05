@@ -5,6 +5,12 @@ df = spark.createDataFrame([('alice', 1), ('bob', 2)], ['name', 'age'])
 df.filter(df.name.rlike('alice|bob') & (df.age < 20)).collect()
 ```
 
+## Save/load
+
+```
+df = spark.read.load("/var/tmp/users.parquet")
+df.write.save("/var/tmp/users.parquet")
+
 ## Get first partition:
 
 ```python
