@@ -12,6 +12,10 @@ df = spark.read.load("/var/tmp/users.parquet")
 df.write.save("/var/tmp/users.parquet")
 ```
 
+```
+users_bc = sc.broadcast(users)
+```
+
 ## Get first partition:
 
 ```python
