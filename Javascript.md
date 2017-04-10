@@ -1,3 +1,7 @@
+## Get foreign link
+
+``Access-Control-Allow-Origin: <origin> | *``
+
 ## JQuery UI
 
 ```html
