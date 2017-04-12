@@ -17,7 +17,7 @@ df.write.save("/var/tmp/users.parquet")
 ### rdd
 
 ```
-rdd.saveAsPickleFile("/var/tmp/partners"
+rdd.saveAsPickleFile("/var/tmp/partners")
 ```
 
 ### broadcast
