@@ -1,4 +1,6 @@
-``apt-get install nfs-kernel-server``
+client: ``apt-get install nfs-common``
+server: ``apt-get install nfs-kernel-server``
+
 
 ## /etc/exports
 
