@@ -10,15 +10,25 @@ df.filter(df.name.rlike('alice|bob') & (df.age < 20)).collect()
 ### dataframe
 
 ```
-df = spark.read.load("/var/tmp/users.parquet")
-df.write.save("/var/tmp/users.parquet")
+echo '/var/tmp/spark-data  *(rw,sync,no_root_squash)' >> /etc/exports
+sudo exportfs -ra
+```
+
+
+```
+mount driver_host:/var/tmp/spark-data /var/tmp/spark-data
+```
+
+```
+df = spark.read.load("/var/tmp/spark-data/users.parquet")
+df.write.save("/var/tmp/spark-data/users.parquet")
 ```
 
 ### rdd
 
 ```
-rdd.saveAsPickleFile("/var/tmp/partners")
-rdd2 = sc.pickleFile("/var/tmp/partners")
+rdd.saveAsPickleFile("/var/tmp/spark-data/partners")
+rdd2 = sc.pickleFile("/var/tmp/spark-data/partners")
 ```
 
 ### broadcast
