@@ -1,18 +1,27 @@
 ``apt-get install nfs-kernel-server``
 
+## /etc/exports
 
-/etc/exports
+```
+/export       10.0.0.0/8(rw,fsid=0,insecure,no_subtree_check,async,no_root_squash)
+```
 
-``/export       10.0.0.0/8(rw,fsid=0,insecure,no_subtree_check,async,no_root_squash)``
+## Restart
 
-Restart:
+```
+sudo exportfs -ra
+```
 
-``sudo exportfs -ra``
+## Show mounts
 
-Mount:
+```
+showmount -e host
+```
+
+## Mount
 
 ``sudo mount 192.168.1.42:/export /mnt``
 
-Fstab:
+## Fstab
 
 ``192.168.1.42:/export /mnt nfs auto 0 0``
