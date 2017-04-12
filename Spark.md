@@ -7,10 +7,20 @@ df.filter(df.name.rlike('alice|bob') & (df.age < 20)).collect()
 
 ## Save/load
 
+### dataframe
+
 ```
 df = spark.read.load("/var/tmp/users.parquet")
 df.write.save("/var/tmp/users.parquet")
 ```
+
+### rdd
+
+```
+rdd.saveAsPickleFile("/var/tmp/partners"
+```
+
+### broadcast
 
 ```
 users_bc = sc.broadcast(users)
