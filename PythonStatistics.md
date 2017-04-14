@@ -1,3 +1,14 @@
+## Write to csv -> excel
+
+```python
+with open(fn, 'wb', 1) as csvfile:
+    writer = csv.writer(csvfile)
+    writer.writerow(headers)
+    for row in rows:
+        writer.writerow(render_row(row))
+```
+
+
 ## Put data into sqlite
 
 ```python
