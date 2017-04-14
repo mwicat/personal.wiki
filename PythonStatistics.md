@@ -1,6 +1,7 @@
 ## Write to csv -> excel
 
 ```python
+fn = 'data.csv'
 with open(fn, 'wb', 1) as csvfile:
     writer = csv.writer(csvfile)
     writer.writerow(headers)
@@ -8,6 +9,10 @@ with open(fn, 'wb', 1) as csvfile:
         writer.writerow(render_row(row))
 ```
 
+```
+sudo apt-get install unoconv
+unoconv --format  xls data.csv
+```
 
 ## Put data into sqlite
 
