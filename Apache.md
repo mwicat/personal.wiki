@@ -1,3 +1,12 @@
+## Parse logs
+
+```
+import apache_log_parser
+
+line_parser = apache_log_parser.make_parser("%v %h %l %u %t \"%r\" %>s %b \"%{Referer}i\" \"%{User-Agent}i\"")
+rows = (line_parser(line) for line in sys.stdin)
+```
+
 ## Gather logs
 
 ``cat hosts | parallel rsync -avz '{}:/var/log/apache2/other_vhosts_access.log*' logs/{}/``
@@ -18,12 +27,12 @@
 ## Log to DataFrame
 
 ```python
-import sys
 import apache_log_parser
 import pandas as pd
 
 line_parser = apache_log_parser.make_parser("%v %h %l %u %t \"%r\" %>s %b \"%{Referer}i\" \"%{User-Agent}i\"")
-df = pd.DataFrame(line_parser(line) for line in sys.stdin)
+rows = (line_parser(line) for line in sys.stdin)
+df = pd.DataFrame(rows)
 df.index = df.time_received_datetimeobj
 df.groupby(df.date.dt.year)
 df.to_msgpack('storage.msg')
