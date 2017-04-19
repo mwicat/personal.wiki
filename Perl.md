@@ -5,6 +5,14 @@ use JSON;
 print to_json($data, { pretty => 1 } );
 ```
 
+## Write to file
+
+```
+open(my $fh, '>', '/var/tmp/result.txt');
+print $fh $result;
+close $fh;
+```
+
 ## Dump variable
 
 ```perl
