@@ -7,7 +7,7 @@ print to_json($data, { pretty => 1 } );
 
 ## Write to file
 
-```
+```perl
 open(my $fh, '>', '/var/tmp/result.txt');
 print $fh $result;
 close $fh;
