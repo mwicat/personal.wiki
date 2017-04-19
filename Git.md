@@ -5,7 +5,9 @@
 
 # Fetch remote branch
 
-``git fetch origin other-branch``
+```
+git fetch origin fix-default-partner-content-on-au-dev:fix-default-partner-content-on-au-dev
+```
 
 # Show unpushed commits
 
