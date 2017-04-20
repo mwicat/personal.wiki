@@ -1,6 +1,17 @@
-## Write to csv -> excel
+## Read csv
 
 ```python
+import csv
+fn = 'data.csv'
+with open(fn) as csvfile:
+    reader = csv.DictReader(csvfile)
+    for row in reader:
+        print(row['first_name'], row['last_name'])
+```
+
+
+```python
+import csv
 fn = 'data.csv'
 with open(fn, 'wb', 1) as csvfile:
     writer = csv.writer(csvfile)
@@ -8,6 +19,8 @@ with open(fn, 'wb', 1) as csvfile:
     for row in rows:
         writer.writerow(render_row(row))
 ```
+
+## Convert csv to excel xls
 
 ```
 sudo apt-get install unoconv
