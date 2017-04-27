@@ -41,3 +41,10 @@ MIDDLEWARE_CLASSES = (
     'sync.api.middleware.ProcessExceptionMiddleware',
 )
 ```
+
+## Serialize 
+
+```python
+from django.core import serializers
+data = serializers.serialize("json", SomeModel.objects.all())
+```
