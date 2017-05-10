@@ -328,6 +328,13 @@ f = furl(url)
 print f.args['three']
 ```
 
+### Encode url query
+
+```python
+import urllib
+urllib.urlencode(q)
+```
+
 ### Parse html
 
 http://lxml.de/3.7/api/index.html
