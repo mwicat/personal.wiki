@@ -271,6 +271,13 @@ from datemath import parse as parse_datemath
 parse_datemath('now-2d')
 ```
 
+## print date
+
+```python
+import time
+time.strftime('%Y-%m-%d %H:%M:%S', time.localtime(1347517370))
+```
+
 ## setup.py
 
 ```python
