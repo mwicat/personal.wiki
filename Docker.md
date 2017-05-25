@@ -1,0 +1,5 @@
+## Remove containers
+
+```bash
+docker rm `docker ps --no-trunc -aq`
+```
