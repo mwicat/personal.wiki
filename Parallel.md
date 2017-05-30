@@ -24,4 +24,4 @@
 
 ## rsync to
 
-``cat hosts | parallel rsync -avz 'src {}:dest``
+``cat hosts | parallel rsync -avz 'src {}:dest'``
