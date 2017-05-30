@@ -18,6 +18,10 @@
 
 ``parallel-ssh -h hosts -o results tcpdump -i any -s 0 -U -n -w - 'tcp port 80'``
 
-## rsync
+## rsync from
 
 ``cat hosts | parallel rsync -avz '{}:/var/log/apache2/other_vhosts_access.log*' {}/``
+
+## rsync to
+
+``cat hosts | parallel rsync -avz 'src {}:dest``
