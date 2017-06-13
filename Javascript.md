@@ -1,3 +1,11 @@
+## Reindent json
+
+vim:
+
+```
+:%!python -m json.tool
+```
+
 ## Get foreign link
 
 ``Access-Control-Allow-Origin: <origin> | *``
