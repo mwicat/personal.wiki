@@ -1,6 +1,6 @@
 ## Export rows to CSV
 
-```
+```sqk
 SELECT order_id,product_name,qty
 FROM orders
 WHERE foo = 'bar'
