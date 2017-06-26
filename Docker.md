@@ -15,5 +15,5 @@ docker images | grep your_project | awk '{ print $3 }' | sort | uniq | xargs doc
 ```
 
 ```bash
-docker-compose rm --all
+docker-compose rm
 ```
