@@ -1,3 +1,15 @@
+## Generate key
+
+```
+ssh-keygen -t rsa -b 4096 -f your_key
+```
+
+## Show key info
+
+```
+ssh-keygen -l -f your_key
+```
+
 ## Decrypt ssh key
 
 ``openssl rsa -in id_rsa -out id_rsa_dec``
