@@ -13,3 +13,7 @@ docker rmi `docker images -aq`
 ```bash
 docker images | grep your_project | awk '{ print $3 }' | sort | uniq | xargs docker rmi -f
 ```
+
+```bash
+docker-compose rm --all
+```
