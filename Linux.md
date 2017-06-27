@@ -37,7 +37,7 @@ Add user and group #2
 
 ```
 sudo addgroup filetransfer
-sudo useradd -s /sbin/nologin -G filetransfer username
+sudo useradd -s /bin/bash -G filetransfer username
 ```
 
 ## Add user to group
