@@ -25,10 +25,19 @@ Match User falko
 /etc/init.d/ssh restart
 ```
 
+Add user and group #1
+
 ```
 sudo addgroup filetransfer
 sudo adduser username
 sudo usermod -G filetransfer username
+```
+
+Add user and group #2
+
+```
+sudo addgroup filetransfer
+sudo useradd -s /sbin/nologin -G filetransfer username
 ```
 
 ## Add user to group
