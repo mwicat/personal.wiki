@@ -6,6 +6,23 @@ cindex /path/dir
 csearch 'my pattern'
 ```
 
+## Limit user to sftp
+
+/etc/ssh/sshd_config:
+
+```
+Subsystem sftp internal-sftp
+Match User falko
+    ChrootDirectory /home
+    AllowTCPForwarding no
+    X11Forwarding no
+    ForceCommand internal-sftp
+```
+
+```
+/etc/init.d/ssh restart
+```
+
 ## Add user to group
 
 ``gpasswd -a user group``
