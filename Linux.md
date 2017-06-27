@@ -8,6 +8,8 @@ csearch 'my pattern'
 
 ## Limit user to sftp
 
+https://www.howtoforge.com/restricting-users-to-sftp-plus-setting-up-chrooted-ssh-sftp-debian-squeeze
+
 /etc/ssh/sshd_config:
 
 ```
