@@ -25,6 +25,12 @@ Match User falko
 /etc/init.d/ssh restart
 ```
 
+```
+sudo addgroup filetransfer
+sudo adduser username
+sudo usermod -G filetransfer username
+```
+
 ## Add user to group
 
 ``gpasswd -a user group``
