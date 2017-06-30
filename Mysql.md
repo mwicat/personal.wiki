@@ -8,7 +8,7 @@ flush privileges;
 ## Show access
 
 ```sql
-show grants;
+select Host, User from mysql.user;
 ```
 
 ## Export rows to CSV
