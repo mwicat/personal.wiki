@@ -2,6 +2,7 @@
 
 ```sql
 GRANT ALL PRIVILEGES ON database.* TO 'newuser'@'localhost';
+flush privileges;
 ```
 
 ## Show access
