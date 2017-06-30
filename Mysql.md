@@ -4,6 +4,12 @@
 GRANT ALL PRIVILEGES ON database.* TO 'newuser'@'localhost';
 ```
 
+## Show access
+
+```sql
+show grants;
+```
+
 ## Export rows to CSV
 
 ```sql
