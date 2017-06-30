@@ -1,3 +1,9 @@
+## Add access
+
+```sql
+GRANT ALL PRIVILEGES ON database.* TO 'newuser'@'localhost';
+```
+
 ## Export rows to CSV
 
 ```sql
