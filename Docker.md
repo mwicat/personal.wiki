@@ -7,7 +7,7 @@ docker rm `docker ps --no-trunc -aq`
 ## Remove images
 
 ```bash
-docker rmi `docker images -aq`
+docker rmi -f `docker images -aq`
 ```
 
 ```bash
