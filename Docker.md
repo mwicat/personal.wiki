@@ -17,3 +17,9 @@ docker images | grep your_project | awk '{ print $3 }' | sort | uniq | xargs doc
 ```bash
 docker-compose rm
 ```
+
+## Remove volumes
+
+```bash
+docker volume ls -q | grep your_project | xargs docker volume rm
+```
