@@ -13,7 +13,8 @@ SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
 ## Absolute path
 
 ```bash
-realpath .bashrc
+readlink -f filename
+realpath filename
 ```
 
 ## User prompt
