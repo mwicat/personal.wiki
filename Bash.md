@@ -10,6 +10,11 @@ USE_PYSPARK=${USE_PYSPARK:-1}
 SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
 ```
 
+## Absolute path
+
+```bash
+realpath .bashrc
+```
 
 ## User prompt
 
