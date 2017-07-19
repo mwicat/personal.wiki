@@ -7,6 +7,14 @@ LogFormat "%a %l %u %t \"%r\" %>s %b \"%{Referer}i\" \"%{User-Agent}i\" %T %v" f
 LogFormat "%{X-Forwarded-For}i %l %u %t \"%r\" %>s %b \"%{Referer}i\" \"%{User-agent}i\"" customlogger
 ```
 
+## Custom logs
+
+Truncate every 100M
+
+```
+CustomLog "|/usr/sbin/rotatelogs /var/tmp/apache.log 100M" customlogger
+```
+
 ## Parse logs
 
 ```
