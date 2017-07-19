@@ -1,3 +1,10 @@
+## Log formats (https://httpd.apache.org/docs/2.4/logs.html)
+
+```
+LogFormat "%h %l %u %t \"%r\" %>s %b \"%{Referer}i\" \"%{User-agent}i\"" combined
+LogFormat "%h %l %u %t \"%r\" %>s %b" common
+```
+
 ## Parse logs
 
 ```
