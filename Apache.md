@@ -12,7 +12,7 @@ LogFormat "%{X-Forwarded-For}i %l %u %t \"%r\" %>s %b \"%{Referer}i\" \"%{User-a
 Truncate every 100M
 
 ```
-CustomLog "|/usr/sbin/rotatelogs /var/tmp/apache.log 100M" customlogger
+CustomLog "|/usr/sbin/rotatelogs /var/tmp/apache.log 100M" "%h %l %u %t \"%r\" %>s %b"
 ```
 
 ## Parse logs
