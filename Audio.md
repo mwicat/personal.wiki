@@ -4,6 +4,8 @@
 
 ``ls * | parallel ffmpeg -i {} -b:a 256k mp3/{.}.mp3``
 
+``ffmpeg -i sample.mp3 -acodec pcm_s16le -ar 44100 sample.wav``
+
 ## Show audio info
 
 ### mac
