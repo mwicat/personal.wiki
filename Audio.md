@@ -4,7 +4,19 @@
 
 ``ls * | parallel ffmpeg -i {} -b:a 256k mp3/{.}.mp3``
 
-``ffmpeg -i sample.mp3 -acodec pcm_s16le -ar 44100 sample.wav``
+``
+brew install cuetools flac ffmpeg shntool
+``
+
+``
+sudo apt-get install cuetools shntool
+``
+
+``
+shnsplit -t %n-%t  -o flac -f file.cue file.flac
+``
+
+## Split cue/flac
 
 ## Show audio info
 
