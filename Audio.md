@@ -18,6 +18,8 @@ sudo apt-get install cuetools shntool
 shnsplit -t %n-%t  -o flac -f file.cue file.flac
 ``
 
+osx: https://sourceforge.net/projects/xld/files/latest/download?source=typ_redirect
+
 ## Show audio info
 
 ### mac
