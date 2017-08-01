@@ -82,3 +82,9 @@ $('select[name=advertiser] option[value=1925]').attr('selected', '')
 arr.forEach(function (build) {
 });
 ```
+
+## Get selected val from optionbox
+
+```javascript
+$('[name=resource_type]').find(":selected").val()
+```
