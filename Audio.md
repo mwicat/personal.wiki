@@ -4,6 +4,14 @@
 
 ``ls * | parallel ffmpeg -i {} -b:a 256k mp3/{.}.mp3``
 
+## Normalize audio
+
+```
+sudo apt-get install ffmpeg python-pip
+pip install ffmpeg-normalize
+ffmpeg-normalize file.mp3
+```
+
 ## Split cue/flac
 
 ``
