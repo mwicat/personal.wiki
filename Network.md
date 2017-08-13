@@ -1,3 +1,9 @@
+## Dump traffic
+
+``
+tcpdump -s0 -w traffic.cap 'tcp port 80'
+``
+
 ## Sync directories
 
 ``watch -n1 rsync -uavz dir/ host:dir/``
