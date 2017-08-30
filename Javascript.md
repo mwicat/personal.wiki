@@ -1,3 +1,11 @@
+## Iterate object
+
+```javascript
+$.each( obj, function( key, value ) {
+  alert( key + ": " + value );
+});
+```
+
 ## Reindent json
 
 vim:
