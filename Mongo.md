@@ -1,5 +1,12 @@
 ## Check status
 
 ```
-mongo youdb --eval 'db.serverStatus()' -u user -p password
+mongo yourdb --eval 'db.serverStatus()' -u user -p password
 ```
+
+## List collections
+
+```
+mongo yourdb --eval 'db.getCollectionNames()' -u user -p password
+```
+
