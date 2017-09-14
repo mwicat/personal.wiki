@@ -1,17 +1,29 @@
-## Check status
+## Eval command
 
 ```
 mongo yourdb --eval 'db.serverStatus()' -u user -p password
 ```
 
+## Check status
+
+```
+db.serverStatus()
+```
+
 ## List collections
 
 ```
-mongo yourdb --eval 'db.getCollectionNames()' -u user -p password
+db.getCollectionNames()
 ```
 
 ## List records
 
 ```
-mongo yourdb --eval 'db.collectionName.find()' -u user -p password
+db.collectionName.find()
+```
+
+## List users
+
+```
+db.getUsers()
 ```
