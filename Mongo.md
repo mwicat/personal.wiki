@@ -1,13 +1,25 @@
+## Interactive
+
+```
+mongo yourdb -u user -p password
+```
+
 ## Eval command
 
 ```
-mongo yourdb --eval 'db.serverStatus()' -u user -p password
+mongo yourdb -u user -p password --eval 'db.serverStatus()'
 ```
 
 ## Check status
 
 ```
 db.serverStatus()
+```
+
+## Clear collection
+
+```
+db.collection.remove()
 ```
 
 ## List collections
