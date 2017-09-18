@@ -19,7 +19,7 @@ db.serverStatus()
 ## Clear collection
 
 ```
-db.collection.remove()
+db.collection.remove({})
 ```
 
 ## List collections
