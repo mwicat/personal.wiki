@@ -1,3 +1,9 @@
+## Undo commit
+
+```
+git reset --soft HEAD~1
+```
+
 ## Unstage file
 
 ```
