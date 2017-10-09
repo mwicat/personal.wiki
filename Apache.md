@@ -176,8 +176,14 @@ visits_by_browser = sqlContext.sql(query).toPandas()
 print visits_by_browser.nlargest(25, 'visits').to_string(index=False)
 ```
 
-Cut requests
+## Cut requests
 
 ```
 RedirectMatch 500 "^/yourpath"
+```
+
+Cut except
+
+```
+RedirectMatch 404 "^/yourpath/(?!yourexcept)"
 ```
