@@ -175,3 +175,9 @@ order by browser_family, browser_version, mobile, browser_os
 visits_by_browser = sqlContext.sql(query).toPandas()
 print visits_by_browser.nlargest(25, 'visits').to_string(index=False)
 ```
+
+Cut requests
+
+```
+RedirectMatch 500 "^/yourpath"
+```
