@@ -23,3 +23,7 @@ docker-compose rm
 ```bash
 docker volume ls -q | grep your_project | xargs docker volume rm
 ```
+
+## Troubleshooting
+
+Status code 137 = oom killed -> increase available memory
