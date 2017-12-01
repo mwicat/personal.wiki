@@ -283,6 +283,20 @@ from datemath import parse as parse_datemath
 parse_datemath('now-2d')
 ```
 
+```python
+from dateutil.parser import parse as parse_date
+from datemath import parse as parse_datemath
+
+try:
+    start_dt = parse_date(start)
+except ValueError:
+    start_dt = parse_datemath(start)
+
+start_ts = time.mktime(start_dt.timetuple())
+```
+
+
+
 ## print date
 
 ```python
