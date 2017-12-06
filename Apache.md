@@ -41,6 +41,12 @@ rows = (line_parser(line) for line in sys.stdin)
 
 ``awk '{print $7}' < access.log``
 
+### Stats for accessed resources
+
+```
+awk '{print $7}' < access.log | grep -o '^[^?]*' | sort | uniq -c
+```
+
 ## Log to DataFrame
 
 ```python
