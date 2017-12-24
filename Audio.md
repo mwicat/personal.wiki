@@ -6,6 +6,8 @@
 
 ## Normalize audio
 
+```sox --norm infile.wav outfile.wav```
+
 ```
 sudo apt-get install ffmpeg python-pip
 pip install ffmpeg-normalize
@@ -29,6 +31,10 @@ shnsplit -t %n-%t  -o flac -f file.cue file.flac
 osx: https://sourceforge.net/projects/xld/files/latest/download?source=typ_redirect
 
 ## Show audio info
+
+```
+soxi yourfile.wav
+```
 
 ### mac
 
