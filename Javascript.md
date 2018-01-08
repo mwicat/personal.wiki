@@ -1,8 +1,16 @@
+## Iterate array
+
+```javascript
+$.each(arr, function(index, value) {
+  alert( index + ": " + value );
+});
+```
+
 ## Iterate object
 
 ```javascript
-$.each( obj, function( key, value ) {
-  alert( key + ": " + value );
+$.each(obj, function(key, value) {
+  alert(key + ": " + value ;
 });
 ```
 
