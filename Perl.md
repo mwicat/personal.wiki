@@ -40,6 +40,6 @@ unless (-e $dest_dir) {
 ## Omit tests
 
 ```bash
-cpan App::cpanminus
-cpanm --notest List::MoreUtils XML::XML2JSON
+sudo apt-get install cpanminus
+sudo cpanm --notest List::MoreUtils XML::XML2JSON
 ```
