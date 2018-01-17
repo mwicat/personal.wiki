@@ -36,3 +36,10 @@ unless (-e $dest_dir) {
     mkdir $dest_dir or die "Cannot create path $dest_dir: $!";
 }
 ```
+
+## Omit tests
+
+```bash
+cpan App::cpanminus
+cpanm --notest List::MoreUtils XML::XML2JSON
+```
