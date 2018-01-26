@@ -2,6 +2,10 @@
 
 ``cat urls.lst | parallel -j100 wget {}``
 
+## parallel scp
+
+``parallel-scp -h ~/hosts/hosts.txt -l foo.txt /home/irb2/foo.txt``
+
 ## parallel ssh
 
 ``parallel -k echo ssh -n {} hostname ::: host{1..4}``
