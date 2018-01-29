@@ -104,3 +104,10 @@ arr.forEach(function (build) {
 ```javascript
 $('[name=resource_type]').find(":selected").val()
 ```
+
+## Timestamp to date
+
+```javascript
+var timestamp = moment.unix(1293683278);
+var time_str = timestamp.format("DD-MM-YYYY HH:mm:ss");
+```
