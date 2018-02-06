@@ -1,3 +1,9 @@
+## Update dictionary from dictionary
+
+```javascript
+$.extend(d[0].dataset, {'a': 13, 'b': 14})
+```
+
 ## Iterate array
 
 ```javascript
