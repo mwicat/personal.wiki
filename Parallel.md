@@ -4,7 +4,7 @@
 
 ## parallel scp
 
-``parallel-scp -rh ~/hosts/hosts.txt -l foo.txt /home/irb2/foo.txt``
+``parallel-scp -r -h ~/hosts/hosts.txt foo.txt /home/irb2/foo.txt``
 
 ## parallel ssh
 
