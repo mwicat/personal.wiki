@@ -176,3 +176,11 @@ sudo mkfs.ext4 /dev/mapper/home
 export LOCATE_PATH="$HOME/var/mlocate.db"
 alias updatedb2="updatedb -l 0 -o $HOME/var/mlocate.db -U $HOME"
 ```
+
+### Mount bin
+
+```
+sudo apt-get install iat
+iat source.bin target.iso
+```
+
