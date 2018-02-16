@@ -5,7 +5,7 @@ use JSON;
 print to_json($data, { pretty => 1, canonical => 1 } );
 ```
 
-## Write to file
+## Write json to file
 
 ```perl
 use JSON;
@@ -13,6 +13,19 @@ my $result = to_json(\%data, { pretty => 1, canonical => 1 } );
 open(my $fh, '>', '/var/tmp/result.txt');
 print $fh $result;
 close $fh;
+```
+
+## Read lines into array
+
+```perl
+open(my $fh, '<', $urls_file);
+
+my @urls;
+
+while (my $row = <$fh>) {
+  chomp $row;
+  push @urls, @u;
+}
 ```
 
 ## Dump variable
