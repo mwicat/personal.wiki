@@ -42,3 +42,9 @@ command="./mycmd",no-port-forwarding,no-x11-forwarding,no-agent-forwarding PUB_K
 joe ALL=(ALL) NOPASSWD: /full/path/to/command
     ^ HOST ^ TARGET USER
 ```
+
+## Show certificate details
+
+```
+nmap -p 443 --script ssl-cert gnupg.org
+```
