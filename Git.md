@@ -1,3 +1,9 @@
+## Cancel commit
+
+```
+git commit --amend
+```
+
 ## Undo commit
 
 ```
