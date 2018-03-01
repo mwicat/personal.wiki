@@ -9,6 +9,13 @@ input {
         type    => "gelf"
     }
 
+    http {
+        host => "0.0.0.0"
+        port => 8044
+        type => "health_check"
+    }
+
+
 }
 
 filter {
