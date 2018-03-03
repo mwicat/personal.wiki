@@ -1,3 +1,9 @@
+## Check image size
+
+```
+identify -format "%wx%h" image.jpg
+```
+
 ## Batch scale
 
 ```bash
