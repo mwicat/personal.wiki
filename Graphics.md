@@ -4,8 +4,15 @@
 identify -format "%wx%h" image.jpg
 ```
 
+## Generate gallery
+
+```
+convert * -format "<IMG SRC=\"%i\" ALT=\"%f\" WIDTH=%w HEIGHT=%h>\n" info:gallery.html
+```
+
 ## Batch scale
 
 ```bash
-mogrify -path small/ -auto-orient -thumbnail 300x *.jpg
+mkdir thumbs
+mogrify -path thumbs/ -auto-orient -thumbnail 300x *.jpg
 ```
