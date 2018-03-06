@@ -5,6 +5,17 @@ use JSON;
 print to_json($data, { pretty => 1, canonical => 1 } );
 ```
 
+## Logger
+
+```perl
+use Log::Log4perl;
+Log::Log4perl::init('log4perl.conf');
+
+my $logger = Log::Log4perl->get_logger();
+
+$logger->info("Test message");
+```
+
 ## Write json to file
 
 ```perl
