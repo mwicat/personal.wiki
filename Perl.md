@@ -9,12 +9,32 @@ print to_json($data, { pretty => 1, canonical => 1 } );
 
 ```perl
 use Log::Log4perl;
+
+my $log_conf = q(
+    log4perl.logger			        = DEBUG, Screen
+    log4perl.appender.Screen        = Log::Log4perl::Appender::Screen
+    log4perl.appender.Screen.layout = \
+        Log::Log4perl::Layout::PatternLayout
+    log4perl.appender.Screen.layout.ConversionPattern = %d %m %n
+);
+
+Log::Log4perl::init(\$log_conf);
+
+my $logger = Log::Log4perl->get_logger();
+
+$logger->info("Test message");
+```
+
+```perl
+use Log::Log4perl;
+
 Log::Log4perl::init('log4perl.conf');
 
 my $logger = Log::Log4perl->get_logger();
 
 $logger->info("Test message");
 ```
+
 
 ## Write json to file
 
