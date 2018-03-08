@@ -46,5 +46,15 @@ MIDDLEWARE_CLASSES = (
 
 ```python
 from django.core import serializers
+
 data = serializers.serialize("json", SomeModel.objects.all())
+```
+
+## Deserialize
+
+```python
+from django.core import serializers
+
+for deserialized_object in serializers.deserialize("json", data):
+    deserialized_object.save()
 ```
