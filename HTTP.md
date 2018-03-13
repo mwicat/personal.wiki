@@ -4,6 +4,48 @@
 curl --header "X-MyHeader: 123" www.google.com
 ```
 
+## Simple server Twisted HTTP/1.1
+
+```python
+from collections import Counter
+import sys
+
+from twisted.internet import reactor, endpoints
+from twisted.python import log
+from twisted.web import server, resource
+
+PORT = 9999
+
+cnt = Counter()
+
+
+def combinedLogFormatter(timestamp, request):
+    client_id = '%s:%s' % (request.client.host, request.client.port)
+    msg = '%s: %s' % (client_id, cnt[client_id])
+    cnt[client_id] += 1
+    return msg
+
+
+class Simple(resource.Resource):
+    isLeaf = True
+
+    def render_GET(self, request):
+        return "<html>Hello, world!</html>"
+
+    def render_POST(self, request):
+        return "<html>Hello, world!</html>"
+
+
+site = server.Site(Simple(), logFormatter=combinedLogFormatter)
+
+log.startLogging(sys.stdout)
+
+endpoint = endpoints.TCP4ServerEndpoint(reactor, PORT)
+endpoint.listen(site)
+
+reactor.run()
+```
+
 ## Simple server WSGI
 
 ```sudo pip install flask```
