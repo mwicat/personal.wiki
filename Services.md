@@ -1,11 +1,3 @@
-## Ports
-
-- rdesktop 3389
-- vnc 5900
-- mysql 3306
-- statsd udp 8125
-- graphite tcp 2003
-
 ## Directories
 
 - jenkins /var/lib/jenkins
