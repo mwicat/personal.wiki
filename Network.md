@@ -1,3 +1,18 @@
+## Ports
+
+- rdesktop 3389
+- vnc 5900
+- mysql 3306
+- statsd udp 8125
+- graphite tcp 2003
+
+## Grep traffic
+
+```
+sudo apt-get install ngrep
+sudo ngrep -W single -d eth0 'my.graphite.metric' 'port 2003'
+```
+
 ## Dump traffic
 
 ``
