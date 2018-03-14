@@ -9,3 +9,9 @@ iptables -A INPUT ! -s myip -p tcp --destination-port 80 -j DROP
 ```
 iptables -D INPUT ! -s myip -p tcp --destination-port 80 -j DROP
 ```
+
+## firewall status
+
+```
+sudo ufw status verbose
+```
