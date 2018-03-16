@@ -7,5 +7,7 @@ do          - diff obtain
 dp          - diff put
 zo          - open folded text
 zc          - close folded text
+zR          - unfold all
+zM          - fold all
 :diffupdate - re-scan the files for differences
 ```
