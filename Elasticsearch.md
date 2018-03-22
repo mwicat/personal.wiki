@@ -13,3 +13,37 @@ curl -XPUT 'localhost:9200/twitter/_doc/1?pretty' -H 'Content-Type: application/
 ## Get index mapping
 
 ``http 'http://localhost:9200/logstash-*/_mapping'``
+
+## Filter AND with count
+
+```json
+{
+  "track_scores": true,
+  "sort": [
+    {
+      "@timestamp": "desc"
+    }
+  ],
+  "query": {
+    "bool": {
+      "must": [
+        {
+          "term": {
+            "request": "value1"
+          }
+        },
+        {
+          "term": {
+            "request": "value2"
+          }
+        },
+        {
+          "term": {
+            "request": "value3"
+          }
+        }
+      ]
+    }
+  }
+}
+```
