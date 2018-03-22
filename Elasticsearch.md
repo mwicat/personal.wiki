@@ -9,3 +9,7 @@ curl -XPUT 'localhost:9200/twitter/_doc/1?pretty' -H 'Content-Type: application/
 }
 '
 ```
+
+## Get index mapping
+
+``http 'http://localhost:9200/logstash-*/_mapping'``
