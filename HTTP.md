@@ -119,3 +119,15 @@ httpd = SocketServer.TCPServer(("", PORT), MyHandler)
 print "serving at port", PORT
 httpd.serve_forever()
 ```
+
+## url encode decode
+
+```python
+import urllib2
+
+def urlencode(s):
+    return urllib2.quote(s)
+
+def urldecode(s):
+    return urllib2.unquote(s).decode('utf8')
+```
