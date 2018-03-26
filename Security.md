@@ -48,3 +48,9 @@ joe ALL=(ALL) NOPASSWD: /full/path/to/command
 ```
 nmap -p 443 --script ssl-cert gnupg.org
 ```
+
+## Show supported ciphers
+
+```
+nmap -p 443 --script ssl-enum-ciphers gnupg.org
+```
