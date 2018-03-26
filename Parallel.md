@@ -8,6 +8,8 @@
 
 ## parallel ssh
 
+``parallel-ssh -P -h all_hosts grep test_host '/etc/apache2/sites-enabled/*'``
+
 ``parallel -k echo ssh -n {} hostname ::: host{1..4}``
 
 ``parallel-ssh -P -h hosts.lst hostname``
