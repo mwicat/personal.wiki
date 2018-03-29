@@ -11,3 +11,10 @@ zR          - unfold all
 zM          - fold all
 :diffupdate - re-scan the files for differences
 ```
+
+## Paste
+
+```
+:set paste
+:set nopaste
+```
