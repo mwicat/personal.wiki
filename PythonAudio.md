@@ -1,5 +1,5 @@
 ```
-sudo pip install mido
+sudo pip install mido rtmidi
 ```
 
 ```python
