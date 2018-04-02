@@ -1,3 +1,7 @@
+## Install XCode
+
+``xcode-select --install``
+
 ## Bootstrap
 
 ``brew install ffmpeg gnu-sed parallel wine p7zip wget htop``
