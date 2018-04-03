@@ -51,3 +51,9 @@ git checkout --ours -- FILE
 ```
 git checkout --theirs -- FILE
 ```
+
+## Sort branches by dates
+
+```
+git branch --sort=committerdate
+```
