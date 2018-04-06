@@ -1,7 +1,7 @@
 ## Interactive
 
 ```
-mongo yourdb -u user -p password
+mongo -p yourport yourdb -u user -p password
 ```
 
 ## Eval command
