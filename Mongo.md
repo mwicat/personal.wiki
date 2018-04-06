@@ -1,7 +1,7 @@
 ## Interactive
 
 ```
-mongo -p yourport yourdb -u user -p password
+mongo --port yourport yourdb -u user -p password
 ```
 
 ## Lista databases
