@@ -4,6 +4,12 @@
 mongo -p yourport yourdb -u user -p password
 ```
 
+## Lista databases
+
+```javascript
+db.adminCommand( { listDatabases: 1 } )
+```
+
 ## Eval command
 
 ```
@@ -12,30 +18,30 @@ mongo yourdb -u user -p password --eval 'db.serverStatus()'
 
 ## Check status
 
-```
+```javascript
 db.serverStatus()
 ```
 
 ## Clear collection
 
-```
+```javascript
 db.collection.remove({})
 ```
 
 ## List collections
 
-```
+```javascript
 db.getCollectionNames()
 ```
 
 ## List records
 
-```
+```javascript
 db.collectionName.find()
 ```
 
 ## List users
 
-```
+```javascript
 db.getUsers()
 ```
