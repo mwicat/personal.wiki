@@ -37,7 +37,7 @@ db.getCollectionNames()
 ## List records
 
 ```javascript
-db.collectionName.find()
+db.collectionName.find().pretty()
 ```
 
 ## List users
