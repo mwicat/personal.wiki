@@ -269,6 +269,12 @@ tokenize.word_tokenize('fajnie, co nie?')
 
 ## Parse dates
 
+```python
+from datetime import datetime
+s = '2018-04-09 15:00:00'
+dt = datetime.strptime(s, '%Y-%m-%d %H:%M:%S')
+```
+
 ``sudo pip install python-dateutil``
 
 ```python
