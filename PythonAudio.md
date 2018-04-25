@@ -53,3 +53,54 @@ for msg in port:
     if msg.type == 'note_on' and msg.velocity > 0:
         print msg.note
 ```
+
+Analyze WAVE file
+
+```
+sudo pip install soundfile matplotlib numpy
+```
+
+```python
+import sys
+
+import numpy as np
+import matplotlib.pyplot as plt
+import soundfile as sf
+
+
+plt.style.use('ggplot')
+
+fn = sys.argv[1]
+
+data, samplerate = sf.read(fn)
+
+left = data[:, 0]
+right = data[:, 1]
+
+mono = np.sum(data, axis=1)
+
+
+def analyze_signal(s, title, ax):
+    clippings = s[np.where(abs(s) >= 1.0)]
+    print 'clippings', clippings
+
+    duration_samples = len(s)
+    duration_s = len(s) / samplerate
+
+    t = np.linspace(0, duration_s, num=duration_samples)
+
+    ax.plot(t, s, 'xkcd:sky blue')
+    ax.set(xlabel='time (s)', ylabel='amplitude', title=title)
+    ax.grid()
+
+
+fig = plt.figure(1)
+
+#analyze_signal(left, 'left', plt.subplot(211))
+#analyze_signal(right, 'right', plt.subplot(212))
+
+analyze_signal(mono, 'mono', plt.subplot())
+
+fig.savefig("test.png")
+plt.show()
+```
