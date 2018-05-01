@@ -1,3 +1,15 @@
+## Install python
+
+```
+brew install python@2
+```
+
+.bash_profile:
+
+```
+export PATH="/usr/local/opt/python@2/libexec/bin:$PATH"
+```
+
 ## Install XCode
 
 ``xcode-select --install``
