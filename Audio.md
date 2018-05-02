@@ -4,6 +4,14 @@
 
 ``ls * | parallel ffmpeg -i {} -b:a 256k mp3/{.}.mp3``
 
+## Truncate
+
+start at 0:0:30 and get 10 seconds
+
+```
+ffmpeg -ss 00:30:00 -i input.wmv -c copy -t 00:00:10  output.wmv
+```
+
 ## Normalize audio
 
 ```sox --norm infile.wav outfile.wav```
