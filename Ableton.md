@@ -1,3 +1,9 @@
+## Open second instance
+
+```
+open -n /Applications/Ableton\ Live\ 9\ Suite.app
+```
+
 ## Read ALS project file
 
 ```
@@ -9,7 +15,10 @@ gzip -cd Sample\ Creation\ \(alijamieson.co.uk\).als > project.xml
 https://help.ableton.com/hc/en-us/articles/209772865-Options-txt-file
 
 * osx
-`/Users/mwiewiorski/Library/Preferences/Ableton/Live\ 9.7.1/Options.txt`
+
+```
+vi "$HOME/Library/Preferences/Ableton Live 9.7.1/Options.txt"
+```
 
 ## Log file
 
