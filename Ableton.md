@@ -17,7 +17,12 @@ https://help.ableton.com/hc/en-us/articles/209772865-Options-txt-file
 * osx
 
 ```
-vi "$HOME/Library/Preferences/Ableton Live 9.7.1/Options.txt"
+vi "$HOME/Library/Preferences/Ableton/Live 9.7.1/Options.txt"
+```
+
+```
+-ReWireMasterOff
+-ReWireSlaveOff
 ```
 
 ## Log file
