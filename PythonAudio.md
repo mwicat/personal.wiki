@@ -54,7 +54,7 @@ for msg in port:
         print msg.note
 ```
 
-Analyze WAVE file
+## Analyze WAVE file
 
 ```
 sudo pip install soundfile matplotlib numpy
