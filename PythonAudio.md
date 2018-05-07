@@ -104,3 +104,51 @@ analyze_signal(mono, 'mono', plt.subplot())
 fig.savefig("test.png")
 plt.show()
 ```
+
+Capture audio
+
+```
+brew install portaudio
+sudo pip install pyaudio
+```
+
+```python
+import numpy
+import pyaudio
+import sys
+
+
+pyaud = pyaudio.PyAudio()
+
+
+info = pyaud.get_host_api_info_by_index(0)
+numdevices = info.get('deviceCount')
+
+
+if len(sys.argv) != 2:
+    for i in range(0, numdevices):
+        dev = pyaud.get_device_info_by_host_api_device_index(0, i)
+        print '%d: %s INPUTS %s OUTPUTS %s' % (
+            i,
+            dev.get('name'),
+            dev.get('maxInputChannels'),
+            dev.get('maxOutputChannels'))
+    sys.exit(1)
+
+
+dev_idx = int(sys.argv[1])
+
+
+stream = pyaud.open(
+    format=pyaudio.paInt16,
+    channels=1,
+    rate=44100,
+    input_device_index=dev_idx,
+    input=True)
+
+
+while True:
+    rawsamps = stream.read(1024)
+    samps = numpy.fromstring(rawsamps, dtype=numpy.int16)
+    print 'Read', len(samps)
+```
