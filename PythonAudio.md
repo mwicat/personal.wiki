@@ -54,6 +54,8 @@ for msg in port:
         print msg.note
 ```
 
+https://bastibe.de/2012-11-02-real-time-signal-processing-in-python.html
+
 ## Analyze WAVE file
 
 ```
