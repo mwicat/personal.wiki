@@ -43,3 +43,25 @@ wget -q -O - http://rpi.autostatic.com/autostatic.gpg.key | sudo apt-key add -
 sudo wget -q -O /etc/apt/sources.list.d/autostatic-audio-raspbian.list http://rpi.autostatic.com/autostatic-audio-raspbian.list
 sudo apt-get update
 ```
+
+## Blink leds
+
+```python
+import RPi.GPIO as GPIO
+import time
+
+
+GPIO.setmode(GPIO.BOARD)
+pins = 12, 16, 18, 22, 15, 13, 11
+
+for pin in pins:
+    GPIO.setup(pin, GPIO.OUT)
+
+state = True
+
+while True:
+    for pin in pins:
+        GPIO.output(pin, 1)
+        time.sleep(0.5)
+        GPIO.output(pin, 0)
+```
