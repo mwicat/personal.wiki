@@ -105,7 +105,7 @@ fig.savefig("test.png")
 plt.show()
 ```
 
-Capture audio
+## Capture audio
 
 ```
 brew install portaudio
