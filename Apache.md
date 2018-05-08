@@ -20,7 +20,9 @@ CustomLog "|/usr/sbin/rotatelogs /var/tmp/apache.log 100M" "%h %l %u %t \"%r\" %
 ```
 import apache_log_parser
 
-line_parser = apache_log_parser.make_parser("%v %h %l %u %t \"%r\" %>s %b \"%{Referer}i\" \"%{User-Agent}i\"")
+fmt = '%v %h %l %u %t "%r" %>s %b "%{Referer}i" "%{User-Agent}i"'
+line_parser = apache_log_parser.make_parser(fmt)
+
 rows = (line_parser(line) for line in sys.stdin)
 ```
 
