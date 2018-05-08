@@ -15,6 +15,13 @@ Truncate every 100M
 CustomLog "|/usr/sbin/rotatelogs /var/tmp/apache.log 100M" "%h %l %u %t \"%r\" %>s %b"
 ```
 
+## Log formats
+
+```
+fmt_common = '%h %l %u %t  "%r" %s %b'
+fmt_combined = '%h %l %u %t  "%r" %s %b "%{Referer}i" "%{User-agent}i"'
+```
+
 ## Parse logs
 
 ```
