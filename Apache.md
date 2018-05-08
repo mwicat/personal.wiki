@@ -55,7 +55,9 @@ import sys
 import apache_log_parser
 import pandas as pd
 
-line_parser = apache_log_parser.make_parser("%v %h %l %u %t \"%r\" %>s %b \"%{Referer}i\" \"%{User-Agent}i\"")
+fmt = '%v %h %l %u %t "%r" %>s %b "%{Referer}i" "%{User-Agent}i"'
+line_parser = apache_log_parser.make_parser(fmt)
+
 rows = (line_parser(line) for line in sys.stdin)
 df = pd.DataFrame(rows)
 df.index = df.time_received_datetimeobj
@@ -144,7 +146,8 @@ import apache_log_parser
 from pyspark.sql import Row
 
 fn = '/tmp/apache.log'
-line_parser = apache_log_parser.make_parser("%v %h %l %u %t \"%r\" %>s %b \"%{Referer}i\" \"%{User-Agent}i\"")
+fmt = '%v %h %l %u %t "%r" %>s %b "%{Referer}i" "%{User-Agent}i"'
+line_parser = apache_log_parser.make_parser(fmt)
 
 def parse(line):
     d = line_parser(line)
