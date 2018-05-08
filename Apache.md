@@ -64,7 +64,7 @@ import sys
 import apache_log_parser
 import pandas as pd
 
-fmt = '%v %h %l %u %t "%r" %>s %b "%{Referer}i" "%{User-Agent}i"'
+fmt = '%h %l %u %t  "%r" %s %b "%{Referer}i" "%{User-agent}i"'
 line_parser = apache_log_parser.make_parser(fmt)
 
 rows = (line_parser(line) for line in sys.stdin)
@@ -155,7 +155,7 @@ import apache_log_parser
 from pyspark.sql import Row
 
 fn = '/tmp/apache.log'
-fmt = '%v %h %l %u %t "%r" %>s %b "%{Referer}i" "%{User-Agent}i"'
+fmt = '%h %l %u %t  "%r" %s %b "%{Referer}i" "%{User-agent}i"'
 line_parser = apache_log_parser.make_parser(fmt)
 
 def parse(line):
@@ -169,7 +169,8 @@ def parse(line):
     }
     return Row(**r)
 
-df = sc.textFile(fn).map(parse).toDF()
+rdd = sc.textFile(fn).map(parse)
+df = rdd.toDF()
 print 'parsed'
 
 df.registerTempTable("logs")
