@@ -50,6 +50,8 @@ awk '{print $7}' < access.log | grep -o '^[^?]*' | sort | uniq -c
 ## Log to DataFrame
 
 ```python
+import sys
+
 import apache_log_parser
 import pandas as pd
 
