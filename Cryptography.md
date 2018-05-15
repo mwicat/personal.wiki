@@ -10,6 +10,10 @@
 
 ``openssl genrsa -out server.key 4096``
 
+2. Generate self-signed cert
+
+``openssl req -newkey rsa:4096 -nodes -keyout server.key -x509 -days 365 -out server.crt -subj "/CN=example.com"``
+
 2 Generate CSR (Certificate Signing Request)
 
 ``openssl req -new -key server.key -out server.csr -subj "/CN=example.com"``
