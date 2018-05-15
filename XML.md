@@ -1,4 +1,15 @@
-Parse
+## ElementTree
+
+```python
+import xml.etree.ElementTree as ET
+
+root = ET.fromstring(countrydata)
+node = root.findall("//country/neighbor")
+print(node.text)
+```
+
+
+## XQuery
 
 ```python
 from pyquery import PyQuery as pq
