@@ -11,6 +11,7 @@
 ```
 sudo apt-get install ngrep
 sudo ngrep -W single -d eth0 'my.graphite.metric' 'port 2003'
+sudo ngrep -W single -d eth0 '.*' 'udp port 8125'
 ```
 
 ## Dump traffic
