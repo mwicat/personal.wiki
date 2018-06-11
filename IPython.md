@@ -1,12 +1,12 @@
 ## Startup
 
-```
+```bash
 ipython profile create
 ```
 
-Edit script _.ipython/profile_default/ipython_config.py_ :
+Edit script _~/.ipython/profile_default/ipython_config.py_ :
 
-```
+```python
 c.InteractiveShellApp.exec_lines = '''
 import pandas as pd
 pd.set_option('display.height',1000)
