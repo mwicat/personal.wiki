@@ -10,6 +10,12 @@ git commit --amend
 git reset --soft HEAD~1
 ```
 
+## Get previous version of file
+
+```
+git show HEAD~1:filelocation
+```
+
 ## Unstage file
 
 ```
