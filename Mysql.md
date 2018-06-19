@@ -11,6 +11,13 @@ flush privileges;
 select Host, User from mysql.user;
 ```
 
+## Duplicate row
+
+```sql
+select group_concat(column_name order by ordinal_position) from information_schema.columns where table_schema = 'database_name' and table_name = 'table_name';
+INSERT INTO table (col1, col2, col3) SELECT col1, col2, col3  FROM table WHERE id = 1
+```
+
 ## Export rows to CSV
 
 ```sql
