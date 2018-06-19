@@ -4,6 +4,12 @@
 docker rm `docker ps --no-trunc -aq`
 ```
 
+## Get interface for container
+
+```bash
+grep -xl "$(docker exec 65c57ac7b2fe cat /sys/class/net/eth0/iflink)" /sys/class/net/*/ifindex
+```
+
 ## Remove images
 
 ```bash
