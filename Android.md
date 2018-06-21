@@ -6,6 +6,13 @@
 
 * VPlayer
 
+## Get APK info
+
+```bash
+sudo apt-get install aapt
+aapt dump badging path/to/apk
+```
+
 ## Decompile APK
 
 [dex2jar](http://dex2jar.googlecode.com/files/dex2jar-0.0.9.8.zip)
