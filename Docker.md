@@ -4,6 +4,12 @@
 docker rm `docker ps --no-trunc -aq`
 ```
 
+## Show os version for each container
+
+```bash
+docker ps | awk '{print $2; system("docker exec -t " $1 " cat /etc/os-release"); print "\n" }'
+```
+
 ## Get interface for container
 
 ```bash
