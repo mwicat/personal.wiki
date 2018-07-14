@@ -10,6 +10,10 @@ open -n /Applications/Ableton\ Live\ 9\ Suite.app
 gzip -cd Sample\ Creation\ \(alijamieson.co.uk\).als > project.xml
 ```
 
+## Hotkeys
+
+- current track - http://stc.wiffbi.com/
+
 ## Options
 
 https://help.ableton.com/hc/en-us/articles/209772865-Options-txt-file
