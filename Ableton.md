@@ -6,7 +6,7 @@ open -n /Applications/Ableton\ Live\ 9\ Suite.app
 
 ## Remote scripts
 
-- osx: ~/Library/Preferences/Ableton/Live 9.7.1/User Remote Scripts
+- osx: /Applications/Ableton Live 9 Suite.app/Contents/App-Resources/MIDI Remote Scripts
 
 ## Read ALS project file
 
