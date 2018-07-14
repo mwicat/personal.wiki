@@ -4,6 +4,10 @@
 open -n /Applications/Ableton\ Live\ 9\ Suite.app
 ```
 
+## Remote scripts
+
+- osx: ~/Library/Preferences/Ableton/Live 9.7.1/User Remote Scripts
+
 ## Read ALS project file
 
 ```
@@ -41,7 +45,7 @@ live api docs
 http://julienbayle.net/PythonLiveAPI_documentation/Live9.1.4.xml
 
 * windows
-`%HOMEPATH%\AppData\Roaming\Ableton\Live 9.0.4\Preferences\Log.txt`
+`%HOMEPATH%\AppData\Roaming\Ableton\Live 9.7.1\Preferences\Log.txt`
 
 Remote scripts:
 
