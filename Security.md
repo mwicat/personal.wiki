@@ -65,6 +65,12 @@ openssl s_client -connect google.com:443 -CApath /etc/ssl/certs
 ## Show certificate details
 
 ```
+openssl x509 -in Opera.crt -text
+```
+
+## Show website certificate details
+
+```
 nmap -p 443 --script ssl-cert gnupg.org
 ```
 
