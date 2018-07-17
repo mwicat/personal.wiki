@@ -43,6 +43,25 @@ joe ALL=(ALL) NOPASSWD: /full/path/to/command
     ^ HOST ^ TARGET USER
 ```
 
+## Lista installed certificates
+
+```
+cat /etc/ca-certificates.conf
+```
+
+## Install certificate
+
+```
+sudo cp foo.crt /usr/local/share/ca-certificates/foo.crt
+sudo update-ca-certificates
+```
+
+## Check certificate
+
+```
+openssl s_client -connect google.com:443 -CApath /etc/ssl/certs
+```
+
 ## Show certificate details
 
 ```
