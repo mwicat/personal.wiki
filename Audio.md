@@ -6,10 +6,10 @@
 
 ## Truncate
 
-start at 0:0:30 and get 10 seconds
+start at 00:00:30 and get 10 seconds
 
 ```
-ffmpeg -ss 00:30:00 -i input.wmv -c copy -t 00:00:10  output.wmv
+ffmpeg -i input.wmv -c copy -ss 00:30:00 -t 00:00:10  output.wmv
 ```
 
 ## Normalize audio
