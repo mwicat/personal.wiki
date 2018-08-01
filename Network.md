@@ -10,6 +10,8 @@
 
 ``tcpdump -iany 'udp port 8125' | perl -nle '/(\d+\.\d+\.\d+\.\d+)\.\d+ >/ && print $1'``
 
+``tcpdump -iany 'udp port 8125' | perl -nle '/([^ ]+)\.\d+ >/ && print $1'``
+
 ## Grep traffic
 
 ```
