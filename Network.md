@@ -6,6 +6,10 @@
 - statsd udp 8125
 - graphite tcp 2003
 
+## Show ips sending to specified port
+
+``tcpdump -iany 'udp port 8125' | perl -nle '/(\d+\.\d+\.\d+\.\d+)\.\d+ >/ && print $1'``
+
 ## Grep traffic
 
 ```
