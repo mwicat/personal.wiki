@@ -1,3 +1,11 @@
-https://youtu.be/Edry87_WkvQ?list=PLREW35i9utfuI3kLPAm0Y0pOzaupCCTWz&t=13
-https://youtu.be/85E9Q5Wx210?t=59
-https://www.youtube.com/watch?v=4qQyUi4zfDs
+## Oscilloscope
+
+s(m)exoscope
+
+https://drive.google.com/open?id=1l19_Dznxr6exX4o6JEZXnmZlHSh2KQD8
+
+## Kontakt key tracking
+
+https://drive.google.com/open?id=15_3ztzPUqF5nlt8WXtIh2PDh5n3-PD_G
+
+``/Users/mwiewiorski/Documents/Native Instruments/Kontakt 5/presets/Tables``
