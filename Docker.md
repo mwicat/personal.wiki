@@ -13,7 +13,7 @@ docker ps | awk '{print $2; system("docker exec -t " $1 " cat /etc/os-release");
 ## Get interface for container
 
 ```bash
-grep -xl "$(docker exec 65c57ac7b2fe cat /sys/class/net/eth0/iflink)" /sys/class/net/*/ifindex
+grep -xl "$(docker exec 9d349aa759ae cat /sys/class/net/eth0/iflink)" /sys/class/net/*/ifindex | cut -d/ -f 5
 ```
 
 ## Remove images
