@@ -2,6 +2,12 @@
 
 - https://download.docker.com/mac/stable/Docker.dmg
 
+## Save and load image
+
+```
+docker save busybox > busybox.tar
+docker load < busybox.tar
+```
 ## Remove containers
 
 ```bash
