@@ -1,3 +1,7 @@
+## Docker on mac
+
+- https://download.docker.com/mac/stable/Docker.dmg
+
 ## Remove containers
 
 ```bash
