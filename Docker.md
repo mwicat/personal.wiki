@@ -2,6 +2,24 @@
 
 - https://download.docker.com/mac/stable/Docker.dmg
 
+## Bootstrap
+
+```
+docker run -it --name ubuntu ubuntu:latest bash
+```
+
+## Mount directory
+
+```
+docker run -it --name ubuntu --mount type=bind,source=$HOME/shared,target=/shared ubuntu:latest bash
+```
+
+## Commit container to image
+
+```
+docker commit container_name image_name
+```
+
 ## Save and load image
 
 ```
