@@ -47,3 +47,28 @@ curl -XPUT 'localhost:9200/twitter/_doc/1?pretty' -H 'Content-Type: application/
   }
 }
 ```
+
+## Python
+
+```
+sudo pip install elasticsearch elasticsearch-dsl
+```
+
+```python
+from elasticsearch import Elasticsearch
+from elasticsearch_dsl import Search
+
+
+server = 'localhost:9020'
+auth = 'user', 'pass'
+index = 'index'
+timespan = '1h'
+limit = 100
+
+es = Elasticsearch(server, http_auth=auth, timeout=60)
+search = Search(using=es, index=index)
+
+s = search.query('range', **{'@timestamp': {'gt': 'now-%s' % timespan}})
+s = s[:limit]
+results = [x._d_ for x in s]
+```
