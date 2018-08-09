@@ -74,3 +74,9 @@ Capture <SPC>
 ## Sox mp3 conversion
 
 sudo apt-get install libsox-fmt-mp3
+
+## Loopback
+
+```
+modprobe snd-aloop
+```
