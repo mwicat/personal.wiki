@@ -208,3 +208,13 @@ Cut except
 ```
 RedirectMatch 404 "^/yourpath/(?!yourexcept)"
 ```
+
+## Redirect
+
+```
+RewriteRule ^/yourpath         https://www.yoursite.com/$1 [L,R=permanent]
+```
+
+L = last
+R = redirect (e.g. R=302, R=301)
+https://httpd.apache.org/docs/2.4/rewrite/flags.html
