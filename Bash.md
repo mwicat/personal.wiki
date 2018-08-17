@@ -35,6 +35,10 @@ fi
 PS1='\D{%T} ${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ '
 ```
 
+## Print date
+
+``echo "$(date '+%Y-%m-%d %H:%M:%S')"``
+
 ## Date in filename
 
 ``echo "filename_$(date +%d%m%y%H%M)"``
