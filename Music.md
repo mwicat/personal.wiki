@@ -1,3 +1,8 @@
+## Nebula
+
+directory:
+``/Library/Audio/Presets/AcusticaAudio/Nebula4``
+
 ## Oscilloscope
 
 s(m)exoscope
