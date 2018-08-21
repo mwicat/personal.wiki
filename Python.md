@@ -460,3 +460,8 @@ except ImportError:
     import httplib as http_client
 http_client.HTTPConnection.debuglevel = 1
 ```
+
+# Decompile
+
+``sudo pip install uncompyle6
+``uncompyle6 -o src -r dir1 dir2``
