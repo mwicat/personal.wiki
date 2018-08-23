@@ -56,3 +56,6 @@ Python version
 
 * 2.0.6 - 2.5.6
 * /System/Library/Frameworks/Python.framework/Versions/2.5/lib/python2.5
+
+Live API
+``https://nsuspray.github.io/Live_API_Doc/9.7.0.xml``
