@@ -13,4 +13,8 @@ https://drive.google.com/open?id=1l19_Dznxr6exX4o6JEZXnmZlHSh2KQD8
 
 https://drive.google.com/open?id=15_3ztzPUqF5nlt8WXtIh2PDh5n3-PD_G
 
-``/Users/mwiewiorski/Documents/Native Instruments/Kontakt 5/presets/Tables``
+``~/Documents/Native Instruments/Kontakt 5/presets/Tables``
+
+## Reaktor library path
+
+``~/Documents/Native Instruments/Reaktor5/Library``
