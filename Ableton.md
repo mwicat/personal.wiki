@@ -47,7 +47,7 @@ http://julienbayle.net/PythonLiveAPI_documentation/Live9.1.4.xml
 * windows
 `%HOMEPATH%\AppData\Roaming\Ableton\Live 9.7.1\Preferences\Log.txt`
 
-Remote scripts:
+## Remote scripts:
 
 * windows
 `C:\ProgramData\Ableton\Live 9 Suite\Resources\MIDI Remote Scripts`
@@ -57,6 +57,6 @@ Python version
 * 2.0.6 - 2.5.6
 * /System/Library/Frameworks/Python.framework/Versions/2.5/lib/python2.5
 
-Live API
+## Live API
 
 [Live API version 9.7.0](https://nsuspray.github.io/Live_API_Doc/9.7.0.xml)
