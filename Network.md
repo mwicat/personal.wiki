@@ -248,5 +248,5 @@ sudo ./sakis3g --interactive
 ## Drop connections to local port
 
 ```
-iptables -A INPUT -p tcp --destination-port 80 -j DROP
+sudo iptables -A INPUT -p tcp --destination-port 80 -j DROP
 ```
