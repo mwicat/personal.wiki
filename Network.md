@@ -244,3 +244,9 @@ tar zxf sakis3g.tar.gz
 chmod +x sakis3g
 sudo ./sakis3g --interactive
 ```
+
+## Drop connections to local port
+
+```
+iptables -A INPUT -p tcp --destination-port 80 -j DROP
+```
