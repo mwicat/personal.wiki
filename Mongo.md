@@ -49,6 +49,7 @@ db.getUsers()
 ## Add member to replica
 
 ```
+mongo --shell admin
 rs.add( { host: "yourhost:27017" } )
 ```
 
