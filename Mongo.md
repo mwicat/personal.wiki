@@ -45,3 +45,15 @@ db.collectionName.find().pretty()
 ```javascript
 db.getUsers()
 ```
+
+## Add member to replica
+
+```
+rs.add( { host: "yourhost:27017" } )
+```
+
+## Check replica status
+
+```
+rs.status()
+```
