@@ -58,3 +58,9 @@ rs.add( { host: "yourhost:27017" } )
 ```
 rs.status()
 ```
+
+## Show replica config
+
+```
+rs.conf()
+```
