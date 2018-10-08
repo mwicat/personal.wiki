@@ -1,3 +1,9 @@
+## Show logged users
+
+```
+db.runCommand({connectionStatus : 1})
+```
+
 ## Interactive
 
 ```
