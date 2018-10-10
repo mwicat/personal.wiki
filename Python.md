@@ -1,3 +1,10 @@
+## chain exceptions
+
+```python
+from six import raise_from
+raise_from(new_exception, original_exception)
+```
+
 ## uwsgi app
 
 ```python
