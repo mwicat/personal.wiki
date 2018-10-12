@@ -82,4 +82,6 @@ nmap -p 443 --script ssl-enum-ciphers gnupg.org
 
 ## Test if server has SNI
 
+```bash
 openssl s_client -servername www.mnot.net -tlsextdebug -connect www.mnot.net:443 2>/dev/null | grep "server extension"
+```
