@@ -38,5 +38,5 @@ SwitchAudioSource -t output -s 'Scarlett 2i4 USB'
 
 ## Open terminal here
 
-# System Preferences > Keyboard > Shortcuts > Services
-# Enable New Terminal at Folder.
+1.  System Preferences > Keyboard > Shortcuts > Services
+1.  Enable New Terminal at Folder.
