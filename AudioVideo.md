@@ -14,7 +14,19 @@ ffmpeg -i input.wmv -c copy -ss 00:30:00 -t 00:00:10  output.wmv
 
 ## Normalize audio
 
-```sox --norm infile.wav outfile.wav```
+```
+brew install normalize
+normalize --peak *.wav
+```
+
+### sox
+
+```
+brew install sox
+sox --norm infile.wav outfile.wav
+```
+
+### mp3
 
 ```
 sudo apt-get install ffmpeg python-pip
