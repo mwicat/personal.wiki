@@ -35,3 +35,8 @@ brew install switchaudio-osx
 SwitchAudioSource -t output -s 'Soundflower (2ch)'
 SwitchAudioSource -t output -s 'Scarlett 2i4 USB'
 ```
+
+## Open terminal here
+
+# System Preferences > Keyboard > Shortcuts > Services
+# Enable New Terminal at Folder.
