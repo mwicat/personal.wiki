@@ -1,3 +1,9 @@
+## Default record folder
+
+```
+~/Music/Ableton/Live Recordings/Temp-1 Project/Samples/Recorded
+```
+
 ## Open second instance
 
 ```
