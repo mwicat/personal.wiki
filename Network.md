@@ -36,6 +36,23 @@ tcpdump -s0 -w traffic.cap 'tcp port 80'
 
 ```
 sudo apt-get install tshark
+```
+
+show communications on port 15672:
+
+```
+tshark -l -f 'tcp port 15672' -i lo
+```
+
+```
+-l = flush
+-f - filter
+```
+
+
+show routing keys for bindings:
+ 
+```
 tshark -l -f 'ip host myhost' -Tfields -e amqp.method.arguments.routing_key -R 'amqp.method.method == 30' | pv -l > /dev/null
 ```
 
