@@ -99,3 +99,19 @@ while True:
     samps = numpy.fromstring(rawsamps, dtype=numpy.int16)
     print 'Read', len(samps)
 ```
+
+### List audio devices
+
+```python
+def list_devices():
+    info = pyaud.get_host_api_info_by_index(0)
+    numdevices = info.get('deviceCount')
+
+    for i in range(0, numdevices):
+        dev = pyaud.get_device_info_by_host_api_device_index(0, i)
+        print '%d: %s INPUTS %s OUTPUTS %s' % (
+            i,
+            dev.get('name'),
+            dev.get('maxInputChannels'),
+            dev.get('maxOutputChannels'))
+```
