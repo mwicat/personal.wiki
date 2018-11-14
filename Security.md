@@ -97,4 +97,7 @@ cert = ssl.get_server_certificate(('google.com', 443))
 x509 = crypto.load_certificate(crypto.FILETYPE_PEM, cert)
 pubKey = x509.get_pubkey()
 pubKeyString = crypto.dump_publickey(crypto.FILETYPE_PEM, pubKey)
+
+subject = x509.get_subject()
+cn = subject.CN
 ```
