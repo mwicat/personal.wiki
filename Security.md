@@ -91,9 +91,10 @@ openssl s_client -servername www.mnot.net -tlsextdebug -connect www.mnot.net:443
 ```python
 import ssl
 import OpenSSL
+from OpenSSL import crypto
 
 cert = ssl.get_server_certificate(('google.com', 443))
-x509 = OpenSSL.crypto.load_certificate(OpenSSL.crypto.FILETYPE_PEM, cert)
+x509 = crypto.load_certificate(crypto.FILETYPE_PEM, cert)
 pubKey = x509.get_pubkey()
 pubKeyString = crypto.dump_publickey(crypto.FILETYPE_PEM, pubKey)
 ```
