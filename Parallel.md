@@ -31,3 +31,22 @@
 ## rsync to
 
 ``cat hosts | parallel rsync -avz src {}:dest``
+
+## python parallel map
+
+```python
+from multiprocessing import Pool
+
+
+POOL_SIZE = 4
+lst = range(10)
+
+
+def f(x):
+    return x*2
+
+
+with Pool(processes=POOL_SIZE) as pool:
+    for i in pool.imap_unordered(f, lst):
+        print(i)
+```
