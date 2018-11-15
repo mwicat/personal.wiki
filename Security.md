@@ -100,3 +100,9 @@ pubKeyString = crypto.dump_publickey(crypto.FILETYPE_PEM, pubKey)
 subject = x509.get_subject()
 cn = subject.CN
 ```
+
+## Get info about certificate request
+
+```
+openssl req -in mycsr.csr -noout -text
+```
