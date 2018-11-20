@@ -1,3 +1,7 @@
+## Upgrade
+
+- wheezy(7) to jessie(8): https://www.pontikis.net/blog/debian-upgrade-wheezy-to-jessie
+
 ## Runlevel editor
 
 ``sudo apt-get install sysv-rc-config rcconf``
