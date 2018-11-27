@@ -2,6 +2,17 @@
 
 - wheezy(7) to jessie(8): https://www.pontikis.net/blog/debian-upgrade-wheezy-to-jessie
 
+```bash
+apt-get update
+apt-get upgrade
+cp -a /etc/apt /var/backups/
+cd /etc/apt
+find -type f -print0 | xargs -0 sed -i 's/wheezy/jessie/g'
+apt-get update
+apt-get -V upgrade
+apt-get dist-upgrade
+```
+
 ## Runlevel editor
 
 ``sudo apt-get install sysv-rc-config rcconf``
