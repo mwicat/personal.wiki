@@ -1,3 +1,15 @@
+## Dump request
+
+```python
+    if request.method == "POST":
+        query = request.POST.dict()
+    elif request.method == 'GET':
+        query = request.GET.dict()
+    else:
+        query = {}
+    print('url', request.get_full_path(), 'method', request.method, 'query', query)
+```
+
 ## Generate secret key
 
 ```python
