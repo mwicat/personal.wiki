@@ -67,3 +67,10 @@ docker volume ls -q | grep your_project | xargs docker volume rm
 ## Troubleshooting
 
 Status code 137 = oom killed -> increase available memory
+
+## Copy files
+
+```
+docker cp foo.txt mycontainer:/foo.txt
+docker cp mycontainer:/foo.txt foo.txt
+```
