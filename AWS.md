@@ -20,5 +20,5 @@ aws s3 ls | awk '{print $3}'
 Show buckets size
 
 ```
-while read bucket; do echo $bucket; aws s3 ls --summarize --human-readable --recursive s3://$bucket/; done <(aws s3 ls | awk '{print $3}')
+while read bucket; do echo $bucket; aws s3 ls --summarize --human-readable --recursive s3://$bucket/; done < <(aws s3 ls | awk '{print $3}')
 ```
