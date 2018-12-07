@@ -58,6 +58,10 @@ awk '{print $7}' < access.log | grep -o '^[^?]*' | sort | uniq -c
 
 ## Log to DataFrame
 
+```
+sudo pip install apache-log-parser
+```
+
 ```python
 import sys
 
@@ -149,6 +153,11 @@ df.to_msgpack('storage.msg')
 
 
 ## Parse with pyspark
+
+```
+sudo pip install apache-log-parser
+```
+
 
 ```python
 import apache_log_parser
