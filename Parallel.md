@@ -46,7 +46,7 @@ def f(x):
     return x*2
 
 
-with Pool(processes=POOL_SIZE) as pool:
-    for i in pool.imap_unordered(f, lst):
-        print(i)
+pool = Pool(processes=POOL_SIZE)
+for i, result in enumerate(pool.imap_unordered(count, lst)):
+    print('%d/%d' % (i, len(lst)))
 ```
