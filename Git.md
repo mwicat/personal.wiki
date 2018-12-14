@@ -1,3 +1,9 @@
+## Clean repository
+
+```
+git clean -fdx
+```
+
 ## Cancel commit
 
 ```
