@@ -7,12 +7,12 @@
 ## Open second instance
 
 ```
-open -n /Applications/Ableton\ Live\ 9\ Suite.app
+open -n /Applications/Ableton\ Live\ 10\ Suite.app
 ```
 
 ## Remote scripts
 
-- osx: /Applications/Ableton Live 9 Suite.app/Contents/App-Resources/MIDI Remote Scripts
+- osx: /Applications/Ableton Live 10 Suite.app/Contents/App-Resources/MIDI Remote Scripts
 
 ## Read ALS project file
 
