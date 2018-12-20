@@ -66,3 +66,13 @@ Python version
 ## Live API
 
 [Live API version 9.7.0](https://nsuspray.github.io/Live_API_Doc/9.7.0.xml)
+
+## Live Database
+
+```
+brew cask install db-browser-for-sqlite
+```
+
+```
+~/Library/Application Support/Ableton/Live Database/Live-files-34.db
+```
