@@ -32,4 +32,4 @@ layout.addWidget(button_down)
 window.setLayout(layout)
 window.show()
 app.exec_()
-```python
+```
