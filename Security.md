@@ -106,3 +106,16 @@ cn = subject.CN
 ```
 openssl req -in mycsr.csr -noout -text
 ```
+
+## Recover rar password
+
+```bash
+wget 'https://github.com/magnumripper/JohnTheRipper/archive/bleeding-jumbo.zip'
+unzip bleeding-jumbo.zip 
+cd JohnTheRipper-bleeding-jumbo/src
+./configure
+make -s clean && make -sj4
+cd ../run/
+./rar2john ~/tmp/cherry.rar > cherry.hash
+./john --format=rar cherry.hash
+```
