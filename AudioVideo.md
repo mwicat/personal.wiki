@@ -1,3 +1,10 @@
+## List codecs and formats
+
+```
+ffmpeg -codecs
+ffmpeg -formats
+```
+
 ## Transcode files
 
 ``ls * | parallel ffmpeg -i {} wav/{.}.wav``
