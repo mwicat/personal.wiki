@@ -1,3 +1,9 @@
+## Convert wav to mono mp2 64kbit/s
+
+```
+ffmpeg -i winyl.wav -c:a mp2 -b:a 64k -ac 1 output.wav
+```
+
 ## List codecs and formats
 
 ```
