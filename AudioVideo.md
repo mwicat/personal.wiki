@@ -7,6 +7,8 @@ sox file.wav file_pitch_down_500.wav speed -500c
 
 ## Reaper batch convert
 
+https://github.com/ReaTeam/Doc/blob/master/REAPER%20command%20line%20parameters.mdv
+
 convert.txt:
 
 ```
