@@ -1,3 +1,10 @@
+## Pitch up and down sample
+
+```
+sox file.wav file_pitch_up_500.wav speed 500c
+sox file.wav file_pitch_down_500.wav speed -500c
+```
+
 ## Convert wav to mono mp2 64kbit/s
 
 ```
