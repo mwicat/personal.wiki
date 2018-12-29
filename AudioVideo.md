@@ -5,6 +5,21 @@ sox file.wav file_pitch_up_500.wav speed 500c
 sox file.wav file_pitch_down_500.wav speed -500c
 ```
 
+## Reaper batch convert
+
+convert.txt:
+
+```
+input.wav   output.wav
+<CONFIG
+  FXCHAIN "fazortan.RfxChain"
+>
+```
+
+```
+/Applications/REAPER64.app/Contents/MacOS/REAPER -batchconvert convert.txt
+```
+
 ## Convert wav to mono mp2 64kbit/s
 
 ```
