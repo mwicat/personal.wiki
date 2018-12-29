@@ -58,7 +58,7 @@ normalize --peak *.wav
 
 ```
 brew install sox
-sox --norm infile.wav outfile.wav
+sox --norm=-0.1 infile.wav outfile.wav
 ```
 
 ### mp3
