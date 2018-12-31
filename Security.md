@@ -56,6 +56,18 @@ sudo cp foo.crt /usr/local/share/ca-certificates/foo.crt
 sudo update-ca-certificates
 ```
 
+## Generate certificate sign request
+
+```bash
+openssl req -new -newkey rsa:4096 -nodes -out yourdomain_com.csr -keyout yourdomain_com.key -subj "/CN=yourdomain.com"
+```
+
+## Generate self-signed certificate
+
+```
+openssl req -newkey rsa:4096 -nodes -keyout key.pem -x509 -days 365 -out certificate.pem
+```
+
 ## Check certificate
 
 ```
