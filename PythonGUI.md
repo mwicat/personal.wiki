@@ -2,6 +2,10 @@
 brew install pyqt5
 ```
 
+```
+sudo apt install python-pyqt5
+```
+
 ```python
 from PyQt5.QtCore import Qt, pyqtSlot
 from PyQt5.QtWidgets import QApplication, QWidget, QPushButton, QVBoxLayout
