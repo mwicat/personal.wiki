@@ -4,6 +4,12 @@
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 
+.bashrc:
+
+```
+export HOMEBREW_NO_AUTO_UPDATE=1
+```
+
 ## Install python
 
 ```
