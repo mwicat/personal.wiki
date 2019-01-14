@@ -9,9 +9,52 @@ cp -a /etc/apt /var/backups/
 cd /etc/apt
 find -type f -print0 | xargs -0 sed -i 's/wheezy/jessie/g'
 apt-get update
+curl http://security-cdn.debian.org/debian-security/dists/jessie/updates/Release.gpg | apt-key add -
 apt-get -V upgrade
 apt-get dist-upgrade
 ```
+
+- jessie(8) to stretch(9)
+
+```bash
+apt-get update
+apt-get upgrade
+cp -a /etc/apt /var/backups/
+cd /etc/apt
+find -type f -print0 | xargs -0 sed -i 's/jessie/stretch/g'
+apt-get update
+curl http://security-cdn.debian.org/debian-security/dists/stretch/updates/Release.gpg | apt-key add -
+apt-get -V upgrade
+apt-get dist-upgrade
+```
+
+## Fix GPG key errors
+
+```
+gpg --keyserver pgpkeys.mit.edu --recv-key YOURKEY
+gpg -a --export YOURKEY | apt-key add -
+```
+
+## List running services
+
+```
+service --status-all
+```
+
+## List autostart services
+
+```
+sudo apt-get install rcconf
+rcconf
+```
+
+## Enable service (with runlevels declared in initscript)
+
+``sudo update-rc.d YOURSERVICE defaults``
+
+## Disable service
+
+``sudo update-rc.d YOURSERVICE disable``
 
 ## Runlevel editor
 
@@ -19,11 +62,10 @@ apt-get dist-upgrade
 
 enable:
 
-``sudo update-rc.d service defaults``
 
 disable:
 
-``sudo update-rc.d service remove``
+``sudo update-rc.d YOURSERVICE remove``
 
 ### GUI
 
