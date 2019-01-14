@@ -5,7 +5,7 @@
 ```bash
 apt-get update
 apt-get upgrade
-cp -a /etc/apt /var/backups/
+cp -a /etc/apt /var/backups/apt-wheezy
 cd /etc/apt
 find -type f -print0 | xargs -0 sed -i 's/wheezy/jessie/g'
 apt-get update
@@ -18,7 +18,7 @@ apt-get dist-upgrade
 ```bash
 apt-get update
 apt-get upgrade
-cp -a /etc/apt /var/backups/
+cp -a /etc/apt /var/backups/apt-jessie
 cd /etc/apt
 find -type f -print0 | xargs -0 sed -i 's/jessie/stretch/g'
 apt-get update
