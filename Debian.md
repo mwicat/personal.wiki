@@ -9,7 +9,6 @@ cp -a /etc/apt /var/backups/
 cd /etc/apt
 find -type f -print0 | xargs -0 sed -i 's/wheezy/jessie/g'
 apt-get update
-curl http://security-cdn.debian.org/debian-security/dists/jessie/updates/Release.gpg | apt-key add -
 apt-get -V upgrade
 apt-get dist-upgrade
 ```
@@ -23,7 +22,6 @@ cp -a /etc/apt /var/backups/
 cd /etc/apt
 find -type f -print0 | xargs -0 sed -i 's/jessie/stretch/g'
 apt-get update
-curl http://security-cdn.debian.org/debian-security/dists/stretch/updates/Release.gpg | apt-key add -
 apt-get -V upgrade
 apt-get dist-upgrade
 ```
