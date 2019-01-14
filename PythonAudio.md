@@ -149,3 +149,9 @@ def list_devices():
             dev.get('maxInputChannels'),
             dev.get('maxOutputChannels'))
 ```
+
+## Convert float to dbFS
+
+```
+dbfs = 20 * np.log10(linear)
+```
