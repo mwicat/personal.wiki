@@ -29,7 +29,7 @@ apt-get dist-upgrade
 ## Fix GPG key errors
 
 ```
-gpg --keyserver pgpkeys.mit.edu --recv-key YOURKEY
+gpg --keyserver keyserver.ubuntu.com --recv-key YOURKEY
 gpg -a --export YOURKEY | apt-key add -
 ```
 
