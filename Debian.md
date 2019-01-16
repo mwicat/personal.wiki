@@ -58,13 +58,6 @@ rcconf
 
 ``sudo apt-get install sysv-rc-config rcconf``
 
-enable:
-
-
-disable:
-
-``sudo update-rc.d YOURSERVICE remove``
-
 ### GUI
 
 ``sudo apt-get install sysv-rc-conf rcconf``
@@ -79,6 +72,13 @@ detailed:
 
 ```
 sudo sysv-rc-conf
+```
+
+## Reset apt
+
+```
+apt-get clean
+rm -rf /var/lib/apt/lists/*
 ```
 
 ## Show installation candidates
