@@ -1,3 +1,9 @@
+## Backup system
+
+```bash
+rsync -aAXv --exclude={"/dev/*","/proc/*","/sys/*","/tmp/*","/run/*","/mnt/*","/media/*","/lost+found"} yourhost:/ yourbackup
+```
+
 ## Upgrade
 
 - wheezy(7) to jessie(8): https://www.pontikis.net/blog/debian-upgrade-wheezy-to-jessie
