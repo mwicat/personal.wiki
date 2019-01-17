@@ -1,3 +1,16 @@
+## Recover admin
+
+```
+mongo -u __system -p "$(tr -d '\011-\015\040' < path-to-keyfile)" --authenticationDatabase local
+db.createUser({user:"admin",pwd:"ROOT_PASSWORD",roles:["root"]});
+```
+
+## Find master
+
+```
+db.isMaster()
+```
+
 ## Show logged users
 
 ```
