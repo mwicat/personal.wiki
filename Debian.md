@@ -1,7 +1,7 @@
 ## Backup system
 
 ```bash
-rsync -aAXv --exclude={"/dev/*","/proc/*","/sys/*","/tmp/*","/run/*","/mnt/*","/media/*","/lost+found"} yourhost:/ yourbackup
+rsync --progress -aAXv --exclude={"/dev/*","/proc/*","/sys/*","/tmp/*","/run/*","/mnt/*","/media/*","/lost+found"} yourhost:/ yourbackup
 ```
 
 ## Upgrade
