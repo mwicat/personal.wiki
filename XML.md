@@ -6,8 +6,8 @@ import xml.etree.ElementTree as ET
 root = ET.fromstring(countrydata)
 nodes = root.findall("//country/neighbor")
 for node in nodes:
-   print(node.text)
-   print(node.attrib['key'])
+    print(node.text)
+    print(node.attrib['key'])
 ```
 
 
