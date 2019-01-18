@@ -4,8 +4,10 @@
 import xml.etree.ElementTree as ET
 
 root = ET.fromstring(countrydata)
-node = root.findall("//country/neighbor")
-print(node.text)
+nodes = root.findall("//country/neighbor")
+for node in nodes:
+   print(node.text)
+   print(node.attrib['key'])
 ```
 
 
