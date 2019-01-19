@@ -2,7 +2,7 @@
 
 - master: ``open -a JackPilot``
 - slave: ``jackd -R -d netone``
-- master: ``jack_netsource -H SLAVEIP``
+- master: ``jack_netsource -H SLAVEIP -n LATENCY_PERIODS``
 
 ## Pitch up and down sample
 
