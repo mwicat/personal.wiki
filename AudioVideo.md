@@ -1,3 +1,9 @@
+## Jack network
+
+master: ``open -a JackPilot``
+slave: ``jackd -R -d netone``
+master: ``jack_netsource -H SLAVEIP``
+
 ## Pitch up and down sample
 
 ```
