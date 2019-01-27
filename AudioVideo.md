@@ -135,3 +135,9 @@ sudo apt-get install libsox-fmt-mp3
 ```
 modprobe snd-aloop
 ```
+
+## Logic IR
+
+```
+/Library/Audio/Impulse Responses/Apple
+```
