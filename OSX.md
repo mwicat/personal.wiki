@@ -52,3 +52,9 @@ SwitchAudioSource -t output -s 'Scarlett 2i4 USB'
 ```
 brew install csshx
 ```
+
+## Disk usage
+
+```
+daisydisk.app
+```
