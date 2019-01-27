@@ -21,6 +21,12 @@ javascript:(function() {
 jQuery.fn.jquery
 ```
 
+## Get attributes
+
+```javascript
+$.map($("select#product option"), function(a) { return $(a).attr("value") } )
+```
+
 ## Update dictionary from dictionary
 
 ```javascript
