@@ -70,6 +70,7 @@ db.getUsers()
 ```
 mongo --shell admin
 rs.add( { host: "yourhost:27017" } )
+rs.add( { host: "yourhost:27017", priority: 0, votes: 0 } )
 ```
 
 ## Check replica status
