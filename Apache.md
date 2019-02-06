@@ -1,3 +1,13 @@
+## Access control
+
+```
+<Location "/server-info">
+    SetHandler server-info
+    Require ip 127.0.0.1
+    Require ip 123.123.123.0/24
+</Location>
+```
+
 ## Log formats (https://httpd.apache.org/docs/2.4/logs.html)
 
 ```
