@@ -42,6 +42,8 @@ fmt_combined = "%h %l %u %t  \"%r\" %s %b \"%{Referer}i\" \"%{User-agent}i\""
 ## Parse logs
 
 ```
+import sys
+
 import apache_log_parser
 
 fmt = "%v %h %l %u %t \"%r\" %>s %b \"%{Referer}i\" \"%{User-Agent}i\""
