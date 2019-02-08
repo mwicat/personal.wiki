@@ -1,3 +1,10 @@
+## Monitor logs live
+
+```
+apt-get install apachetop
+apachetop
+```
+
 ## Access control
 
 ```
