@@ -35,8 +35,8 @@ CustomLog "|/usr/sbin/rotatelogs /var/tmp/apache.log 100M" "%h %l %u %t \"%r\" %
 ## Log formats
 
 ```
-fmt_common = '%h %l %u %t  "%r" %s %b'
-fmt_combined = '%h %l %u %t  "%r" %s %b "%{Referer}i" "%{User-agent}i"'
+fmt_common = "%h %l %u %t  \"%r\" %s %b"
+fmt_combined = "%h %l %u %t  \"%r\" %s %b \"%{Referer}i\" \"%{User-agent}i\""
 ```
 
 ## Parse logs
@@ -44,7 +44,7 @@ fmt_combined = '%h %l %u %t  "%r" %s %b "%{Referer}i" "%{User-agent}i"'
 ```
 import apache_log_parser
 
-fmt = '%v %h %l %u %t "%r" %>s %b "%{Referer}i" "%{User-Agent}i"'
+fmt = "%v %h %l %u %t \"%r\" %>s %b \"%{Referer}i\" \"%{User-Agent}i\""
 line_parser = apache_log_parser.make_parser(fmt)
 
 rows = (line_parser(line) for line in sys.stdin)
