@@ -34,6 +34,12 @@ input.wav   output.wav
 ffmpeg -i winyl.wav -c:a mp2 -b:a 64k -ac 1 output.wav
 ```
 
+## Show video info
+
+```
+ffmpeg -i video.mp4
+```
+
 ## List codecs and formats
 
 ```
