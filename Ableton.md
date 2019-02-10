@@ -10,6 +10,14 @@
 open -n /Applications/Ableton\ Live\ 10\ Suite.app
 ```
 
+## Make video editable
+
+decode 1-5 minute:
+
+```
+ffmpeg -i input.mp4 -c:v mjpeg -q:v 3 -c:a copy -ss 00:01:00 -t 00:05:00 output.mov
+```
+
 ## Remote scripts
 
 - osx: /Applications/Ableton Live 10 Suite.app/Contents/App-Resources/MIDI Remote Scripts
