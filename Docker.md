@@ -8,6 +8,12 @@
 docker build -t imagetag .
 ```
 
+## Run image
+
+```
+docker run -it imagetag /bin/bash
+```
+
 ## Bootstrap
 
 ```
