@@ -2,6 +2,12 @@
 
 - https://download.docker.com/mac/stable/Docker.dmg
 
+## Build image from dockerfile
+
+```
+docker build -t imagetag .
+```
+
 ## Bootstrap
 
 ```
