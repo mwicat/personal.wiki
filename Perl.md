@@ -1,3 +1,9 @@
+## Find module location
+
+```bash
+perl -M'Data::Dump qw(pp)' -e 'use DateTime; pp(\%INC);' 2>&1 | grep DateTime
+```
+
 ## Serialize to json
 
 ```perl
