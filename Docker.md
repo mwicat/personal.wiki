@@ -11,7 +11,7 @@ docker build -t imagetag .
 ## Run image
 
 ```
-docker run -it imagetag -v /webroot:/var/www/html -p 80:80 /bin/bash
+docker run -it imagetag -v `pwd`/tests:/tests -p 80:80 /bin/bash
 ```
 
 ## Bootstrap
