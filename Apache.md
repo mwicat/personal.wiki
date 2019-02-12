@@ -26,6 +26,12 @@ LogFormat "%{X-Forwarded-For}i %l %u %t \"%r\" %>s %b \"%{Referer}i\" \"%{User-a
 
 ## Custom logs
 
+Truncate every 1 day
+
+```
+CustomLog "|/usr/bin/rotatelogs /var/tmp/apache.log 86400" combined
+```
+
 Truncate every 100M
 
 ```
