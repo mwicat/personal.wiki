@@ -219,6 +219,8 @@ def parse(line):
 
 rdd = sc.textFile(fn).map(parse)
 df = rdd.toDF()
+
+df.cache().count()
 print 'parsed'
 
 df.registerTempTable("logs")
