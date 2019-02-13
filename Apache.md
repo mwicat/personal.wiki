@@ -238,7 +238,7 @@ order by year(date), month(date)
 """
 
 visits_by_month = sqlContext.sql(query).toPandas()
-print visits_by_browser.to_string(index=False)
+print visits_by_month.to_string(index=False)
 ```
 
 ```
