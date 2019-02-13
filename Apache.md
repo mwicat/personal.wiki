@@ -231,6 +231,11 @@ visits_by_browser = sqlContext.sql(query).toPandas()
 print visits_by_browser.nlargest(25, 'visits').to_string(index=False)
 ```
 
+```
+pyspark
+%run -i make_stats.py
+```
+
 ## Cut requests
 
 ```
