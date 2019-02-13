@@ -197,6 +197,7 @@ df.to_msgpack('storage.msg')
 sudo pip install apache-log-parser
 ```
 
+load_data.py:
 
 ```python
 import apache_log_parser
@@ -224,7 +225,11 @@ df.cache().count()
 print 'parsed'
 
 df.registerTempTable("logs")
+```
 
+query_data.py:
+
+```python
 query = """
 select year(date) as year, month(date) as month, count(*) as visits
 from logs
@@ -234,22 +239,12 @@ order by year(date), month(date)
 
 visits_by_month = sqlContext.sql(query).toPandas()
 print visits_by_browser.to_string(index=False)
-
-
-query = """
-select browser_family, browser_version, mobile, browser_os, count(*) as visits
-from logs
-group by browser_family, browser_version, mobile, browser_os
-order by browser_family, browser_version, mobile, browser_os
-"""
-
-visits_by_browser = sqlContext.sql(query).toPandas()
-print visits_by_browser.nlargest(25, 'visits').to_string(index=False)
 ```
 
 ```
 pyspark
-%run -i make_stats.py
+%run -i load_data.py
+%run -i query_data.py
 ```
 
 ## Cut requests
