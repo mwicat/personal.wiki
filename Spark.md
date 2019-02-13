@@ -5,30 +5,37 @@ df = spark.createDataFrame([('alice', 1), ('bob', 2)], ['name', 'age'])
 df.filter(df.name.rlike('alice|bob') & (df.age < 20)).collect()
 ```
 
-## Save/load
+## Share data between hosts
 
-### dataframe
+### Share
 
 ```
 echo '/var/tmp/spark-data  *(rw,sync,no_root_squash)' >> /etc/exports
 sudo exportfs -ra
 ```
 
+### Mount
 
 ```
 mount driver_host:/var/tmp/spark-data /var/tmp/spark-data
 ```
 
+## Save/load
+
+### dataframe
+
 ```
-df = spark.read.load("/var/tmp/spark-data/users.parquet")
-df.write.save("/var/tmp/spark-data/users.parquet")
+fn = "/var/tmp/spark-data/users.parquet"
+df = spark.read.load(fn)
+df.write.save(fn)
 ```
 
 ### rdd
 
 ```
-rdd.saveAsPickleFile("/var/tmp/spark-data/partners")
-rdd2 = sc.pickleFile("/var/tmp/spark-data/partners")
+fn = "/var/tmp/spark-data/partners"
+rdd.saveAsPickleFile(fn)
+rdd2 = sc.pickleFile(fn)
 ```
 
 ### broadcast
