@@ -24,16 +24,23 @@ uwsgi --http :9090 --wsgi-file foobar.py
 ```python
 import progressbar
 
-WIDGETS = [progressbar.FormatLabel('%(value)d/%(max)d'), ' ', progressbar.Percentage(), ' ', 
-           progressbar.Bar(), ' ', progressbar.FileTransferSpeed(''), ' ', progressbar.ETA()]
+WIDGETS = [
+    progressbar.FormatLabel('%(value)d/%(max)d'), ' ',
+    progressbar.Percentage(), ' ',
+    progressbar.Bar(), ' ',
+    progressbar.FileTransferSpeed(unit='lines'), ' ',
+    progressbar.ETA()
+]
+
 
 def pbar(seq, *args, **kw):
     kw['widgets'] = WIDGETS
     return progressbar.ProgressBar(*args, **kw)(seq)
 
-seq = [1, 2, 3]
-for x in pbar(seq):
-   print x
+lines = 944567
+
+for row in pbar(rows, max_value=lines):
+    continue
 ```
 
 ```python
