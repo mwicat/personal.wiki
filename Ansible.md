@@ -1,7 +1,13 @@
 Run command on all hosts:
 
 ```
-ansible all -a 'uname'
+ansible localhost -a 'uname'
+```
+
+## Inline
+
+```
+ansible localhost --become -m apt -a 'pkg=htop state=present'
 ```
 
 ## Playbook
