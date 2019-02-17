@@ -85,5 +85,8 @@ brew cask install db-browser-for-sqlite
 ~/Library/Application Support/Ableton/Live Database/Live-files-34.db
 ```
 
+## Tools
+
 - Map external parameters - Map8 https://www.ableton.com/en/packs/max-live-essentials/
 - Map midi notes to parameter values - Expression control - https://www.ableton.com/en/packs/max-live-essentials/
+- Remap midi to cc etc. http://www.maxforlive.com/library/device/2360/midiconverter
