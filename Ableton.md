@@ -1,3 +1,9 @@
+## Presets folder
+
+```
+~/Music/Ableton/User Library/Presets
+```
+
 ## Default record folder
 
 ```
