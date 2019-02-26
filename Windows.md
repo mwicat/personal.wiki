@@ -1,3 +1,9 @@
+## /etc/hosts
+
+```
+c:\Windows\System32\Drivers\etc\hosts
+```
+
 ## USB Install
 
 ### From windows
