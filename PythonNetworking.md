@@ -29,7 +29,8 @@ debug_requests_on()
 openssl req -new -x509 -keyout server.pem -out server.pem -days 365 -nodes
 ```
 
-```
+py2:
+```python
 #!/usr/bin/env python
 import BaseHTTPServer, SimpleHTTPServer
 import ssl
@@ -38,7 +39,17 @@ httpd = BaseHTTPServer.HTTPServer(('0.0.0.0', 443), SimpleHTTPServer.SimpleHTTPR
 httpd.socket = ssl.wrap_socket (httpd.socket, certfile='./server.pem', server_side=True)
 httpd.serve_forever()
 ```
+py3:
+```python
+#!/usr/bin/env python
+import http.server
+import ssl
 
+httpd = http.server.HTTPServer(('localhost', 4443), http.server.SimpleHTTPRequestHandler)
+httpd.socket = ssl.wrap_socket (httpd.socket, certfile='./server.pem', server_side=True)
+httpd.serve_forever()
 ```
+
+```python
 sudo socat openssl-listen:443,reuseaddr,fork,cert=server.pem,verify=0 -
 ```
