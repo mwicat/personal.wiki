@@ -1,4 +1,10 @@
-Run command on all hosts:
+## List hosts
+
+```
+ansible-inventory --list
+```
+
+## Run command on host
 
 ```
 ansible localhost -a 'uname'
