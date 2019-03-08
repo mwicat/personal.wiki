@@ -133,22 +133,6 @@ sudo stdbuf -o0 tcpdump -s 1500 -w- 'not port 22' > capture
 
 ``atftp -g -r test.txt -l /dev/stdout localhost``
 
-## LDAP
-
-``sudo apt-get install ldapscripts``
-
-ldapsearch -x -LLL -D "$user" -b "$base" -w "$passw" -h "$host"($query)" samaccountname
-
-## Scraping
-
-``xurl http://www.emailman.com/ldap/public.html | grep linkname -m1 | xargs tsocks wget --referer=http://www.emailman.com/ldap/public.html``
-
-/etc/tsocks.conf:
-```
-server = 127.0.0.1
-server_type = 5
-server_port = 8989
-```
 
 ## NAT Setup
 
@@ -216,54 +200,21 @@ Remove unnecessary route added by dhclient
 
 ## LDAP
 
-Download DEB file from http://directory.apache.org/apacheds/2.0/download/download-linux-deb.html
 
-sudo apt-get install ldap-utils
-ldapadd -f test/test.ldif -x -h 127.0.0.1 -p 10389
-
-sudo apt-get install python-ldaptor
-python /usr/share/pyshared/ldaptor/protocols/ldap/ldapserver.py < test.ldif
-
-test.ldif:
-
-```
-dn: dc=example,dc=com
-dc: example
-description: My wonderful company as much text as you want to place 
-objectClass: dcObject
-objectClass: organization
-o: Example, Inc.
-
-dn: ou=people, dc=example,dc=com
-ou: people
-description: All people in organisation
-objectclass: organizationalunit
-
-dn: cn=Robert Smith,ou=people,dc=example,dc=com
-objectclass: inetOrgPerson
-cn: Robert Smith
-givenName: Robert
-sn: Smith
-telephoneNumber: 1234
-ou: Sales
-```
-
-### Statsd emulation
+## Statsd emulation
 
 
 ``ncat -ulp 8125 | stdbuf tr '|' $'\n'``
-
-GPRS
-
-```
-wget -o sakis3g.tar.gz 'https://docs.google.com/file/d/0Bw6OvlF_GlN9R01PNWtFdjFCVkU/edit?usp=sharing'
-tar zxf sakis3g.tar.gz
-chmod +x sakis3g
-sudo ./sakis3g --interactive
-```
 
 ## Drop connections to local port
 
 ```
 sudo iptables -A INPUT -p tcp --destination-port 80 -j DROP
+```
+
+## Show GeoIP
+
+```
+sudo apt-get install geoip-bin geoip-database
+geoiplookup 74.125.225.33
 ```
