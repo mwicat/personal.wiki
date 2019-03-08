@@ -30,8 +30,6 @@ tcpdump -s0 -w traffic.cap 'tcp port 80'
 
 ``watch -n1 rsync -uavz dir/ host:dir/``
 
-## NAT Router
-
 ## wireshark in terminal
 
 ```
