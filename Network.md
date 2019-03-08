@@ -54,7 +54,7 @@ show routing keys for bindings:
 tshark -l -f 'ip host myhost' -Tfields -e amqp.method.arguments.routing_key -R 'amqp.method.method == 30' | pv -l > /dev/null
 ```
 
-## Network speed
+## Benchmark network speed
 
 box1:
 ```
