@@ -198,9 +198,6 @@ Remove unnecessary route added by dhclient
 
 ``sudo route del -net 0.0.0.0 dev eth1.19``
 
-## LDAP
-
-
 ## Statsd emulation
 
 
