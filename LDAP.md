@@ -1,3 +1,11 @@
+## Search directory
+
+``sudo apt-get install ldapscripts``
+
+```
+ldapsearch -x -LLL -D "$user" -b "$base" -w "$passw" -h "$host"($query)" samaccountname
+```
+
 ## Import ldif into server
 
 Download DEB file from http://directory.apache.org/apacheds/2.0/download/download-linux-deb.html
@@ -5,6 +13,7 @@ Download DEB file from http://directory.apache.org/apacheds/2.0/download/downloa
 ```
 sudo apt-get install ldap-utils
 ldapadd -f test/test.ldif -x -h 127.0.0.1 -p 10389
+```
 
 ## Serve
 
