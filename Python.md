@@ -1,3 +1,19 @@
+## install apps in virtualenvs
+
+```python
+curl https://raw.githubusercontent.com/mitsuhiko/pipsi/master/get-pipsi.py | python
+
+```
+
+list apps
+
+```python
+pipsi list
+```
+
+```
+export PATH="$PATH:$HOME/.local/bin/mgr"
+
 ## chain exceptions
 
 ```python
