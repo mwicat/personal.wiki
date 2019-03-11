@@ -13,6 +13,7 @@ pipsi list
 
 ```
 export PATH="$PATH:$HOME/.local/bin/mgr"
+```
 
 ## chain exceptions
 
