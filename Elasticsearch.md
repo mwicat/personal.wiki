@@ -1,3 +1,16 @@
+## Get index list
+
+```
+curl 'http://localhost:9200/_cat/indices?v'
+```
+
+## Get index mapping
+
+```
+curl 'http://localhost:9200/logstash-*/_mapping'
+```
+
+
 ## Insert document
 
 ```
@@ -9,10 +22,6 @@ curl -XPUT 'localhost:9200/twitter/_doc/1?pretty' -H 'Content-Type: application/
 }
 '
 ```
-
-## Get index mapping
-
-``http 'http://localhost:9200/logstash-*/_mapping'``
 
 ## Filter AND with count
 
