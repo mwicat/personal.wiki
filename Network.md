@@ -5,6 +5,7 @@
 - mysql 3306
 - statsd udp 8125
 - graphite tcp 2003
+- elasticsearch tcp rest 9200 internode 9300
 
 ## Show ips sending to specified port
 
