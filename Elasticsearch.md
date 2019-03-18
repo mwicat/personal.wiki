@@ -10,6 +10,12 @@ curl 'http://localhost:9200/_cat/indices?v'
 curl 'http://localhost:9200/logstash-*/_mapping'
 ```
 
+## Get one document
+
+```
+curl 'http://localhost:9200/yourindex/_search?size=1&pretty=1'
+```
+
 
 ## Insert document
 
