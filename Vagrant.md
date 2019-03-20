@@ -1,3 +1,9 @@
+## Enable ssh from host
+
+```
+vagrant ssh-config >> ~/.ssh/config
+```
+
 ## Show forwarded ports
 
 ```
