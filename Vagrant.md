@@ -1,3 +1,9 @@
+## Show forwarded ports
+
+```
+vagrant port
+```
+
 ## Create machine from vagrantfile
 
 ```
