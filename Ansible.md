@@ -1,3 +1,9 @@
+## Use inventory
+
+```
+ansible-playbook -i production site.yml --tags ntp
+```
+
 ## List hosts
 
 ```
