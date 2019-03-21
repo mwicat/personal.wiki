@@ -36,4 +36,16 @@ ansible localhost --become -m apt -a 'pkg=htop state=present'
      apt: pkg=htop state=present
 ```
 
+```
 ansible-playbook --become playbook.yml
+```
+
+## Galaxy install role
+
+```
+ansible-galaxy install geerlingguy.apache,v1.0.0
+```
+
+```
+ansible-galaxy list
+```
