@@ -1,7 +1,11 @@
 ## Use inventory
 
 ```
-ansible-playbook -i production site.yml --tags ntp
+ansible-playbook -i production site.yml --tags ntp --limit webservers
+```
+
+```
+ansible -i production webservers -a 'hostname -f'
 ```
 
 ## List hosts
