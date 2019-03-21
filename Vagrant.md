@@ -16,6 +16,12 @@ vagrant port
 vagrant up
 ```
 
+## Destroy machinef
+
+```
+vagrant destroy
+```
+
 ## List vms
 
 ```
