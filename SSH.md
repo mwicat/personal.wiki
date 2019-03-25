@@ -40,3 +40,9 @@ Host myhost
 ## Remove ssh keys
 
 ``ssh-add -D``
+
+## Show RSA fingerprint
+
+```
+ssh-keygen -lf ~/.ssh/id_rsa.pub
+```
