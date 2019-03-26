@@ -241,6 +241,12 @@ visits_by_month = sqlContext.sql(query).toPandas()
 print visits_by_month.to_string(index=False)
 ```
 
+save data:
+
+```
+df.toPandas().to_pickle("/var/tmp/parsed_logs.pkl")
+```
+
 ```
 pyspark
 %run -i load_data.py
