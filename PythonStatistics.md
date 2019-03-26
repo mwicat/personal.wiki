@@ -134,6 +134,13 @@ ax.set_ylabel("# requests")
 plt.show()
 ```
 
+## Iterate over dataframe
+
+```python
+for index, row in df.iterrows():
+    print(row['c1'], row['c2'])
+```
+
 ## Filter dataframe
 
 ``df[(df.A == 1) & (df.D == 6)]``
