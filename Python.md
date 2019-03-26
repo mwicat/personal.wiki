@@ -295,10 +295,6 @@ tokenize=Pyro4.Proxy('PYRO:tokenize@localhost:4433')
 tokenize.word_tokenize('fajnie, co nie?')
 ```
 
-### Run code in tornado thread
-
-``ioloop.IOLoop.instance.add_callback(f)``
-
 ## Current traceback
 
 ``import traceback; print ''.join(traceback.format_stack())``
@@ -496,3 +492,22 @@ http_client.HTTPConnection.debuglevel = 1
 
 ``sudo pip install uncompyle6
 ``uncompyle6 -o src -r dir1 dir2``
+
+## Timed seq
+
+```python
+def timed_seq(seq, rate):
+    last_sec = int(time.time())
+    curr_cnt = 0
+    it = iter(seq)
+
+    while True:
+        curr_sec = int(time.time())
+        if curr_sec != last_sec:
+            curr_cnt = 0
+            last_sec = curr_sec
+        if curr_cnt < rate:
+            yield next(it)
+            curr_cnt += 1
+        time.sleep(0.001)
+```
