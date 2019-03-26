@@ -21,7 +21,7 @@
 ``cat hosts | parallel --files --results outdir ssh -n {} 'cat /var/log/* | gzip'``
 
 ## parallel sniff
-
+python
 ``parallel-ssh -h hosts -o results tcpdump -i any -s 0 -U -n -w - 'tcp port 80'``
 
 ## rsync from
@@ -31,21 +31,3 @@
 ## rsync to
 
 ``cat hosts | parallel rsync -avz src {}:dest``
-
-## python parallel map
-
-```python
-from multiprocessing import Pool
-
-
-pool_size = 100
-pool = Pool(processes=pool_size)
-
-lst = range(10)
-
-def f(x):
-    return x*2
-
-for i, result in enumerate(pool.imap_unordered(count, lst)):
-    print('%d/%d' % (i, len(lst)))
-```
