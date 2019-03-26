@@ -40,7 +40,8 @@ pool.apply_async(f, x, {}, callback)
 
 ## parallel requests
 
-```sudo pip install requests-futures
+```
+sudo pip install requests-futures
 ```
 
 ```python
