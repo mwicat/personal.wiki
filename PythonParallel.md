@@ -37,3 +37,27 @@ def callback(result):
 x = 10
 pool.apply_async(f, x, {}, callback)
 ```
+
+## parallel requests
+
+```sudo pip install requests-futures
+```
+
+```python
+from requests_futures.sessions import FuturesSession
+
+session = FuturesSession(max_workers=1000)
+
+def on_done():
+    res = future.result()
+    if res.status_code != 200:
+        print(res.status_code)
+    print(res.content)
+
+
+fs = []
+
+future = session.get(url, headers=headers)
+future.add_done_callback(on_done)
+fs.append(future)
+```
