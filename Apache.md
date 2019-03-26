@@ -203,28 +203,30 @@ load_data.py:
 import apache_log_parser
 from pyspark.sql import Row
 
-fn = '/tmp/apache.log'
-fmt = '%h %l %u %t  "%r" %s %b "%{Referer}i" "%{User-agent}i"'
+
+fn = '/var/tmp/apache.log'
+
+fmt = '%{X-Forwarded-For}i %l %u %t \"%r\" %>s %b \"%{Referer}i\" \"%{User-agent}i\" %{Host}i'
+
 line_parser = apache_log_parser.make_parser(fmt)
+
 
 def parse(line):
     d = line_parser(line)
     r = {
         'date': d['time_received_datetimeobj'].replace(tzinfo=None),
-        'browser_family': d['request_header_user_agent__browser__family'],
-        'browser_version': d['request_header_user_agent__browser__version_string'],
-        'mobile': d['request_header_user_agent__is_mobile'],
-        'browser_os': d['request_header_user_agent__os__family']
+        'method': d['request_method'],
+        'url': d['request_url'],
+        'user_agent': d['request_header_user_agent'],
+        'status': d['status'],
     }
     return Row(**r)
+
 
 rdd = sc.textFile(fn).map(parse)
 df = rdd.toDF()
 
 df.cache().count()
-print 'parsed'
-
-df.registerTempTable("logs")
 ```
 
 query_data.py:
@@ -248,9 +250,16 @@ df.toPandas().to_pickle("/var/tmp/parsed_logs.pkl")
 ```
 
 ```
-pyspark
-%run -i load_data.py
-%run -i query_data.py
+$ pyspark
+% run -i load_data.py
+% run -i query_data.py
+```
+
+load pandas
+
+```python
+import pandas as pd
+df = pd.read_pickle("/var/tmp/parsed_logs.pkl")
 ```
 
 ## Cut requests
