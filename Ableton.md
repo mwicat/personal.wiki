@@ -37,7 +37,7 @@ ffmpeg -i input.mp4 -c:v mjpeg -q:v 3 -c:a copy -ss 00:01:00 -t 00:05:00 output.
 ## Read ALS project file
 
 ```
-gzip -cd Sample\ Creation\ \(alijamieson.co.uk\).als > project.xml
+gzip -cd project.als > project.xml
 ```
 
 ## Hotkeys
