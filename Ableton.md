@@ -32,10 +32,16 @@ ffmpeg -i input.mp4 -c:v mjpeg -q:v 3 -c:a copy -ss 00:01:00 -t 00:05:00 output.
 
 ## Remote scripts
 
-osx
+### osx
 
 ```
 /Applications/Ableton Live 10 Suite.app/Contents/App-Resources/MIDI Remote Scripts
+```
+
+### windows
+
+```
+C:\ProgramData\Ableton\Live 9 Suite\Resources\MIDI Remote Scripts
 ```
 
 ## Read ALS project file
@@ -84,15 +90,7 @@ http://julienbayle.net/PythonLiveAPI_documentation/Live9.1.4.xml
 %HOMEPATH%\AppData\Roaming\Ableton\Live 9.7.1\Preferences\Log.txt
 ```
 
-## Remote scripts:
-
-### windows
-
-```
-`C:\ProgramData\Ableton\Live 9 Suite\Resources\MIDI Remote Scripts
-```
-
-Python version
+## Python version
 
 * 2.0.6 - 2.5.6
 * /System/Library/Frameworks/Python.framework/Versions/2.5/lib/python2.5
