@@ -16,6 +16,13 @@ git commit --amend
 git reset --soft HEAD~1
 ```
 
+## Undelete file
+
+```
+git rev-list -n 1 HEAD -- "$file"
+git checkout <deleting_commit>^ -- "$file"
+```
+
 ## Get previous version of file
 
 ```
