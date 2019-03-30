@@ -1,7 +1,8 @@
 ## API
 
-https://nsuspray.github.io/Live_API_Doc/10.0.2.xml
-https://livecontrol.q3f.org/ableton-liveapi/articles/introduction-to-the-framework-classes/
+- https://nsuspray.github.io/Live_API_Doc/10.0.2.xml
+- https://livecontrol.q3f.org/ableton-liveapi/articles/introduction-to-the-framework-classes/
+- http://remotescripts.blogspot.com/2010/03/introduction-to-framework-classes.html
 
 ## Paths
 
