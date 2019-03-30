@@ -367,7 +367,7 @@ setup(name='relmaker',
           'argh>=0.24.1',
           'argcomplete',
           'requests',
-          'pygments'
+          'pygments',
       ],
       entry_points={'console_scripts': [
           'relmaker = relmaker.main:main'],
