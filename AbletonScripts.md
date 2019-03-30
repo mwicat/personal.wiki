@@ -1,3 +1,34 @@
 ## API
 
-(https://nsuspray.github.io/Live_API_Doc/10.0.2.xml)
+https://nsuspray.github.io/Live_API_Doc/10.0.2.xml
+https://livecontrol.q3f.org/ableton-liveapi/articles/introduction-to-the-framework-classes/
+
+## Paths
+
+### osx
+
+```
+/Applications/Ableton Live 10 Suite.app/Contents/App-Resources/MIDI Remote Scripts
+```
+
+### windows
+
+```
+C:\ProgramData\Ableton\Live 9 Suite\Resources\MIDI Remote Scripts
+```
+## Development
+
+```
+ln -s `pwd` "/Applications/Ableton Live 10 Suite.app/Contents/App-Resources/MIDI Remote Scripts"
+```
+
+## Python version
+
+* /System/Library/Frameworks/Python.framework/Versions/2.5/lib/python2.5
+
+## BCRXL
+
+- live port: 6669
+- preditor port: 6668
+- data path: `$HOME/Documents/Isotonik/PrEditor`
+
