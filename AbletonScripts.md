@@ -24,7 +24,9 @@ ln -s `pwd` "/Applications/Ableton Live 10 Suite.app/Contents/App-Resources/MIDI
 
 ## Python version
 
-* /System/Library/Frameworks/Python.framework/Versions/2.5/lib/python2.5
+```
+/System/Library/Frameworks/Python.framework/Versions/2.5/lib/python2.5
+```
 
 ## BCRXL
 
