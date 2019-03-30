@@ -121,3 +121,9 @@ brew cask install db-browser-for-sqlite
 - live port: 6669
 - preditor port: 6668
 - data path: `$HOME/Documents/Isotonik/PrEditor`
+
+## Develop remote script
+
+```
+ln -s `pwd` "/Applications/Ableton Live 10 Suite.app/Contents/App-Resources/MIDI Remote Scripts"
+```
