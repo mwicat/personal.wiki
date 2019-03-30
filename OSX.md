@@ -58,3 +58,10 @@ brew install csshx
 ```
 daisydisk.app
 ```
+
+## Apps
+
+```
+brew tap homebrew/cask
+brew cask install meld
+```
