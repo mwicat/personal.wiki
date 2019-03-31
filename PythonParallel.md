@@ -62,3 +62,12 @@ future = session.get(url, headers=headers)
 future.add_done_callback(on_done)
 fs.append(future)
 ```
+
+## Threading
+
+```python
+from threading import Thread
+thread = Thread(target=func1, args=(arg1, arg2))
+thread.start()
+thread.join()
+```
