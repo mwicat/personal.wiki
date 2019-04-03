@@ -88,4 +88,5 @@ brew cask install db-browser-for-sqlite
 - Map external parameters - Map8 https://www.ableton.com/en/packs/max-live-essentials/
 - Map midi notes to parameter values - Expression control - https://www.ableton.com/en/packs/max-live-essentials/
 - Remap midi to cc etc. http://www.maxforlive.com/library/device/2360/midiconverter
-- Map one knob to many parameters - multimap
+- Map one knob to many parameters - multimap - https://www.ableton.com/en/packs/max-live-essentials/
+- Macro for external device - http://www.maxforlive.com/library/device/2560/cc-map8
