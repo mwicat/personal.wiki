@@ -65,3 +65,9 @@ daisydisk.app
 brew tap homebrew/cask
 brew cask install meld
 ```
+
+## Extract pkg
+
+```
+pkgutil --expand file.pkg out_dir
+```
