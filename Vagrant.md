@@ -1,7 +1,13 @@
 ## Show running machines
 
 ```
-vagrant global-status
+vagrant global-status --prune
+```
+
+## Turn off machine
+
+```
+vagrant halt ID
 ```
 
 ## Enable ssh from host
