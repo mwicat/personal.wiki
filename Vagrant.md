@@ -1,3 +1,9 @@
+## Show running machines
+
+```
+vagrant global-status
+```
+
 ## Enable ssh from host
 
 ```
