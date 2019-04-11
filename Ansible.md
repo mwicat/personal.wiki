@@ -37,7 +37,17 @@ ansible localhost --become -m apt -a 'pkg=htop state=present'
 ```
 
 ```
+ansible-playbook --become playbook.yml --check
+```
+
+```
 ansible-playbook --become playbook.yml
+```
+
+## Run specific task
+
+```
+ansible-playbook --become playbook.yml --step --start-at-task=taskname
 ```
 
 ## Galaxy install role
