@@ -16,6 +16,13 @@ git commit --amend
 git reset --soft HEAD~1
 ```
 
+## Remove remote commit
+
+```
+git rebase -i HEAD~2
+git push origin +master
+```
+
 ## Undelete file
 
 ```
