@@ -1,8 +1,10 @@
+## Selected track control
+
+http://stc.wiffbi.com/
+
 ## Mute arm solo current track
 
-```
 https://sonicbloom.net/en/futility-free-max-for-live-effect-to-mute-solo-arm-tracks-and-more/
-```
 
 ## Presets folder
 
