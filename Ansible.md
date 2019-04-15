@@ -1,3 +1,9 @@
+## Limit to hosts
+
+```
+ansible-playbook -i production site.yml --limit host1,host2
+```
+
 ## Use inventory
 
 ```
