@@ -1,3 +1,17 @@
+## Clearing
+
+### Remove stopped containers and unused images
+
+```
+docker system prune
+```
+
+### Remove unused volumes
+
+```
+docker volume prune
+```
+
 ## Docker on mac
 
 - https://download.docker.com/mac/stable/Docker.dmg
