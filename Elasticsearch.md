@@ -1,3 +1,9 @@
+## Cluster health
+
+```
+curl http://localhost:9200/_cluster/health/
+```
+
 ## Get index list
 
 ```
