@@ -1,3 +1,9 @@
+## Live object model
+
+https://docs.cycling74.com/max5/refpages/m4l-ref/m4l_live_object_model.html
+
+![](https://docs.cycling74.com/max5/refpages/m4l-ref/images/ObjectModel.png)
+
 ## API
 
 - https://nsuspray.github.io/Live_API_Doc/10.0.2.xml
