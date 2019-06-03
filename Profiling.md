@@ -1,3 +1,18 @@
+## profiler gui
+
+```
+sudo apt-get install kcachegrind
+sudo pip install pyprof2calltree
+pyprof2calltree -i view.prof -k
+```
+
+## profile script
+
+```
+python -m cProfile -o script.prof script.py
+pyprof2calltree -i script.prof -k
+```
+
 ## django profiler middleware
 
 ```python
@@ -60,17 +75,6 @@ class ProfilerMiddleware(MiddlewareMixin):
         return HttpResponse('<pre>%s</pre>' % io.getvalue())
 ```
 
-## profiler gui
-
-```
-sudo pip install pyprof2calltree
-pyprof2calltree -i view.prof -o view.kgrind
-```
-
-```
-sudo apt-get install kcachegrind
-kcachegrind view.kgrind
-```
 
 ## statsd timer function
 
