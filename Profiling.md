@@ -1,3 +1,65 @@
+## django profiler middleware
+
+```python
+import marshal
+import pstats
+
+try:
+    import cProfile as profile
+except ImportError:
+    import profile
+
+try:
+    from cStringIO import StringIO
+except ImportError:
+    from io import StringIO
+
+from django.conf import settings
+from django.http import HttpResponse
+from django.utils.deprecation import MiddlewareMixin
+
+
+class ProfilerMiddleware(MiddlewareMixin):
+
+    @staticmethod
+    def should_profile(request):
+        return settings.PROFILE and 'prof' in request.GET
+
+    def process_view(self, request, callback, callback_args, callback_kwargs):
+        if self.should_profile(request):
+            self.profiler = profile.Profile()
+            args = (request,) + callback_args
+            try:
+                return self.profiler.runcall(callback, *args, **callback_kwargs)
+            except Exception:
+                return
+
+    def process_response(self, request, response):
+        if self.should_profile(request):
+            self.profiler.create_stats()
+            if 'download' in request.GET:
+                response = self.download_response()
+            else:
+                response = self.stats_response(request)
+        return response
+
+    def download_response(self):
+        output = marshal.dumps(self.profiler.stats)
+        response = HttpResponse(output, content_type='application/octet-stream')
+        response['Content-Disposition'] = 'attachment; filename=view.prof'
+        response['Content-Length'] = len(output)
+        return response
+
+    def stats_response(self, request):
+        io = StringIO()
+        stats = pstats.Stats(self.profiler, stream=io)
+
+        stats.sort_stats(request.GET.get('sort', 'time'))
+        stats.print_stats(int(request.GET.get('count', 250)))
+
+        return HttpResponse('<pre>%s</pre>' % io.getvalue())
+```
+
 ## profiler gui
 
 ```
