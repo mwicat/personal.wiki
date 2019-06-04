@@ -1,0 +1,5 @@
+## Logging
+
+```
+Logger::writeToLog("yourmessage")
+```
