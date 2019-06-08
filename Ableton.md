@@ -94,3 +94,4 @@ brew cask install db-browser-for-sqlite
 - Macro for external device - http://www.maxforlive.com/library/device/2560/cc-map8
 - Mono to poly synth (midi note splitter) - http://www.maxforlive.com/library/device/4849/midi-note-splitter
 - Device for sending signal to multiple destinations - https://www.ableton.com/en/packs/surround-panner/
+- Route any track to any track - https://www.danielrdehaan.com/devices
