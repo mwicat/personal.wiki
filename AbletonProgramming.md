@@ -4,6 +4,10 @@ https://docs.cycling74.com/max5/refpages/m4l-ref/m4l_live_object_model.html
 
 ![](https://docs.cycling74.com/max5/refpages/m4l-ref/images/ObjectModel.png)
 
+## Max for Live
+
+https://help.ableton.com/hc/en-us/articles/209071389-Controlling-Live-using-Max-for-Live-Tutorial-
+
 ## API
 
 - https://nsuspray.github.io/Live_API_Doc/10.0.2.xml
