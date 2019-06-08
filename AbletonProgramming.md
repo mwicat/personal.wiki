@@ -1,8 +1,8 @@
 ## Live object model
 
-https://docs.cycling74.com/max5/refpages/m4l-ref/m4l_live_object_model.html
+https://docs.cycling74.com/max7/vignettes/live_object_model
 
-![](https://docs.cycling74.com/max5/refpages/m4l-ref/images/ObjectModel.png)
+![Live Object Model](https://docs.cycling74.com/max7/vignettes/images/ObjectModel.png)
 
 ## Max for Live
 
