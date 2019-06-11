@@ -97,3 +97,4 @@ brew cask install db-browser-for-sqlite
 - Device for sending signal to multiple destinations - https://www.ableton.com/en/packs/surround-panner/
 - Route any track to any track - https://www.danielrdehaan.com/devices
 - Step sequencer - http://www.maxforlive.com/library/device/2890/stepone
+- Advanced step sequencer - http://maxforlive.com/library/device/231/advanced-step-sequencer
