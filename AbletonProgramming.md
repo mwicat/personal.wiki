@@ -4,6 +4,12 @@ https://docs.cycling74.com/max7/vignettes/live_object_model
 
 ![Live Object Model](https://docs.cycling74.com/max7/vignettes/images/ObjectModel.png)
 
+## Tutorials
+
+### Remote script
+
+https://youtu.be/6j4weQ0OSGI?t=244
+
 ## Max for Live
 
 https://help.ableton.com/hc/en-us/articles/209071389-Controlling-Live-using-Max-for-Live-Tutorial-
