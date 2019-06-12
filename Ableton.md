@@ -98,3 +98,4 @@ brew cask install db-browser-for-sqlite
 - Route any track to any track - https://www.danielrdehaan.com/devices
 - Step sequencer - http://www.maxforlive.com/library/device/2890/stepone
 - Advanced step sequencer - http://maxforlive.com/library/device/231/advanced-step-sequencer
+- Minilogue control - http://www.maxforlive.com/library/device/3683/korg-minilogue-controller
