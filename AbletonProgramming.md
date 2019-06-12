@@ -2,7 +2,7 @@
 
 https://docs.cycling74.com/max7/vignettes/live_object_model
 
-![Live Object Model](https://docs.cycling74.com/max7/vignettes/images/ObjectModel.png)
+![Live Object Model](https://docs.cycling74.com/static/max7/images/81ba9045196a21dbf6d576334cf4a466.png)
 
 ## Tutorials
 
