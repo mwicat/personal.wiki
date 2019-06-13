@@ -9,6 +9,7 @@ https://docs.cycling74.com/max7/vignettes/live_object_model
 - https://www.keithmcmillen.com/blog/controlling-the-controllers-communicate-with-and-controlling-live-scripts-part-1/
 - https://www.keithmcmillen.com/blog/controlling-the-controllers-communicating-with-and-controlling-live-scripts-part-2/
 - https://www.keithmcmillen.com/blog/controlling-the-controllers-communicating-with-and-controlling-live-scripts-part-3/
+- https://livecontrol.q3f.org/ableton-liveapi/articles/introduction-to-the-framework-classes/
 
 https://youtu.be/6j4weQ0OSGI?t=244
 
