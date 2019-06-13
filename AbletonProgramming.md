@@ -4,15 +4,21 @@ https://docs.cycling74.com/max7/vignettes/live_object_model
 
 ![Live Object Model](https://docs.cycling74.com/static/max7/images/81ba9045196a21dbf6d576334cf4a466.png)
 
-## Tutorials
+## Control surface programming
 
-### Remote script
+- https://www.keithmcmillen.com/blog/controlling-the-controllers-communicate-with-and-controlling-live-scripts-part-1/
+- https://www.keithmcmillen.com/blog/controlling-the-controllers-communicating-with-and-controlling-live-scripts-part-2/
+- https://www.keithmcmillen.com/blog/controlling-the-controllers-communicating-with-and-controlling-live-scripts-part-3/
 
 https://youtu.be/6j4weQ0OSGI?t=244
 
 ## Max for Live
 
 https://help.ableton.com/hc/en-us/articles/209071389-Controlling-Live-using-Max-for-Live-Tutorial-
+
+## OSC
+
+- http://music.arts.uci.edu/dobrian/Music215W11/examples.htm#Ex24
 
 ## API
 
