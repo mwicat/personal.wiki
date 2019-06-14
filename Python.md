@@ -512,3 +512,21 @@ def timed_seq(seq, rate):
             curr_cnt += 1
         time.sleep(0.001)
 ```
+
+## jinja templates
+
+```
+sudo pip install Jinja2
+```
+
+```python
+from jinja2 import Template
+
+tpl = open('template.jinja2').read()
+template = Template(tpl, trim_blocks=True, lstrip_blocks=True)
+
+domains = [l.strip().split() for l in open('domains.lst')]
+domains = [{'name' : d[0], 'sub': len(d) > 1} for d in domains]
+
+print(template.render(domains=domains))
+```
