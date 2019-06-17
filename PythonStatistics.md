@@ -78,7 +78,7 @@ data = pd.read_csv("filename.csv")
 ## Add calculated column to dataframe
 
 ```python
-df.apply(lambda row: f(row), axis=1)
+df.apply(lambda row: row.col1, axis=1)
 ```
 
 ## sqlite to DataFrame
