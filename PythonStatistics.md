@@ -1,4 +1,4 @@
-## Read csv
+## Read CSV
 
 ```python
 import csv
@@ -9,6 +9,7 @@ with open(fn) as csvfile:
         print(row['first_name'], row['last_name'])
 ```
 
+## Write CSV
 
 ```python
 import csv
@@ -20,18 +21,20 @@ with open(fn, 'wb', 1) as csvfile:
         writer.writerow(render_row(row))
 ```
 
-## Convert csv to excel xls
+## Convert CSV to XLS
 
 ```
 sudo apt-get install unoconv
 unoconv --format  xls data.csv
 ```
 
-## Put data into sqlite
+## Put list into sqlite
 
 ```python
 import sqlite3
 conn = sqlite3.connect('/var/tmp/storage.sqlite')
+
+stats = [1, 2, 3]
 
 c = conn.cursor()
 c.execute('CREATE TABLE if not exists storage(user_id text, data_type integer, count integer, size integer)')
@@ -56,7 +59,16 @@ df.to_pickle('storage.pkl')
 df = pd.read_pickle('storage.pkl')
 ```
 
-## Read DataFrame from sqlite
+## csv to DataFrame
+
+This infers headers from first line:
+
+```python
+import pandas as pd 
+data = pd.read_csv("filename.csv") 
+```
+
+## sqlite to DataFrame
 
 ```python
 from sqlalchemy import create_engine
