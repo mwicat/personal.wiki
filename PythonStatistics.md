@@ -84,7 +84,7 @@ data = pd.read_csv("filename.csv")
 ## Add calculated column to dataframe
 
 ```python
-df.apply(lambda row: row.col1, axis=1)
+df['newcol'] = df.apply(lambda row: row.col1, axis=1)
 ```
 
 ## sqlite to DataFrame
@@ -182,3 +182,25 @@ for index, row in df.iterrows():
 
 ``df[(df.A == 1) & (df.D == 6)]``
 ``df.query('a>0 and 0<b<2')``
+
+## Fuzzy country name to continent
+
+```
+sudo pip install pycountry-convert hdx-python-country
+```
+
+```python
+from pycountry_convert import country_alpha2_to_continent_code, country_alpha3_to_country_alpha2
+from hdx.location.country import Country
+
+
+def country_to_continent(country):
+    iso3, exact = Country.get_iso3_country_code_fuzzy(country, use_live=False)
+    if iso3 is None:
+        return None
+    try:
+        iso2 = country_alpha3_to_country_alpha2(iso3)
+        return country_alpha2_to_continent_code(iso2)
+    except KeyError:
+        return None
+```
