@@ -66,6 +66,12 @@ import pandas as pd
 df = pd.DataFrame( {'city':['London','London','Berlin','Berlin'], 'rent': [1000, 1400, 800, 1000]} )
 ```
 
+## Get nth row
+
+```
+df.iloc[n]
+```
+
 ## csv to DataFrame
 
 This infers headers from first line:
