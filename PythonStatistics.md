@@ -59,6 +59,13 @@ df.to_pickle('storage.pkl')
 df = pd.read_pickle('storage.pkl')
 ```
 
+## Create dataframe
+
+```python
+import pandas as pd
+df = pd.DataFrame( {'city':['London','London','Berlin','Berlin'], 'rent': [1000, 1400, 800, 1000]} )
+```
+
 ## csv to DataFrame
 
 This infers headers from first line:
@@ -66,6 +73,12 @@ This infers headers from first line:
 ```python
 import pandas as pd 
 data = pd.read_csv("filename.csv") 
+```
+
+## Add calculated column to dataframe
+
+```python
+df.apply(lambda row: f(row), axis=1)
 ```
 
 ## sqlite to DataFrame
