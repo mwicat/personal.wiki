@@ -95,6 +95,12 @@ engine = create_engine('sqlite:///%s' % args.file)
 df = pd.read_sql('storage', engine)
 ```
 
+## Groupby and top 10
+
+```
+data.groupby('Country').Country.count().sort_values(ascending=False).head(10)
+```
+
 ## Install ipython notebook
 
 ```
