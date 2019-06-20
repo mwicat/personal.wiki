@@ -426,28 +426,6 @@ for div in tree.cssselect('a'):
     print '%s: %s' % (div.text_content(), div.get('href'))
 ```
 
-### Reformat xml
-
-```
-from xml.dom.minidom import Node, parseString
-
-
-def remove_blanks(node):
-    for x in node.childNodes:
-        if x.nodeType == Node.TEXT_NODE:
-            if x.nodeValue:
-                x.nodeValue = x.nodeValue.strip()
-        elif x.nodeType == Node.ELEMENT_NODE:
-            remove_blanks(x)
-
-
-def prettify_xml(xml_string):
-        xml = parseString(xml_string)
-        remove_blanks(xml)
-        xml.normalize()
-        return = xml.toprettyxml(indent='  ')
-
-```
 
 ## Configuration file
 
