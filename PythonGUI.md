@@ -48,8 +48,9 @@ from PyQt5.QtCore import Qt
 from PyQt5.QtWidgets import *
 
 
-def on_item_click():
+def on_item_click(item):
     print('checked:', item.checkState() == Qt.Checked)
+    print('data', item.data(Qt.UserRole))
 
 
 app = QApplication([])
@@ -62,9 +63,16 @@ layout = QVBoxLayout()
 listwidget = QListWidget()
 listwidget.itemClicked.connect(on_item_click)
 
-item = QListWidgetItem("item", listwidget)
-item.setFlags(item.flags() | Qt.ItemIsUserCheckable)
-item.setCheckState(Qt.Unchecked)
+
+def create_item(text, data):
+    item = QListWidgetItem(text)
+    item.setFlags(item.flags() | Qt.ItemIsUserCheckable)
+    item.setCheckState(Qt.Unchecked)
+    item.setData(Qt.UserRole, data)
+    return item
+
+
+listwidget.addItem(create_item('Item 1', 'item1'))
 
 layout.addWidget(listwidget)
 
