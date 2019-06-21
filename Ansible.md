@@ -1,3 +1,9 @@
+## Dry-run
+
+```
+ansible-playbook --check -i production site.yml --limit host1,host2
+```
+
 ## Limit to hosts
 
 ```
