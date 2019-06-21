@@ -1,3 +1,21 @@
+## Web server with no dependencies
+
+```sudo pip install bottle```
+
+or
+
+```wget https://github.com/bottlepy/bottle/raw/master/bottle.py```
+
+```python
+from bottle import route, run, template
+
+@route('/hello/<name>')
+def index(name):
+    return template('<b>Hello {{name}}</b>!', name=name)
+
+run(host='localhost', port=8080)
+```
+
 ## Dump requests
 
 ```python
