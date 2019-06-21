@@ -6,6 +6,8 @@ brew install pyqt5
 sudo apt install python-pyqt5
 ```
 
+## Buttons with icons
+
 ```python
 from PyQt5.QtCore import Qt
 from PyQt5.QtWidgets import *
@@ -32,6 +34,39 @@ button_down.setIcon(QtGui.QIcon('down.png'))
 
 layout.addWidget(button_up)
 layout.addWidget(button_down)
+
+window.setLayout(layout)
+window.show()
+
+app.exec_()
+```
+
+## Listbox with checkbox
+
+```python
+from PyQt5.QtCore import Qt
+from PyQt5.QtWidgets import *
+
+
+def on_item_click():
+    print('checked:', item.checkState() == Qt.Checked)
+
+
+app = QApplication([])
+
+window = QWidget()
+window.setWindowFlags(Qt.WindowStaysOnTopHint)
+
+layout = QVBoxLayout()
+
+listwidget = QListWidget()
+listwidget.itemClicked.connect(on_item_click)
+
+item = QListWidgetItem("item", listwidget)
+item.setFlags(item.flags() | Qt.ItemIsUserCheckable)
+item.setCheckState(Qt.Unchecked)
+
+layout.addWidget(listwidget)
 
 window.setLayout(layout)
 window.show()
