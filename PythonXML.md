@@ -9,6 +9,12 @@ tracks = proj.findall('.//AudioTrack')
 track_group_id = track.find('./TrackGroupId').attrib['Value']
 ```
 
+## Node to xml
+
+```
+print(etree.tostring(node, encoding='utf8', method='xml'))
+```
+
 ## Iterate children
 
 ```python
