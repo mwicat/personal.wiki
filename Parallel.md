@@ -2,7 +2,7 @@
 
 ``cat urls.lst | parallel -j100 wget {}``
 
-## parallel scp
+## parallel scp to many hosts
 
 ``parallel-scp -r -h ~/hosts/hosts.txt foo.txt /home/irb2/foo.txt``
 
@@ -26,7 +26,7 @@ python
 
 ## rsync from
 
-``cat hosts | parallel rsync -avz '{}:/var/log/apache2/other_vhosts_access.log*' {}/``
+``parallel rsync -avz '{}:/var/log/apache2/other_vhosts_access.log*' {}/ << hosts``
 
 ## rsync to
 
