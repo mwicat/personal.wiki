@@ -1,6 +1,7 @@
 ## Gather logs
 
 ```
+mkdir logs
 parallel rsync -avz '{}:/var/log/apache2/other_vhosts_access.log*' logs/{}/ < hosts
 ```
 
