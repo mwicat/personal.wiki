@@ -1,3 +1,9 @@
+## Gather logs
+
+```
+parallel rsync -avz '{}:/var/log/apache2/other_vhosts_access.log*' logs/{}/ < hosts
+```
+
 ## Monitor logs live
 
 ```
@@ -56,12 +62,6 @@ fmt = "%v %h %l %u %t \"%r\" %>s %b \"%{Referer}i\" \"%{User-Agent}i\""
 line_parser = apache_log_parser.make_parser(fmt)
 
 rows = (line_parser(line) for line in sys.stdin)
-```
-
-## Gather logs
-
-```
-parallel rsync -avz '{}:/var/log/apache2/other_vhosts_access.log*' logs/{}/ < hosts
 ```
 
 ## Reload
