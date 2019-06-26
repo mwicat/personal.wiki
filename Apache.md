@@ -60,8 +60,9 @@ rows = (line_parser(line) for line in sys.stdin)
 
 ## Gather logs
 
-``cat hosts | parallel rsync -avz '{}:/var/log/apache2/other_vhosts_access.log*' logs/{}/``
-
+```
+parallel rsync -avz '{}:/var/log/apache2/other_vhosts_access.log*' logs/{}/ < hosts
+```
 
 ## Reload
 
