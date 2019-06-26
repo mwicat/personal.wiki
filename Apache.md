@@ -5,6 +5,12 @@ mkdir logs
 parallel rsync -avz '{}:/var/log/apache2/other_vhosts_access.log*' logs/{}/ < hosts
 ```
 
+... or run parallel acquisition script
+
+```
+parallel-ssh -I -o results -H host1 hostname < script.sh
+```
+
 ## Monitor logs live
 
 ```
