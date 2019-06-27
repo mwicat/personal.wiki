@@ -23,9 +23,15 @@ parallel -a giantfile.txt -j 8 --pipepart mycommand
 
 ## parallel command
 
-``cat urls.lst | parallel -j100 wget {}``
+```
+cat urls.lst | parallel -j100 wget {}
+```
 
-``parallel -k echo ssh -n {} hostname ::: host{1..4}``
+```
+parallel -k echo ssh -n {} hostname ::: host{1..4}
+```
+
+- `-k` - keep same order
 
 ## parallel scp to many hosts
 
