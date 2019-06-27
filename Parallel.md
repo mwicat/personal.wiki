@@ -1,3 +1,15 @@
+## Distribute STDIN
+
+```
+cat giantfile.txt | parallel -j 8 --pipe mycommand
+```
+
+## Distribute file
+
+```
+parallel -a giantfile.txt -j 8 --pipepart mycommand
+```
+
 ## parallel command
 
 ``cat urls.lst | parallel -j100 wget {}``
