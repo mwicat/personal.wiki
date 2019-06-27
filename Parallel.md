@@ -1,3 +1,14 @@
+## Run script on all hosts
+
+```
+parallel -S host1,host2 --onall --basefile testscript ::: ./testscript > out
+```
+
+```
+parallel --slf hostsfile --onall --basefile testscript ::: ./testscript > out
+```
+
+
 ## Distribute STDIN
 
 ```
