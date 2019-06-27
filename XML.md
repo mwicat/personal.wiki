@@ -1,3 +1,13 @@
+## XPath from command line
+
+```
+sudo apt install libxml-xpath-perl
+```
+
+```
+xpath -q -e '//somenode/text()' test.xml 
+```
+
 ## ElementTree
 
 ```python
