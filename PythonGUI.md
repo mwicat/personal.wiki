@@ -94,3 +94,7 @@ timer = QTimer()
 timer.timeout.connect(tick)
 timer.start(1000)
 ```
+
+## App on top
+
+https://github.com/gcr/pocketwatch/blob/master/OverlayGraphicsView.py
