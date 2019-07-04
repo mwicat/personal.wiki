@@ -81,3 +81,16 @@ window.show()
 
 app.exec_()
 ```
+
+## Timer
+
+```python
+from PyQt4.QtCore import QTimer
+
+def tick():
+    print 'tick'
+
+timer = QTimer()
+timer.timeout.connect(tick)
+timer.start(1000)
+```
