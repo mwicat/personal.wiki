@@ -84,6 +84,12 @@ git checkout --theirs -- FILE
 git branch --sort=committerdate
 ```
 
+## global .gitignore
+
+```
+git config --global core.excludesfile ~/.gitignore
+```
+
 ## .gitignore
 
 ```
