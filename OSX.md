@@ -1,3 +1,16 @@
+## List startup services
+
+```
+sudo launchctl list | grep -v apple
+```
+
+## Load/unload service
+
+```
+cd /Library/LaunchDaemons
+sudo launchctl unload com.focusrite.ControlServer.plist
+```
+
 ## Install homebrew
 
 ```
