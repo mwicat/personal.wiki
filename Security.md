@@ -131,3 +131,12 @@ cd ../run/
 ./rar2john ~/tmp/cherry.rar > cherry.hash
 ./john --format=rar cherry.hash
 ```
+
+## Server ssl
+
+```bash
+openssl genrsa -out server.key 1024
+openssl req -new -key server.key -x509 -days 3653 -out server.crt
+cat server.key server.crt > server.pem
+sudo socat openssl-listen:443,reuseaddr,cert=server.pem -
+```
