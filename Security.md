@@ -138,5 +138,8 @@ cd ../run/
 openssl genrsa -out server.key 1024
 openssl req -new -key server.key -x509 -days 3653 -out server.crt
 cat server.key server.crt > server.pem
-sudo socat openssl-listen:443,reuseaddr,cert=server.pem -
+```
+
+```bash
+sudo socat openssl-listen:443,fork,reuseaddr,cert=server.pem -
 ```
