@@ -1,14 +1,20 @@
 ## install apps in virtualenvs
 
-```python
-curl https://raw.githubusercontent.com/mitsuhiko/pipsi/master/get-pipsi.py | python
-
+```bash
+python3 -m pip install --user pipx
+python3 -m userpath append ~/.local/bin
 ```
 
-list apps
+### install apps
 
-```python
-pipsi list
+```
+pipx install PACKAGE
+```
+
+### list apps
+
+```
+pipx list
 ```
 
 ```
