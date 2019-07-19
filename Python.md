@@ -1,4 +1,14 @@
-## install apps in virtualenvs
+## create virtualenv
+
+```
+python3 -m venv yourvenv
+```
+
+```
+source yourvenv/bin/activate
+```
+
+## install apps from virtualenvs
 
 ```bash
 python3 -m pip install --user pipx
