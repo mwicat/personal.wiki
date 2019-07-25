@@ -1,3 +1,23 @@
+## Record loopback
+
+1. 
+
+```
+pavucontrol
+```
+
+2.
+
+```
+audacity
+```
+
+3. click "record" button
+
+4.
+![](https://www.maketecheasier.com/assets/uploads/2014/09/record-system-sound-pulse-audio-control-recording-tab-swap-audio-inputs.png)
+
+
 ## Jack network
 
 - master: ``open -a JackPilot``
