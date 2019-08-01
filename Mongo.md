@@ -9,11 +9,11 @@ sudo apt-get install -y mongodb-org
 ## Backup
 
 ```
-mongodump --host mongodb.example.net --port 27017 --username user --password 'pass' --authenticationDatabase admin --out /data/backup/ --db test --collection myCollection 
+mongodump --host mongodb.example.net --port 27017 --username user --password 'pass' --authenticationDatabase admin --out /var/backup/mongodump --db test --collection myCollection 
 ```
 
 ```
-mongorestore --host mongodb1.example.net --port 27017 --username user --password 'pass' /data/backup/mongodump-2013-10-24
+mongorestore --host mongodb1.example.net --port 27017 --username user --password 'pass' /var/backup/mongodump
 ```
 
 ## Recover admin
