@@ -94,6 +94,8 @@ db.getUsers()
 ```
 mongo --shell admin
 rs.add( { host: "yourhost:27017" } )
+
+// dont elect as primary
 rs.add( { host: "yourhost:27017", priority: 0, votes: 0 } )
 ```
 
