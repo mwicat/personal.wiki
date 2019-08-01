@@ -1,3 +1,13 @@
+## Backup
+
+```
+mongodump --host mongodb.example.net --port 27017 --username user --password 'pass' --out /data/backup/ --db test --collection myCollection 
+```
+
+```
+mongorestore --host mongodb1.example.net --port 27017 --username user --password 'pass' /data/backup/mongodump-2013-10-24
+```
+
 ## Recover admin
 
 ```
