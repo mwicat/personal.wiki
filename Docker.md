@@ -1,7 +1,7 @@
 ## Download and run a service
 
 ```
-docker run --expose 21017 mongo
+docker run -p 127.0.0.1:21017:21017 mongo
 ```
 
 ## Clearing
