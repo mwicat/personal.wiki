@@ -41,7 +41,7 @@ db.runCommand({connectionStatus : 1})
 mongo --port yourport yourdb -u user -p password
 ```
 
-## Lista databases
+## List databases
 
 ```javascript
 db.adminCommand( { listDatabases: 1 } )
@@ -69,6 +69,12 @@ db.collection.remove({})
 
 ```javascript
 db.getCollectionNames()
+```
+
+## Show current db
+
+```
+db
 ```
 
 ## List records
