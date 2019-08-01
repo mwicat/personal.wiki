@@ -9,7 +9,7 @@ sudo apt-get install -y mongodb-org
 ## Backup
 
 ```
-mongodump --host mongodb.example.net --port 27017 --username user --password 'pass' --out /data/backup/ --db test --collection myCollection 
+mongodump --host mongodb.example.net --port 27017 --username user --password 'pass' --authenticationDatabase --out /data/backup/ --db test --collection myCollection 
 ```
 
 ```
