@@ -1,3 +1,9 @@
+## Download and run a service
+
+```
+docker run mongo
+```
+
 ## Clearing
 
 ### Remove stopped containers and unused images
