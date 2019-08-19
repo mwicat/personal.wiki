@@ -85,15 +85,25 @@ with progressbar.ProgressBar(max_value=10) as bar:
         bar.update(i)
 ```
 
-## Remote pydev debugging
+## Remote debugging
 
-``locate pydevd.py``
+```
+pip install remote-pdb
+```
 
-``/home/mwiewiorski/opt/aptana/plugins/org.python.pydev_2.7.0.2012080220/pysrc/pydevd.py``
+```python
+from remote_pdb import set_trace; set_trace(port=4444)
+```
 
-``export PYTHONPATH=/home/mwiewiorski/opt/aptana/plugins/org.python.pydev_2.7.0.2012080220/pysrc``
+or:
 
-``import pydevd; pydevd.settrace()``
+```
+export REMOTE_PDB_PORT=4444
+```
+
+```python
+from remote_pdb import set_trace; set_trace()
+```
 
 ## Reload module list
 
