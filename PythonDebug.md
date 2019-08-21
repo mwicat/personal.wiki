@@ -31,7 +31,7 @@ sudo pip install pydevd-pycharm~=191.7479.30
 ```
 
 ```python
-from pydevd_pycharm import set_trace; set_trace(debug_host, port=debug_port, stdoutToServer=True, stderrToServer=True)
+import pydevd_pycharm; pydevd_pycharm.set_trace(debug_host, port=debug_port, stdoutToServer=True, stderrToServer=True)
 ```
 
 ## WinPDB
