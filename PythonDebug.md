@@ -1,7 +1,7 @@
 ## PDB
 
 ```
-import pdb; pdb.set_trace()
+from pdb import set_trace; set_trace()
 ```
 
 ## Remote debugging (serverside)
