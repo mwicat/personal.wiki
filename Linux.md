@@ -1,3 +1,13 @@
+## Watch filesystem changes
+
+```
+sudo pip install watchdog
+```
+
+```
+watchmedo auto-restart --directory=./ --pattern=*.py --recursive -- celery worker --app=worker.app --concurrency=1 --loglevel=INFO
+```
+
 ## Record desktop
 
 ```
