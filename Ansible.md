@@ -4,6 +4,12 @@
 ansible-playbook --check -i production site.yml --limit host1,host2
 ```
 
+## Debug
+
+```
+ansible-playbook --check -i production site.yml -vvvv
+```
+
 ## Limit to hosts
 
 ```
