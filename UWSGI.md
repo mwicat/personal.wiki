@@ -10,6 +10,12 @@ def application(env, start_response):
 uwsgi --http :9090 --wsgi-file foobar.py
 ```
 
+## Rewrite user
+
+```
+route-remote-user = old_user addvar:REMOTE_USER=new_user
+```
+
 ## Default statsd metrics
 
 ```
