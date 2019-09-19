@@ -1,3 +1,15 @@
+## Limit to group of hosts
+
+```
+ansible-playbook site.yml --limit webservers
+```
+
+or
+
+```
+ansible-playbook webservers.yml
+```
+
 ## Dry-run
 
 ```
