@@ -3,6 +3,16 @@
 https://www.howtogeek.com/115116/how-to-configure-ubuntus-built-in-firewall/
 
 ```
+sudo ufw enable
+```
+
+```
+sudo ufw status
+```
+
+### GUI
+
+```
 sudo apt-get install gufw
 ```
 
