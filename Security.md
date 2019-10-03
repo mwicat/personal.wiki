@@ -10,6 +10,11 @@ sudo ufw enable
 sudo ufw status
 ```
 
+```
+sudo ufw deny in on eth0
+sudo ufw allow in on eth0 to any port 22
+```
+
 ### GUI
 
 ```
