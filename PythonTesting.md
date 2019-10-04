@@ -31,7 +31,11 @@ pylama
 
 ### django
 
+https://pytest-django.readthedocs.io/en/latest/helpers.html#fixtures
+
 ```python
+from django.urls import reverse
+
 def test_none_matched(client, find_active_campaigns_mock):
     url = reverse('api:suggest_notifications')
 
@@ -52,6 +56,7 @@ def test_none_matched(client, find_active_campaigns_mock):
 https://www.django-rest-framework.org/api-guide/testing/
 
 ```python
+from django.urls import reverse
 
 from rest_framework.test import APIClient
 
