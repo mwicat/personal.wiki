@@ -12,6 +12,11 @@ def smtp_connection():
    import smtplib
    return smtplib.SMTP("smtp.gmail.com", 587, timeout=5)
 
+@pytest.fixture
+def auth_statsd_mock():
+    with patch('assistserv.release.auth.statsd') as mock:
+        yield mock
+
 @pytest.mark.parametrize("test_input,expected", [("3+5", 8), ("2+4", 6), ("6*9", 54)])
 def test_eval(smtp_connection, test_input, expected):
         assert eval(test_input) == expected
@@ -21,3 +26,27 @@ def test_eval(smtp_connection, test_input, expected):
 pytest
 pylama
 ```
+
+## Test with web client
+
+### django
+
+```python
+def test_none_matched(client, find_active_campaigns_mock):
+    url = reverse('api:suggest_notifications')
+
+    res = client.post(url, data={
+        'country': 'ru',
+        'lang': 'pl'
+    })
+
+    find_active_campaigns_mock.assert_called_once()
+
+    assert res.status_code == 204
+    res.render()
+    assert res.content == b''
+```
+
+### django rest framework
+
+https://www.django-rest-framework.org/api-guide/testing/
