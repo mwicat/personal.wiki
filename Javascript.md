@@ -1,3 +1,14 @@
+## Keyword arguments
+
+```javascript
+Entries.prototype.select = function (
+  { from = 0, to = this.length } = {}) {  
+  console.log(from);
+};
+
+entry.select({ from: 0 });
+```
+
 ## Inject jquery
 
 ```javascript
