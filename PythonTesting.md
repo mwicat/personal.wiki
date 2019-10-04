@@ -5,14 +5,14 @@ sudo pip install tox pytest pylama
 ## tox.ini
 
 ```ini
-# content of: tox.ini , put in same dir as setup.py
 [tox]
-envlist = py27,py36
+envlist = py36
 
 [testenv]
-# install pytest in the virtualenv where commands will be executed
-deps = pytest
-commands =
-    # NOTE: you can run any command line tool here - not just tests
+deps =
     pytest
+    pylama
+commands =
+    pytest
+    pylama
 ```
