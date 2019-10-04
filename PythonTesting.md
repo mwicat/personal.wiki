@@ -50,3 +50,23 @@ def test_none_matched(client, find_active_campaigns_mock):
 ### django rest framework
 
 https://www.django-rest-framework.org/api-guide/testing/
+
+```python
+
+from rest_framework.test import APIClient
+
+@pytest.fixture
+def api_client():
+    key = 'test'
+    client = APIClient()
+    client.credentials(HTTP_AUTHORIZATION='Token {}'.format(key))
+    yield client
+
+def test_adding_ok(api_client, auth_statsd_mock,
+                   mongo_test_conn, campaign_data):
+    url = reverse('release:campaign-list')
+    res = api_client.post(url, campaign_data)
+    assert res.status_code == 201, 'Failed: %s' % res.content
+    assert Campaign.objects.count() == 1
+    auth_statsd_mock.incr.assert_called_with('api.v1.auth.ok.test')
+```
