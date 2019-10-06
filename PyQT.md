@@ -6,6 +6,20 @@ brew install pyqt5
 sudo apt install python-pyqt5
 ```
 
+## Always on top
+
+```python
+from PyQt5.QtCore import Qt
+from PyQt5.QtWidgets import *
+from PyQt5 import QtGui
+
+window = QWidget()
+window.setWindowFlags(Qt.WindowStaysOnTopHint)
+window.show()
+
+app.exec_()
+```
+
 ## Buttons with icons
 
 ```python
