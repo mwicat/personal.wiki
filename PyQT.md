@@ -12,6 +12,13 @@ brew install pyqt5
 sudo apt install python-pyqt5
 ```
 
+### run in event loop
+
+```python
+from PyQt5.QtCore import Qt, QTimer
+QTimer.singleShot(0, lambda: myfun)
+```
+
 ### timer
 
 ```python
@@ -23,7 +30,8 @@ def tick():
 
 timer = QTimer()
 timer.timeout.connect(tick)
-timer.start(1000)
+
+QTimer.singleShot(0, lambda: timer.start(1000))  # must be ran in event loop
 ```
 
 ## Always on top
