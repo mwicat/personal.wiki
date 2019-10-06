@@ -12,12 +12,10 @@ brew install pyqt5
 sudo apt install python-pyqt5
 ```
 
-###
+### timer
 
 ```python
-from PyQt5.QtCore import Qt
-from PyQt5.QtWidgets import *
-from PyQt5 import QtGui
+from PyQt5.QtCore import Qt, QTimer
 
 
 def tick():
