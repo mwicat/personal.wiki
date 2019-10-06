@@ -1,9 +1,31 @@
+## Install
+
+### osx
+
 ```
 brew install pyqt5
 ```
 
+### linux
+
 ```
 sudo apt install python-pyqt5
+```
+
+###
+
+```python
+from PyQt5.QtCore import Qt
+from PyQt5.QtWidgets import *
+from PyQt5 import QtGui
+
+
+def tick():
+    print 'tick'
+
+timer = QTimer()
+timer.timeout.connect(tick)
+timer.start(1000)
 ```
 
 ## Always on top
