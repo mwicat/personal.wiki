@@ -365,7 +365,18 @@ start_ts = time.mktime(start_dt.timetuple())
 
 
 
-## print date
+## Format date
+
+### ISO8601
+
+```python
+from datetime import datetime
+import pytz
+
+ts = 1463288494
+tz = pytz.timezone('GMT')
+print(datetime.fromtimestamp(ts, tz).isoformat())
+```
 
 ```python
 import time
