@@ -137,6 +137,25 @@ timer.timeout.connect(tick)
 timer.start(1000)
 ```
 
+## Embed website
+
+```python
+from PyQt5.QtCore import Qt, QUrl
+from PyQt5.QtWidgets import *
+from PyQt5 import QtGui
+from PyQt5.QtWebEngineWidgets import QWebEngineView as QWebView
+
+app = QApplication([])
+
+win = QWebView()
+
+url = 'https://www.google.pl/'
+win.load(QUrl(url))
+win.show()
+
+app.exec_()
+```
+
 ## App on top
 
 https://github.com/gcr/pocketwatch/blob/master/OverlayGraphicsView.py
