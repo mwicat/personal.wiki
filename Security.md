@@ -86,8 +86,14 @@ openssl req -newkey rsa:4096 -nodes -keyout key.pem -x509 -days 365 -out certifi
 ## Check certificate
 
 ```
-openssl s_client -connect google.com:443 -CApath /etc/ssl/certs
+openssl s_client -showcerts -servername google.com -connect google.com:443 -CApath /etc/ssl/certs
 ```
+
+test specific host:
+
+{code:bash}
+curl --resolve yourhost.com:443:<host ip> https://yourhost.com/
+{code}
 
 ## Show certificate details
 
