@@ -91,9 +91,9 @@ openssl s_client -showcerts -servername google.com -connect google.com:443 -CApa
 
 test specific host:
 
-{code:bash}
+```bash
 curl --resolve yourhost.com:443:<host ip> https://yourhost.com/
-{code}
+```
 
 ## Show certificate details
 
