@@ -1,3 +1,10 @@
+## Create bootable usb
+
+```
+sudo umount /dev/sdb
+sudo dd if=/path/to/ubuntu.iso of=/dev/sdb bs=1M
+```
+
 ## Watch filesystem changes
 
 ```
