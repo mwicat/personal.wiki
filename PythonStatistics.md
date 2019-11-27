@@ -183,6 +183,14 @@ for index, row in df.iterrows():
 ``df[(df.A == 1) & (df.D == 6)]``
 ``df.query('a>0 and 0<b<2')``
 
+## Country code to continent code
+
+```python
+from pycountry_convert import country_alpha2_to_continent_code
+
+print(country_alpha2_to_continent_code('ID'))
+```
+
 ## Fuzzy country name to continent
 
 ```
