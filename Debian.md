@@ -1,3 +1,9 @@
+## Wheezy repos
+
+```
+deb http://archive.debian.org/debian/ wheezy main contrib non-free
+```
+
 ## Backup system
 
 ```bash
