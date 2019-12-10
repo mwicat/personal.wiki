@@ -98,3 +98,13 @@ ansible-galaxy list
     src: mysql-apt-config_0.8.13-1_all.deb
     dest: /root/mysql-apt-config.deb
 ```
+
+## Install packages
+
+```yaml
+- name: ensure packages are installed
+  package:
+    name: "{{ item }}"
+  with_items:
+    - mysql-server
+```
