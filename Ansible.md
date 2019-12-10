@@ -108,3 +108,19 @@ ansible-galaxy list
   with_items:
     - mysql-server
 ```
+
+## Copy directory
+
+```yaml
+- name: Copy conf.d
+  copy:
+    src: '{{ item }}'
+    dest: /etc/apache2/conf.d
+    owner: root
+    group: root
+    mode: u=rwX,g=r,o=r
+  tags:
+    config
+  with_fileglob:
+    - conf.d/*
+```
