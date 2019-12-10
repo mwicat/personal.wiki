@@ -124,3 +124,16 @@ ansible-galaxy list
   with_fileglob:
     - conf.d/*
 ```
+
+## Add line to file
+
+```yaml
+    - lineinfile:
+        path: /etc/hosts
+        regexp: '^192\.168\.0\.3'
+        line: '192.168.0.3 myhost'
+        owner: root
+        group: root
+        mode: 0644
+      when: project_environment == "development"
+```
