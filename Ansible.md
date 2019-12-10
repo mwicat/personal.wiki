@@ -1,52 +1,52 @@
 ## Limit to group of hosts
 
-```
+```bash
 ansible-playbook site.yml --limit webservers
 ```
 
 or
 
-```
+```bash
 ansible-playbook webservers.yml
 ```
 
 ## Dry-run
 
-```
+```bash
 ansible-playbook --check -i production site.yml --limit host1,host2
 ```
 
 ## Debug
 
-```
+```bash
 ansible-playbook --check -i production site.yml -vvvv
 ```
 
 ## Limit to hosts
 
-```
+```bash
 ansible-playbook -i production site.yml --limit host1,host2
 ```
 
 ## Use inventory
 
-```
+```bash
 ansible-playbook -i production site.yml --tags ntp --limit webservers
 ```
 
-```
+```bash
 ansible -i production webservers -a 'hostname -f'
 ```
 
 ## List hosts
 
-```
+```bash
 ansible-inventory --list
 ```
 
 ## Run command on host
 
-```
+```bash
 ansible localhost -a 'uname'
 ```
 
@@ -66,26 +66,35 @@ ansible localhost --become -m apt -a 'pkg=htop state=present'
      apt: pkg=htop state=present
 ```
 
-```
+```bash
 ansible-playbook --become playbook.yml --check
 ```
 
-```
+```bash
 ansible-playbook --become playbook.yml
 ```
 
 ## Run specific task
 
-```
+```bash
 ansible-playbook --become playbook.yml --step --start-at-task=taskname
 ```
 
 ## Galaxy install role
 
-```
+```bash
 ansible-galaxy install geerlingguy.apache,v1.0.0
 ```
 
-```
+```bash
 ansible-galaxy list
+```
+
+## Copy file
+
+```yaml
+- name: Copy mysql release package
+  copy:
+    src: mysql-apt-config_0.8.13-1_all.deb
+    dest: /root/mysql-apt-config.deb
 ```
