@@ -15,7 +15,7 @@ parallel-ssh -I -o results -H host1 hostname < script.sh
 
 ```
 apt-get install apachetop
-apachetop
+apachetop -f access.log.1576022400
 ```
 
 ## Access control
