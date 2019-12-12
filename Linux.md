@@ -5,6 +5,15 @@ sudo umount /dev/sdb
 sudo dd if=/path/to/ubuntu.iso of=/dev/sdb bs=1M
 ```
 
+## Create bootable windows usb
+
+```
+sudo add-apt-repository ppa:nilarimogard/webupd8
+sudo apt update
+sudo apt install woeusb
+woeusbgui
+```
+
 ## Watch filesystem changes
 
 ```
