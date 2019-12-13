@@ -1,3 +1,12 @@
+## Resize partition
+
+```bash
+parted resizepart /dev/vdb1 100%
+e2fsck -f /dev/vdb1
+resize2fs /dev/vdb1
+```
+
+
 ## Create bootable usb
 
 ```
