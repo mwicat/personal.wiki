@@ -1,7 +1,7 @@
 ## Resize partition
 
 ```bash
-parted resizepart /dev/vdb1 100%
+parted -s /dev/vdb "resizepart 1 -1" quit
 e2fsck -f /dev/vdb1
 resize2fs /dev/vdb1
 ```
