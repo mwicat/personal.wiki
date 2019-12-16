@@ -1,3 +1,9 @@
+## Get OSX version
+
+```bash
+sw_vers -productVersion
+```
+
 ## List startup services
 
 ```
