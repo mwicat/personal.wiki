@@ -1,3 +1,9 @@
+## Create project
+
+```bash
+cookiecutter gh:mwicat/cookiecutter-pypackage
+```
+
 ## create virtualenv
 
 ```
