@@ -7,7 +7,7 @@ sw_vers -productVersion
 ## List startup services
 
 ```
-sudo launchctl list | grep -v apple
+sudo launchctl list | grep -v apple | cut -d$'\t' -f3 | sort
 ```
 
 ## Load/unload service
