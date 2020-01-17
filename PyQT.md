@@ -158,6 +158,37 @@ win.show()
 app.exec_()
 ```
 
+## Grid layout
+
+```python
+from PyQt5.QtCore import Qt
+from PyQt5.QtWidgets import *
+from PyQt5 import QtGui
+
+
+app = QApplication([])
+win = QWidget()
+grid = QGridLayout()
+
+
+def get_widget(i):
+    return QPushButton("Button %d" % i)
+
+
+widgets = [get_widget(i) for i in range(16)]
+
+pos = 0
+for i in range(1, 5):
+    for j in range(1, 5):
+        grid.addWidget(widgets[pos], i, j)
+        pos += 1
+
+
+win.setLayout(grid)
+win.show()
+app.exec_()
+```
+
 ## App on top
 
 https://github.com/gcr/pocketwatch/blob/master/OverlayGraphicsView.py
