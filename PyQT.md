@@ -191,4 +191,8 @@ app.exec_()
 
 ## App on top
 
-https://github.com/gcr/pocketwatch/blob/master/OverlayGraphicsView.py
+- https://github.com/gcr/pocketwatch/blob/master/OverlayGraphicsView.py
+
+## Custom widget
+
+- https://www.learnpyqt.com/courses/custom-widgets/creating-your-own-custom-widgets/
