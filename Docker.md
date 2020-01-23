@@ -1,6 +1,12 @@
+## Pull from registry and run command
+
+```bash
+docker run -it --entrypoint /bin/bash your_registry/group/image:tag
+```
+
 ## Download and run a service
 
-```
+```bash
 docker run -p 127.0.0.1:27017:27017 mongo
 ```
 
