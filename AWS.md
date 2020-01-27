@@ -10,6 +10,12 @@ https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-configure.html
 aws configure
 ```
 
+### Another profile
+
+```
+aws configure --profile produser
+```
+
 ## List EC instances
 
 ```
