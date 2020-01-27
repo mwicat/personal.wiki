@@ -16,6 +16,12 @@ aws configure
 aws configure --profile produser
 ```
 
+### List clusters
+
+```
+aws ecs list-clusters
+```
+
 ## List EC instances
 
 ```
