@@ -27,8 +27,29 @@ aws ecs list-clusters
 ### List EC instances
 
 ```
+aws ec2 describe-instances --region eu-central-1
+```
+
+```
 regions='us-east-1 us-west-1 us-west-2 eu-west-1 sa-east-1 ap-southeast-1 ap-southeast-2 ap-northeast-1'
 for region in $regions; do echo $region; aws ec2 describe-instances --region $region; done
+```
+
+### List tasks
+
+```
+aws ecs list-tasks --cluster yourcluster
+```
+
+### Get task logs
+
+```
+sudo curl -o /usr/local/bin/ecs-cli https://amazon-ecs-cli.s3.amazonaws.com/ecs-cli-linux-amd64-latest
+sudo chmod +x /usr/local/bin/ecs-cli
+```
+
+```
+ecs-cli logs --cluster yourcluster --task-id yourtaskid
 ```
 
 ## S3
