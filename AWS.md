@@ -41,7 +41,7 @@ for region in $regions; do echo $region; aws ec2 describe-instances --region $re
 aws ecs list-tasks --cluster yourcluster
 ```
 
-### Get task logs
+### Tail task logs
 
 ```
 sudo curl -o /usr/local/bin/ecs-cli https://amazon-ecs-cli.s3.amazonaws.com/ecs-cli-linux-amd64-latest
@@ -49,7 +49,7 @@ sudo chmod +x /usr/local/bin/ecs-cli
 ```
 
 ```
-ecs-cli logs --cluster yourcluster --task-id yourtaskid
+ecs-cli logs --timestamps --follow --cluster yourcluster --task-id yourtaskid
 ```
 
 ## S3
