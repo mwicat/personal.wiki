@@ -91,8 +91,8 @@ normalize --peak *.wav
 ### sox
 
 ```
-brew install sox
-sox --norm=-0.1 infile.wav outfile.wav
+brew install sox --with-flac --with-lame --with-libao --with-libsndfile --with-libvorbis
+for f in *.mp3; do sox --norm=-0.1 "$f" "${f%%.mp3}-norm.mp3"; done
 ```
 
 ### mp3
