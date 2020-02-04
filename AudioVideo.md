@@ -83,6 +83,19 @@ ffmpeg -i input.wmv -c copy -ss 00:30:00 -t 00:00:10  output.wmv
 
 ## Normalize audio
 
+### audacity
+
+- Open Audacity
+- File > Edit Chains
+- Add "Normalize"
+- Insert "Normalization"
+- Add "Export" step (otherwise file will not be saved)
+- Ok
+- File > Normalize > Apply to Files
+
+
+### normalize
+
 ```
 brew install normalize
 normalize --peak *.wav
