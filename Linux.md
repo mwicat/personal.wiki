@@ -1,7 +1,5 @@
 ## System info
 
-### disk
-
 ```bash
 apt-get install smartmontools
 smartctl -a /dev/sda
