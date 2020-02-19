@@ -1,3 +1,14 @@
+## System info
+
+### disk
+
+```bash
+apt-get install smartmontools
+smartctl -a /dev/sda
+lscpu
+dmesg | grep NIC
+```
+
 ## Resize partition
 
 ```bash
