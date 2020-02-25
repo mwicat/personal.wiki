@@ -1,3 +1,9 @@
+## pipsi
+
+```bash
+curl https://raw.githubusercontent.com/mitsuhiko/pipsi/master/get-pipsi.py | python3
+```
+
 ## Create project
 
 ```bash
