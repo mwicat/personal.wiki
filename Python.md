@@ -4,6 +4,11 @@
 curl https://raw.githubusercontent.com/mitsuhiko/pipsi/master/get-pipsi.py | python3
 ```
 
+```bash
+pipsi install --python /usr/bin/python3.7 hovercraft
+pipsi install --python /usr/bin/python3.7 -e .
+```
+
 ## Create project
 
 ```bash
