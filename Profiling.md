@@ -8,8 +8,36 @@ pyprof2calltree -i view.prof -k
 
 ## profile code
 
+```bash
+sudo pip install profilehooks
+```
+
+```python
+from profilehooks import profile
+
+@profile(immediate=True, filename='view.prof', stdout=True)
+def my_function(args, etc):
+    pass
+```
+
 ```python
 import cProfile
+
+def profileit_stdout(func):
+    def wrapper(*args, **kwargs):
+        datafn = func.__name__ + ".profile" # Name the data file sensibly
+        prof = cProfile.Profile()
+            try:
+                result = profiler.runcall(fn, *args, **kwargs)
+            finally:
+                stats = pstats.Stats(profiler)
+                stats.strip_dirs().sort_stats(*sort_args).print_stats(*print_args)
+
+        retval = prof.runcall(func, *args, **kwargs)
+        prof.dump_stats(datafn)
+        return retval
+
+    return wrapper
 
 def profileit(func):
     def wrapper(*args, **kwargs):
