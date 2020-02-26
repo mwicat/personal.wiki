@@ -6,6 +6,26 @@ sudo pip install pyprof2calltree
 pyprof2calltree -i view.prof -k
 ```
 
+## profile code
+
+```python
+import cProfile
+
+def profileit(func):
+    def wrapper(*args, **kwargs):
+        datafn = func.__name__ + ".profile" # Name the data file sensibly
+        prof = cProfile.Profile()
+        retval = prof.runcall(func, *args, **kwargs)
+        prof.dump_stats(datafn)
+        return retval
+
+    return wrapper
+
+@profileit
+def function_you_want_to_profile(...)
+    ...
+```
+
 ## profile script
 
 ```
