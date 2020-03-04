@@ -11,11 +11,10 @@ jupyter notebook
 ## Wav amplitude
 
 ```python
-from scipy.io.wavfile import read
+import soundfile as sf
 import matplotlib.pyplot as plt
 
-sample_rate = input_data = read("test.wav")
-samplerate, data = input_data
+data, samplerate = sf.read("test.wav")
 left = data[:,0]
 right = data[:,1]
 plt.plot(left)
@@ -25,23 +24,20 @@ plt.plot(left)
 
 ```python
 import numpy as np
-from scipy.io import wavfile
 
-sampleRate = 44100
-frequency = 440
-length = 5
+import soundfile as sf
 
-t = np.linspace(0, length, sampleRate * length)  #  Produces a 5 second Audio-File
-y = np.sin(frequency * 2 * np.pi * t)  #  Has frequency of 440Hz
-
-wavfile.write('sine.wav', sampleRate, y)
-
+samplerate = 44100; fs = 100
+t = np.linspace(0., 1., samplerate)
+amplitude = np.iinfo(np.int16).max
+data = amplitude * np.sin(2. * np.pi * fs * t)
+sf.write('example.wav', data, 44100, 'PCM_24')
 ```
 
 ## Plot RMS volume
 
 ```python
-from scipy.io.wavfile import read
+import soundfile as sf
 import matplotlib.pyplot as plt
 
 %matplotlib inline
@@ -51,7 +47,7 @@ def to_db(y):
   return 20 * np.log10(y)
 
 def load(input_data):
-    samplerate, data = input_data
+    data, samplerate = input_data
     left = data[:,0]
     right = data[:,1]
 
@@ -61,13 +57,6 @@ def load(input_data):
     rms = to_db(rms)
     return rms
 
-inp = load(read('doctor.wav'))
-outp = load(read('clip_12.wav'))
-
-plt.rcParams['figure.figsize'] = [10, 5]
-plt.plot(inp, label='in')
-plt.plot(outp, label='out')
-plt.legend()
-plt.grid()
-plt.show()
+inp = load(sf.read('doctor.wav'))
+outp = load(sf.read('clip_12.wav'))
 ```
