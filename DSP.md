@@ -44,9 +44,13 @@ def load(input_data):
     rms = to_db(rms)
     return rms
 
+inp = load(read('doctor.wav'))
+outp = load(read('clip_12.wav'))
+
 plt.rcParams['figure.figsize'] = [10, 5]
-plt.plot(load(read('doctor.wav')), label='in')
-plt.plot(load(read('clip_12.wav')), label='out')
+plt.plot(inp, label='in')
+plt.plot(outp, label='out')
 plt.legend()
+plt.grid()
 plt.show()
 ```
