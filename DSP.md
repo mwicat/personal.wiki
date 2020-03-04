@@ -27,10 +27,12 @@ import numpy as np
 
 import soundfile as sf
 
-samplerate = 44100; fs = 100
+samplerate = 44100
+fs = 100
 t = np.linspace(0., 1., samplerate)
 amplitude = np.iinfo(np.int16).max
 data = amplitude * np.sin(2. * np.pi * fs * t)
+
 sf.write('example.wav', data, 44100, 'PCM_24')
 ```
 
