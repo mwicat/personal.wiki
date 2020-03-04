@@ -21,6 +21,23 @@ right = data[:,1]
 plt.plot(left)
 ```
 
+## Generate sine to WAV
+
+```python
+import numpy as np
+from scipy.io import wavfile
+
+sampleRate = 44100
+frequency = 440
+length = 5
+
+t = np.linspace(0, length, sampleRate * length)  #  Produces a 5 second Audio-File
+y = np.sin(frequency * 2 * np.pi * t)  #  Has frequency of 440Hz
+
+wavfile.write('sine.wav', sampleRate, y)
+
+```
+
 ## Plot RMS volume
 
 ```python
