@@ -11,6 +11,12 @@ parallel rsync -avz '{}:/var/log/apache2/other_vhosts_access.log*' logs/{}/ < ho
 parallel-ssh -I -o results -H host1 hostname < script.sh
 ```
 
+## Get configured log format
+
+```
+grep LogFormat -R /etc/apache2/
+```
+
 ## Monitor logs live
 
 ```
