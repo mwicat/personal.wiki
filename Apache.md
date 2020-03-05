@@ -1,32 +1,32 @@
 ## Gather logs
 
-```
+```bash
 mkdir logs
 parallel rsync -avz '{}:/var/log/apache2/other_vhosts_access.log*' logs/{}/ < hosts
 ```
 
 ... or run parallel acquisition script
 
-```
+```bash
 parallel-ssh -I -o results -H host1 hostname < script.sh
 ```
 
 ## Get configured log format
 
-```
+```bash
 grep LogFormat -R /etc/apache2/
 ```
 
 ## Monitor logs live
 
-```
+```bash
 apt-get install apachetop
 apachetop -f access.log.1576022400
 ```
 
 ## Access control
 
-```
+```xml
 <Location "/server-info">
     SetHandler server-info
     Require ip 127.0.0.1
@@ -69,18 +69,12 @@ fmt_combined = "%h %l %u %t  \"%r\" %s %b \"%{Referer}i\" \"%{User-agent}i\""
 https://pypi.org/project/httpagentparser/
 
 ```
-sudo pip install httpagentparser
+sudo pip install pyyaml ua-parser user-agents
 ```
 
 ```
->>> import httpagentparser
->>> s = "Mozilla/5.0 (X11; U; Linux i686; en-US) AppleWebKit/532.9 (KHTML, like Gecko) \
-        Chrome/5.0.307.11 Safari/532.9"
->>> print(httpagentparser.simple_detect(s))
-('Linux', 'Chrome 5.0.307.11')
->>> print(httpagentparser.detect(s))
-{'os': {'name': 'Linux'},
- 'browser': {'version': '5.0.307.11', 'name': 'Chrome'}}
+from user_agents import parse as ua_parse
+ua = str(ua_parse(ua_str))
 ```
 
 ## Parse logs
