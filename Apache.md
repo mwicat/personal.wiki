@@ -77,6 +77,10 @@ from user_agents import parse as ua_parse
 ua = str(ua_parse(ua_str))
 ```
 
+## Parse user agent top 10 visiting browsers
+
+https://gist.github.com/mwicat/53638c63a31bae22f634ff7c60536a1e
+
 ## Parse logs
 
 ```python
