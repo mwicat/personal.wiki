@@ -79,7 +79,7 @@ ua = str(ua_parse(ua_str))
 
 ## Parse logs
 
-```
+```python
 import sys
 
 import apache_log_parser
