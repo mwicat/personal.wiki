@@ -77,8 +77,6 @@ sudo pip install httpagentparser
  'browser': {'version': '5.0.307.11', 'name': 'Chrome'}}
 ```
 
-```python
-
 ## Parse logs
 
 ```
