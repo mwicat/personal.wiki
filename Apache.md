@@ -269,7 +269,7 @@ order by year(date), month(date)
 df.registerTempTable('logs')
 
 visits_by_month = sqlContext.sql(query).toPandas()
-print visits_by_month.to_string(index=False)
+print(visits_by_month.to_string(index=False))
 ```
 
 save data:
