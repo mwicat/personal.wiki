@@ -100,6 +100,22 @@ while True:
     print 'Read', len(samps)
 ```
 
+## Analyse pitch
+
+```bash
+sudo pip install SoundAnalyse
+```
+
+```python
+import numpy as np
+import analyse
+
+rawsamps = stream.read(1024)
+samps = numpy.fromstring(rawsamps, dtype=numpy.int16)
+loudness = analyse.loudness(samps)
+pitch = analyse.musical_detect_pitch(samps)
+```
+
 ## Play WAV file
 
 ```python
