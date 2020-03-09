@@ -1,3 +1,17 @@
+## Mocking function calls and return values
+
+```python
+from unittest.mock import Mock, patch, MagicMock
+
+
+@patch('my.module.my_fun')
+def test_something(my_fun_mock):
+    my_fun_mock.return_value = my_return_value
+    my_fun_mock.return_value = [
+        MagicMock(__len__=Mock(return_value=0)),
+    ]
+```
+
 ```
 sudo pip install pytest pylama
 ```
@@ -14,7 +28,7 @@ def smtp_connection():
 
 @pytest.fixture
 def auth_statsd_mock():
-    with patch('assistserv.release.auth.statsd') as mock:
+    with patch('myprog.release.auth.statsd') as mock:
         yield mock
 
 @pytest.mark.parametrize("test_input,expected", [("3+5", 8), ("2+4", 6), ("6*9", 54)])
