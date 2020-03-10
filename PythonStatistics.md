@@ -1,3 +1,16 @@
+## Setup
+
+```bash
+sudo pip install pandas seaborn matplotlib
+```
+
+```python
+import pandas as pd
+import matplotlib.pyplot as plt
+import seaborn as sns
+sns.set(style="darkgrid")
+```
+
 ## Read CSV
 
 ```python
@@ -79,6 +92,17 @@ This infers headers from first line:
 ```python
 import pandas as pd 
 data = pd.read_csv("filename.csv") 
+```
+
+```python
+data = '''
+1 5
+2 25
+3 50
+'''
+
+import pandas as pd 
+data = pd.read_csv(pd.compat.StringIO(data)) 
 ```
 
 ## Add calculated column to dataframe
