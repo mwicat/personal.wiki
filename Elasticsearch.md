@@ -1,7 +1,17 @@
+## Show cluster health in kibana
+
+- https://kibana/app/monitoring#/elasticsearch
+
 ## Cluster health
 
 ```
 curl http://localhost:9200/_cluster/health/
+```
+
+## Show unassigned indices
+
+```
+curl http://localhost:9200/_cat/shards?h=index,shard,prirep,state,unassigned.reason | grep UNASSIGNED
 ```
 
 ## Get index list
