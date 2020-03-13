@@ -95,7 +95,7 @@ http://YOUR_PROXY:3142/ftp.pl.debian.org/debian
 ## Packages
 
 ```
-sudo apt-get install --no-remove -y keepass2 chromium-browser emacs mercurial git subversion cvs pavucontrol 
+sudo apt-get install --no-remove -y keepassx chromium-browser emacs git pavucontrol 
 ```
 
 
