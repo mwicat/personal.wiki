@@ -1,6 +1,7 @@
 ## pipsi
 
 ```bash
+sudo pip install virtualenv
 curl https://raw.githubusercontent.com/mitsuhiko/pipsi/master/get-pipsi.py | python3
 ```
 
