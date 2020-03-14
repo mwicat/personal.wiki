@@ -12,19 +12,26 @@ sudo update-alternatives --config x-terminal-emulator
 
 ## desktop setup
 
+- settings -> devices -> mouse -> natural scrolling -> on
+
 ```bash
 sudo apt install gnome-tweaks
 ```
-
+ 
 - windows -> placement -> left
 - workspaces -> number -> 4
 - ubuntu software -> install workspaces grid -> gnome tweaks -> extensions -> workspace grid
 
 ```bash
-gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-right "['<Ctrl>Right']"
-gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-left "['<Ctrl>Left']"
-gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-up "['<Ctrl>Up']"
-gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-down "['<Ctrl>Down']"
+gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-right "['<Ctrl><Shift>Right']"
+gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-left "['<Ctrl><Shift>Left']"
+gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-up "['<Ctrl><Shift>Up']"
+gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-down "['<Ctrl><Shift>Down']"
+
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-right "['<Ctrl>Right']"
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-left "['<Ctrl>Left']"
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-up "['<Ctrl>Up']"
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-down "['<Ctrl>Down']"
 ```
 
 ## mp3 conversion
