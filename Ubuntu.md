@@ -1,3 +1,15 @@
+## terminal
+
+```bash
+sudo apt-get install mate-terminal
+```
+
+```bash
+sudo update-alternatives --config x-terminal-emulator
+```
+
+- font -> ubuntu mono bold 11pt
+
 ## mp3 conversion
 
 ``ffmpeg -i file.mp4 file.mp3``
