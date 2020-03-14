@@ -10,6 +10,23 @@ sudo update-alternatives --config x-terminal-emulator
 
 - font -> ubuntu mono bold 11pt
 
+## desktop setup
+
+```bash
+sudo apt install gnome-tweaks
+```
+
+- windows -> placement -> left
+- workspaces -> number -> 4
+- ubuntu software -> install workspaces grid -> gnome tweaks -> extensions -> workspace grid
+
+```bash
+gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-right "['<Ctrl>Right']"
+gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-left "['<Ctrl>Left']"
+gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-up "['<Ctrl>Up']"
+gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-down "['<Ctrl>Down']"
+```
+
 ## mp3 conversion
 
 ``ffmpeg -i file.mp4 file.mp3``
