@@ -7,7 +7,13 @@ docker run -it --entrypoint /bin/bash your_registry/group/image:tag
 ## Download and run a service
 
 ```bash
-docker run -p 127.0.0.1:27017:27017 mongo
+docker run --name mongo -p 127.0.0.1:27017:27017 mongo
+```
+
+## Download and run service, link to mongo
+
+```bash
+docker run --name app --link mongo app/image:latest
 ```
 
 ## Clearing
