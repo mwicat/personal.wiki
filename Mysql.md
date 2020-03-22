@@ -35,3 +35,15 @@ LINES TERMINATED BY '\n';
 ```bash
 mysqldump -t mydb mytable --no-create-db --no-create-info --complete-insert --single-transaction --where="ID = myid"
 ```
+
+## Show databases size in MB
+
+```mysql
+SELECT table_schema AS db, SUM(data_length + index_length) / 1024 / 1024 AS size FROM information_schema.TABLES GROUP BY table_schema order by size desc;
+```
+
+## Show tables size in MB
+
+```mysql
+SELECT TABLE_NAME, table_rows, data_length, index_length, round(((data_length + index_length) / 1024 / 1024),2) size FROM information_schema.TABLES WHERE table_schema = "yourdbname" ORDER BY (data_length + index_length) DESC;
+```
