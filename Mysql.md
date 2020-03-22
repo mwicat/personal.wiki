@@ -51,3 +51,15 @@ SELECT TABLE_NAME, table_rows, data_length, index_length, round(((data_length + 
 ## Replication
 
 - https://dev.mysql.com/doc/refman/5.6/en/replication-howto-existingdata.html
+
+### Show slave status
+
+```sql
+SHOW SLAVE STATUS\G
+```
+
+### Show connected slaves
+
+```
+SHOW SLAVE HOSTS;
+```
