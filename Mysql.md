@@ -47,3 +47,7 @@ SELECT table_schema AS db, SUM(data_length + index_length) / 1024 / 1024 AS size
 ```mysql
 SELECT TABLE_NAME, table_rows, data_length, index_length, round(((data_length + index_length) / 1024 / 1024),2) size FROM information_schema.TABLES WHERE table_schema = "yourdbname" ORDER BY (data_length + index_length) DESC;
 ```
+
+## Replication
+
+- https://dev.mysql.com/doc/refman/5.6/en/replication-howto-existingdata.html
