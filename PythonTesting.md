@@ -89,3 +89,31 @@ def test_adding_ok(api_client, auth_statsd_mock,
     assert Campaign.objects.count() == 1
     auth_statsd_mock.incr.assert_called_with('api.v1.auth.ok.test')
 ```
+
+
+## Parametrize with raises
+
+```python
+from contextlib import contextmanager
+import pytest
+
+
+@contextmanager
+def does_not_raise():
+    yield
+
+
+@pytest.mark.parametrize(
+    "example_input,expectation",
+    [
+        (3, does_not_raise()),
+        (2, does_not_raise()),
+        (1, does_not_raise()),
+        (0, pytest.raises(ZeroDivisionError)),
+    ],
+)
+def test_division(example_input, expectation):
+    """Test how much I know division."""
+    with expectation:
+        assert (6 / example_input) is not None
+```
