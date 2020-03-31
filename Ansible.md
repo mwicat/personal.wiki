@@ -10,32 +10,28 @@ or
 ansible-playbook webservers.yml
 ```
 
+## Use test inventory
+
+```bash
+ansible-playbook -i inventories/test site.yml --tags ntp --limit webservers
+```
+
 ## Dry-run
 
 ```bash
-ansible-playbook --check -i production site.yml --limit host1,host2
+ansible-playbook -i inventories/production site.yml --limit host1,host2 --check
 ```
 
 ## Debug
 
 ```bash
-ansible-playbook --check -i production site.yml -vvvv
+ansible-playbook --check -i inventories/production site.yml -vvvv
 ```
 
 ## Limit to hosts
 
 ```bash
-ansible-playbook -i production site.yml --limit host1,host2
-```
-
-## Use inventory
-
-```bash
-ansible-playbook -i production site.yml --tags ntp --limit webservers
-```
-
-```bash
-ansible -i production webservers -a 'hostname -f'
+ansible-playbook -i inventories/production site.yml --limit host1,host2
 ```
 
 ## List hosts
