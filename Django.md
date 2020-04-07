@@ -1,3 +1,15 @@
+## Show migrations
+
+```bash
+django-admin showmigrations
+```
+
+## Reset migration history
+
+```bash
+django-admin migrate --fake yourappname zero
+```
+
 ## Dump request
 
 ```python
