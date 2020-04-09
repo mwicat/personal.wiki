@@ -1,3 +1,14 @@
+# Fetch remote branch
+
+```bash
+git fetch
+git checkout test
+```
+
+```bash
+git fetch origin branch1:branch1
+```
+
 ## Clean repository
 
 ```
@@ -46,12 +57,6 @@ git reset HEAD path/to/file
 
 ``git remote add origin git@github.com:mwicat/repo.git``
 ``git push origin master``
-
-# Fetch remote branch
-
-```
-git fetch origin fix-default-partner-content-on-au-dev:fix-default-partner-content-on-au-dev
-```
 
 # Show unpushed commits
 
