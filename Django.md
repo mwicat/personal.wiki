@@ -4,6 +4,12 @@
 django-admin showmigrations
 ```
 
+## Revert to previous migration
+
+```bash
+django-admin migrate my_app 0010_previous_migration 
+```
+
 ## Reset migration history
 
 ```bash
