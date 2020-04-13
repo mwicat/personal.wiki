@@ -158,4 +158,8 @@ networksetup -setmanual 'iPad USB' 192.168.33.1 255.255.255.0 192.168.33.1
 
 ## Wine
 
-https://dl.winehq.org/wine-builds/macosx/download.html
+- https://dl.winehq.org/wine-builds/macosx/download.html
+
+## Java
+
+- https://www.java.com/en/download/mac_download.jsp
