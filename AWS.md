@@ -71,3 +71,13 @@ aws --profile your-profile s3 cp s3://<bucket path from web panel breadcrumbs> ~
 ```
 while read bucket; do echo $bucket; aws s3 ls --summarize --human-readable --recursive s3://$bucket/; done < <(aws s3 ls | awk '{print $3}')
 ```
+
+### Errors
+
+```
+fatal error: SSL validation failed for ... [Errno 21] Is a directory
+```
+
+```
+alias aws='aws --no-verify-ssl'
+```
