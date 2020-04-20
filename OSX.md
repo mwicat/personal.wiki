@@ -163,3 +163,7 @@ networksetup -setmanual 'iPad USB' 192.168.33.1 255.255.255.0 192.168.33.1
 ## Java
 
 - https://www.java.com/en/download/mac_download.jsp
+
+## Install Mojave
+
+- https://apps.apple.com/gb/app/macos-mojave/id1398502828?mt=12
