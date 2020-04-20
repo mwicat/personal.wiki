@@ -196,3 +196,7 @@ app.exec_()
 ## Custom widget
 
 - https://www.learnpyqt.com/courses/custom-widgets/creating-your-own-custom-widgets/
+
+## package deploy exe dmg
+
+- https://www.learnpyqt.com/courses/packaging-and-distribution/packaging-pyqt5-apps-fbs/
