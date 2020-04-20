@@ -167,3 +167,8 @@ networksetup -setmanual 'iPad USB' 192.168.33.1 255.255.255.0 192.168.33.1
 ## Install Mojave
 
 - https://apps.apple.com/gb/app/macos-mojave/id1398502828?mt=12
+- https://www.macworld.co.uk/how-to/mac-software/download-old-os-x-3629363/
+
+```bash
+sudo /Applications/Install\ macOS\ Mojave.app/Contents/Resources/createinstallmedia --volume /Volumes/MyVolume
+```
