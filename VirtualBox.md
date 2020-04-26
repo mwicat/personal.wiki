@@ -1,3 +1,12 @@
+## Mount image on osx
+
+- https://github.com/osxfuse/osxfuse/releases
+
+```
+vboximg-mount --list --verbose
+```
+
+
 ```bash
 cat <<EOF | sudo tee /etc/apt/sources.list.d/virtualbox.list
 deb [arch=amd64] https://download.virtualbox.org/virtualbox/debian bionic contrib
