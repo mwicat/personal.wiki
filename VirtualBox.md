@@ -6,6 +6,20 @@
 vboximg-mount --list --verbose
 ```
 
+## Mount image on linux
+
+```
+sudo apt install qemu-kvm
+sudo modprobe nbd
+qemu-nbd -c /dev/nbd0 /path/image.vdi
+sudo fdisk -l /dev/nbd0
+sudo mount /dev/nbd0p1 /mnt
+
+sudo umount /mnt
+sudo qemu-nbd -d /dev/nbd0
+sudo modprobe -r nbd
+```
+
 
 ```bash
 cat <<EOF | sudo tee /etc/apt/sources.list.d/virtualbox.list
