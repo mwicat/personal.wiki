@@ -21,7 +21,9 @@ sudo launchctl unload com.focusrite.ControlServer.plist
 
 ```
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+brew analytics off
 ```
+
 
 .bashrc:
 
