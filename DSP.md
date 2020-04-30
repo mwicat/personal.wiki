@@ -1,3 +1,5 @@
+- http://www.dspguide.com/pdfbook.htm
+
 ## Jupyter notebook
 
 ```bash
