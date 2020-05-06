@@ -9,7 +9,7 @@ brew install pyqt5
 ### linux
 
 ```
-sudo apt install python-pyqt5
+sudo apt install python3-pyqt5
 ```
 
 ### run in event loop
