@@ -14,6 +14,7 @@ sudo apt install python3-pyqt5
 
 ### run in event loop
 
+#### not working!
 ```python
 from PyQt5.QtCore import Qt, QTimer
 QTimer.singleShot(0, lambda: myfun)
@@ -48,6 +49,12 @@ window.setWindowFlags(Qt.WindowStaysOnTopHint)
 window.show()
 
 app.exec_()
+```
+
+## Focus window
+
+```python
+getattr(window, "raise")()
 ```
 
 ## Buttons with icons
