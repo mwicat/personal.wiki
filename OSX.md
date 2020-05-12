@@ -4,10 +4,26 @@
 sw_vers -productVersion
 ```
 
+## Edit startup services
+
+```
+Open System Preferences.
+Go to Users & Groups.
+Choose your nickname on the left.
+Choose Login items tab.
+Check startup programs you want to remove.
+Press the “–” sign below.
+You're done.
+```
+
 ## List startup services
 
 ```
 sudo launchctl list | grep -v apple | cut -d$'\t' -f3 | sort
+```
+
+```
+ls -l /Library/LaunchAgents/ /Library/LaunchDaemons/
 ```
 
 ## Load/unload service
