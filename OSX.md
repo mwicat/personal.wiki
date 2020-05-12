@@ -1,3 +1,5 @@
+- https://developer.apple.com/library/archive/documentation/FileManagement/Conceptual/FileSystemProgrammingGuide/MacOSXDirectories/MacOSXDirectories.html
+
 ## Get OSX version
 
 ```bash
