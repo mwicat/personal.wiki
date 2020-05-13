@@ -46,3 +46,32 @@ Host myhost
 ```
 ssh-keygen -lf ~/.ssh/id_rsa.pub
 ```
+
+## SFTP only
+
+```
+sudo adduser sftp_user
+sudo mkdir -p /var/sftp/uploads
+sudo chown root:root /var/sftp
+sudo chmod 755 /var/sftp
+sudo chown sftp_user:sftp_user /var/sftp/uploads
+```
+
+```
+sudo vi /etc/ssh/sshd_config
+```
+
+```
+Match User sftp_user
+ForceCommand internal-sftp
+PasswordAuthentication yes
+ChrootDirectory /var/sftp
+PermitTunnel no
+AllowAgentForwarding no
+AllowTcpForwarding no
+X11Forwarding no
+```
+
+```
+sudo systemctl restart sshd
+```
