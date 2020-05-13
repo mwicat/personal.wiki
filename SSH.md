@@ -10,6 +10,13 @@ ssh-keygen -t rsa -b 4096 -f your_key
 ssh-keygen -l -f your_key
 ```
 
+## Regenerate hosts keys
+
+```
+ssh-keygen -f /etc/ssh/ssh_host_rsa_key -N '' -t rsa
+ssh-keygen -f /etc/ssh/ssh_host_dsa_key -N '' -t dsa
+```
+
 ## Decrypt ssh key
 
 ``openssl rsa -in id_rsa -out id_rsa_dec``
