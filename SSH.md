@@ -84,3 +84,14 @@ X11Forwarding no
 ```
 sudo systemctl restart sshd
 ```
+
+### Authorized keys
+
+```
+sudo mkdir /etc/ssh/keys
+sudo vi /etc/ssh/sshd_config
+```
+
+```
+AuthorizedKeysFile /etc/ssh/keys/%u/authorized_keys
+```
