@@ -49,6 +49,8 @@ ssh-keygen -lf ~/.ssh/id_rsa.pub
 
 ## SFTP only
 
+https://www.digitalocean.com/community/tutorials/how-to-enable-sftp-without-shell-access-on-ubuntu-16-04
+
 ```
 sudo adduser sftp_user
 sudo mkdir -p /var/sftp/uploads
