@@ -34,6 +34,16 @@ gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-up "['<Ctrl>U
 gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-down "['<Ctrl>Down']"
 ```
 
+### osx dock
+
+```bash
+gsettings set org.gnome.shell.extensions.dash-to-dock extend-height false
+gsettings set org.gnome.shell.extensions.dash-to-dock dock-position BOTTOM
+gsettings set org.gnome.shell.extensions.dash-to-dock transparency-mode FIXED
+gsettings set org.gnome.shell.extensions.dash-to-dock dash-max-icon-size 28
+gsettings set org.gnome.shell.extensions.dash-to-dock unity-backlit-items false
+```
+
 ## mp3 conversion
 
 ``ffmpeg -i file.mp4 file.mp3``
