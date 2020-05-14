@@ -28,10 +28,12 @@ gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-left "['<Ctrl><
 gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-up "['<Ctrl><Shift>Up']"
 gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-down "['<Ctrl><Shift>Down']"
 
-gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-right "['<Ctrl>Right']"
-gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-left "['<Ctrl>Left']"
-gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-up "['<Ctrl>Up']"
-gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-down "['<Ctrl>Down']"
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-1 "['<Alt>m']"
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-2 "['<Alt>,']"
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-3 "['<Alt>.']"
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-4 "['<Alt>/']"
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-5 "['<Alt>u']"
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-6 "['<Alt>i']"
 ```
 
 ### osx dock
