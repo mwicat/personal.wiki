@@ -4,6 +4,12 @@
 ssh-keygen -t rsa -b 4096 -f your_key
 ```
 
+## Get host key
+
+```
+ssh-keygen -lf <(ssh-keyscan localhost 2>/dev/null)
+```
+
 ## Show key info
 
 ```
