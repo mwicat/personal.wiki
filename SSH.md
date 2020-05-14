@@ -4,6 +4,12 @@
 ssh-keygen -t rsa -b 4096 -f your_key
 ```
 
+## Add host to known keys
+
+```
+ssh-keyscan -H yourhost >> ~/.ssh/known_hosts
+```
+
 ## Get host key
 
 ```
