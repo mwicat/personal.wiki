@@ -111,6 +111,12 @@ brew cask install meld
 pkgutil --expand file.pkg out_dir
 ```
 
+## Instal pkg
+
+```
+sudo installer -pkg PSP_Nexcellence.pkg -target /
+```
+
 ## DHCP server
 
 ```bash
