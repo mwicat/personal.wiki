@@ -83,8 +83,11 @@ sudo vi /etc/ssh/sshd_config
 ```
 
 ```
+Subsystem sftp internal-sftp -l INFO
+
+
 Match User myuser
-ForceCommand internal-sftp
+ForceCommand internal-sftp -l INFO
 PasswordAuthentication yes
 ChrootDirectory /var/myuser/sftp
 PermitTunnel no
