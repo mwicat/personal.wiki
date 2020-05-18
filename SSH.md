@@ -126,3 +126,5 @@ if $programname == 'internal-sftp' then /var/log/sftp.log
 & stop
 EOF
 ```
+
+```cat /var/log/sftp.log```
