@@ -111,14 +111,12 @@ AuthorizedKeysFile /etc/ssh/keys/%u/authorized_keys
 ## SFTP log
 
 ```
-mkdir -m2755 /var/sftp/myuser/dev
-```
-
-```
+sftp_user=myuser
+mkdir -m2755 "/var/sftp/${sftp_user}/dev"
 cat >/etc/rsyslog.d/sftp.conf <<EOF
 # create additional sockets for the sftp chrooted users
 module(load="imuxsock")
-input(type="imuxsock" Socket="/var/sftp/myuser/dev/log" CreatePath="on")
+input(type="imuxsock" Socket="/var/sftp/${sftp_user}/dev/log" CreatePath="on")
 
 # log internal-sftp activity to sftp.log
 if $programname == 'internal-sftp' then /var/log/sftp.log
