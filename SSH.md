@@ -71,11 +71,11 @@ ssh-keygen -lf ~/.ssh/id_rsa.pub
 https://www.digitalocean.com/community/tutorials/how-to-enable-sftp-without-shell-access-on-ubuntu-16-04
 
 ```
-sudo adduser sftp_user
-sudo mkdir -p /var/sftp/uploads
+sudo adduser myuser
+sudo mkdir -p /var/sftp/myuser/uploads
 sudo chown root:root /var/sftp
 sudo chmod 755 /var/sftp
-sudo chown sftp_user:sftp_user /var/sftp/uploads
+sudo chown sftp_user:sftp_user /var/sftp/myuser
 ```
 
 ```
@@ -83,10 +83,10 @@ sudo vi /etc/ssh/sshd_config
 ```
 
 ```
-Match User sftp_user
+Match User myuser
 ForceCommand internal-sftp
 PasswordAuthentication yes
-ChrootDirectory /var/sftp
+ChrootDirectory /var/myuser/sftp
 PermitTunnel no
 AllowAgentForwarding no
 AllowTcpForwarding no
@@ -106,4 +106,22 @@ sudo vi /etc/ssh/sshd_config
 
 ```
 AuthorizedKeysFile /etc/ssh/keys/%u/authorized_keys
+```
+
+## SFTP log
+
+```
+mkdir -m2755 /var/sftp/myuser/dev
+```
+
+```
+cat >/etc/rsyslog.d/sftp.conf <<EOF
+# create additional sockets for the sftp chrooted users
+module(load="imuxsock")
+input(type="imuxsock" Socket="/var/sftp/myuser/dev/log" CreatePath="on")
+
+# log internal-sftp activity to sftp.log
+if $programname == 'internal-sftp' then /var/log/sftp.log
+& stop
+EOF
 ```
