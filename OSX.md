@@ -6,6 +6,13 @@
 sw_vers -productVersion
 ```
 
+## Application settings path
+
+```
+"$HOME/Library/Application Support"
+```
+
+
 ## Edit startup services
 
 ```
