@@ -89,7 +89,7 @@ Subsystem sftp internal-sftp -l INFO
 
 ```
 sftp_user=myuser
-cat >/etc/ssh/sshd_config <<EOF
+cat >>/etc/ssh/sshd_config <<EOF
 
 Match User ${sftp_user}
 ForceCommand internal-sftp -l INFO
