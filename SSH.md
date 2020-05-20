@@ -73,10 +73,11 @@ https://www.digitalocean.com/community/tutorials/how-to-enable-sftp-without-shel
 ```
 sftp_user=myuser
 sudo adduser ${sftp_user}
+sudo mkdir -p /var/sftp/${sftp_user}
+sudo chown root:root /var/sftp/${sftp_user}
+sudo chmod 755 /var/sftp/${sftp_user}
 sudo mkdir -p /var/sftp/${sftp_user}/uploads
-sudo chown root:root /var/sftp
-sudo chmod 755 /var/sftp
-sudo chown ${sftp_user}:${sftp_user} /var/sftp/${sftp_user}
+sudo chown ${sftp_user}:${sftp_user} /var/sftp/${sftp_user}/uploads
 ```
 
 ```
