@@ -71,11 +71,12 @@ ssh-keygen -lf ~/.ssh/id_rsa.pub
 https://www.digitalocean.com/community/tutorials/how-to-enable-sftp-without-shell-access-on-ubuntu-16-04
 
 ```
-sudo adduser myuser
-sudo mkdir -p /var/sftp/myuser/uploads
+sftp_user=myuser
+sudo adduser ${sftp_user}
+sudo mkdir -p /var/sftp/${sftp_user}/uploads
 sudo chown root:root /var/sftp
 sudo chmod 755 /var/sftp
-sudo chown sftp_user:sftp_user /var/sftp/myuser
+sudo chown ${sftp_user}:${sftp_user} /var/sftp/${sftp_user}
 ```
 
 ```
@@ -84,16 +85,21 @@ sudo vi /etc/ssh/sshd_config
 
 ```
 Subsystem sftp internal-sftp -l INFO
+```
 
+```
+sftp_user=myuser
+cat >/etc/ssh/sshd_config <<EOF
 
-Match User myuser
+Match User ${sftp_user}
 ForceCommand internal-sftp -l INFO
 PasswordAuthentication yes
-ChrootDirectory /var/myuser/sftp
+ChrootDirectory /var/sftp/${sftp_user}
 PermitTunnel no
 AllowAgentForwarding no
 AllowTcpForwarding no
 X11Forwarding no
+EOF
 ```
 
 ```
@@ -122,7 +128,7 @@ module(load="imuxsock")
 input(type="imuxsock" Socket="/var/sftp/${sftp_user}/dev/log" CreatePath="on")
 
 # log internal-sftp activity to sftp.log
-if $programname == 'internal-sftp' then /var/log/sftp.log
+if \$programname == 'internal-sftp' then /var/log/sftp.log
 & stop
 EOF
 ```
