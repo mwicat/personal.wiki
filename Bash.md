@@ -4,6 +4,12 @@
 USE_PYSPARK=${USE_PYSPARK:-1}
 ```
 
+## Format time/date
+
+```bash
+date +"%m-%d-%y"
+```
+
 ## Get script directory
 
 ```bash
