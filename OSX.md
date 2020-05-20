@@ -112,6 +112,12 @@ brew tap homebrew/cask
 brew cask install meld
 ```
 
+## List installed packages
+
+```
+pkgutil --packages
+```
+
 ## Extract pkg
 
 ```
