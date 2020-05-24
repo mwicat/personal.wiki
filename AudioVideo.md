@@ -93,6 +93,13 @@ ffmpeg -i input.wmv -c copy -ss 00:30:00 -t 00:00:10  output.wmv
 - Ok
 - File > Normalize > Apply to Files
 
+### strip silence
+
+```
+sox inputfile.mp3 outputfile.mp3 silence 1 0.1 1%
+```
+
+This example roughly translates to: trim silence (anything less than 1% volume) until we encounter sound lasting more than 0.1 seconds in duration. The output of this command produces the following:
 
 ### normalize
 
@@ -105,6 +112,13 @@ normalize --peak *.wav
 
 ```
 brew install sox --with-flac --with-lame --with-libao --with-libsndfile --with-libvorbis
+```
+
+```
+sox --norm=-0.1 in.mp3 out.mp3
+```
+
+```
 for f in *.mp3; do sox --norm=-0.1 "$f" "${f%%.mp3}-norm.mp3"; done
 for f in *-norm.mp3; do mv "$f" "${f%%-norm.mp3}.mp3"; done
 ```
