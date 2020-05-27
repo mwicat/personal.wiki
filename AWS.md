@@ -35,6 +35,12 @@ regions='us-east-1 us-west-1 us-west-2 eu-west-1 sa-east-1 ap-southeast-1 ap-sou
 for region in $regions; do echo $region; aws ec2 describe-instances --region $region; done
 ```
 
+### List services
+
+```
+aws ecs list-services --cluster yourcluster 
+```
+
 ### List tasks
 
 ```
