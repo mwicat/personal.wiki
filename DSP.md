@@ -1,5 +1,9 @@
 - http://www.dspguide.com/pdfbook.htm
 
+## Plot audio in realtime
+
+https://python-sounddevice.readthedocs.io/en/0.3.15/examples.html#plot-microphone-signal-s-in-real-time
+
 ## Jupyter notebook
 
 ```bash
