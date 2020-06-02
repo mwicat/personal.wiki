@@ -1,5 +1,9 @@
 - https://developer.apple.com/library/archive/documentation/FileManagement/Conceptual/FileSystemProgrammingGuide/MacOSXDirectories/MacOSXDirectories.html
 
+## Homebrew search
+
+- https://formulae.brew.sh/
+
 ## Get OSX version
 
 ```bash
