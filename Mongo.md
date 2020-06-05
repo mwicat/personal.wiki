@@ -59,7 +59,11 @@ db.getCollectionNames()
 ## Show collection size
 
 ```javascript
-db.yourcollection.stats().size
+db.yourcollection.count()
+```
+
+```js
+db.getCollectionNames().forEach(function(coll) { print(coll + ' ' + db[coll].count()) });
 ```
 
 ## Eval command
