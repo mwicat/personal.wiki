@@ -50,6 +50,18 @@ mongo --port yourport yourdb -u user -p password
 db.adminCommand( { listDatabases: 1 } )
 ```
 
+## List collections
+
+```javascript
+db.getCollectionNames()
+```
+
+## Show collection size
+
+```javascript
+db.yourcollection.stats().size
+```
+
 ## Eval command
 
 ```
@@ -66,12 +78,6 @@ db.serverStatus()
 
 ```javascript
 db.collection.remove({})
-```
-
-## List collections
-
-```javascript
-db.getCollectionNames()
 ```
 
 ## Show current db
