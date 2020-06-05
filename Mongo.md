@@ -1,9 +1,12 @@
 ## Install
 
-```
-wget -qO - https://www.mongodb.org/static/pgp/server-4.0.asc | sudo apt-key add -
-echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu xenial/mongodb-org/4.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-4.0.list
-sudo apt-get install -y mongodb-org
+```bash
+sudo apt install dirmngr gnupg apt-transport-https software-properties-common ca-certificates curl
+curl -fsSL https://www.mongodb.org/static/pgp/server-4.2.asc | sudo apt-key add -
+sudo add-apt-repository 'deb https://repo.mongodb.org/apt/debian buster/mongodb-org/4.2 main'
+sudo apt update
+sudo apt install mongodb-org
+sudo apt install mongodb-org-shell mongodb-org-tools
 ```
 
 ## Backup
