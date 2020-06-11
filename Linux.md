@@ -207,7 +207,22 @@ http://www.opensourcery.com/blog/chad-granum/disable-ide-linux-install-newer-sat
 
 ``find  -type f -perm -o+rx``
 
-### Encryption
+### Decrypt disk
+
+```
+sudo apt-get install cryptsetup
+sudo cryptsetup luksOpen /dev/sda1 my_encrypted_volume
+sudo mkdir /media/my_device
+sudo mount /dev/mapper/my_encrypted_volume /media/my_device
+
+umount:
+
+```
+sudo umount /media/my_device
+sudo cryptsetup luksClose my_encrypted_volum
+```
+
+### Encrypt disk
 
 ```
 sudo apt-get install cryptsetup
