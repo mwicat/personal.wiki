@@ -238,3 +238,7 @@ networksetup -setmanual 'iPad USB' 192.168.33.1 255.255.255.0 192.168.33.1
 ```bash
 sudo /Applications/Install\ macOS\ Mojave.app/Contents/Resources/createinstallmedia --volume /Volumes/MyVolume
 ```
+
+## Install macbook camera linux
+
+https://gist.github.com/mwicat/870741e41a77eff83bf5e9bfa724f442
