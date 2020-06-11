@@ -1,5 +1,28 @@
 - https://developer.apple.com/library/archive/documentation/FileManagement/Conceptual/FileSystemProgrammingGuide/MacOSXDirectories/MacOSXDirectories.html
 
+## Linux bootable
+
+https://ubuntu.com/tutorials/tutorial-create-a-usb-stick-on-macos#3-prepare-the-usb-stick
+
+- Launch Disk Utility from Applications>Utilities or Spotlight search
+- Insert your USB stick and observe the new device added to Disk Utility
+- Select the USB stick device (you may need to enable the option View>Show All Devices) and select Erase from the tool bar (or right-click menu)
+- Set the format to MS-DOS (FAT) and the scheme to GUID Partition Map
+- Check you’ve chosen the correct device and click Erase
+- Install etcher: https://www.balena.io/etcher/
+- You will need to restart or power-on the Mac with the USB stick inserted while the Option/alt (⌥) key is pressed.
+
+## Mount ext3
+
+```
+brew cask install osxfuse
+brew install ext4fuse
+diskutil list
+sudo ext4fuse /dev/disk3s1 ~/tmp/MY_EXT_PARTITION -o allow_other
+```
+
+https://github.com/osxfuse/osxfuse/wiki/Mount-options#allow_other
+
 ## Homebrew search
 
 - https://formulae.brew.sh/
