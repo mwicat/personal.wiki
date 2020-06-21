@@ -1,3 +1,10 @@
+## Tabs
+
+```
+:set expandtab
+:set tabstop=4
+```
+
 ## Vimdiff
 
 ```
