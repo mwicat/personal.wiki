@@ -4,6 +4,12 @@
 ssh-keygen -t rsa -b 4096 -f your_key
 ```
 
+## Show auth log
+
+```
+grep sshd /var/log/auth.log | grep user
+```
+
 ## Add host to known keys
 
 ```
