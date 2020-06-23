@@ -133,3 +133,16 @@ ansible-galaxy list
         mode: 0644
       when: project_environment == "development"
 ```
+
+## Create directory tree
+
+```yaml
+- name: Create /dir tree
+  file:
+    path: "{{ item }}"
+    state: directory
+  with_items:
+    - /dir
+    - /dir/dir1
+    - /dir/dir2
+```
