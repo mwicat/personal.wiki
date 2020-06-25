@@ -15,6 +15,10 @@ e2fsck -f /dev/vdb1
 resize2fs /dev/vdb1
 ```
 
+## RAID
+
+https://raid.wiki.kernel.org/index.php/Hardware_Raid_Setup_using_MegaCli
+
 ## LVM
 
 ```
