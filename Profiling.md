@@ -1,8 +1,7 @@
 ## profiler gui
 
 ```
-sudo apt install kcachegrind
-sudo pip3 install pyprof2calltree
+sudo apt install kcachegrind kcachegrind-converters
 pyprof2calltree -i view.prof -k
 ```
 
