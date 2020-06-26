@@ -49,11 +49,22 @@ lvdisplay
 mkfs.ext4 /dev/vg00/vol_projects
 ```
 
+resize logical volume and filesystem
+
+```
+lvresize --resizefs --size +931GB /dev/mapper/main-root
+```
+
 resize logical volumes
 
 ```
-lvreduce -L -2.5G -r /dev/vg00/vol_projects
-lvextend -l +100%FREE -r /dev/vg00/vol_backups
+lvreduce -L -2.5G -r /dev/mapper/main-root
+resize2fs /dev/mapper/main-root
+```
+
+```
+lvextend -l +100%FREE -r /dev/mapper/main-root
+resize2fs /dev/mapper/main-root
 ```
 
 mount
