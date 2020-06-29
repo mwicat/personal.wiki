@@ -4,6 +4,17 @@
 sudo apt-get install iptables-persistent
 ```
 
+```
+sudo vi /etc/iptables/rules.v4
+```
+
+format:
+
+```
+-A INPUT -s 127.0.0.1/32 -d 127.0.0.1/32 -j ACCEPT
+-A OUTPUT -s 127.0.0.1/32 -d 127.0.0.1/32 -j ACCEPT
+```
+
 ## NAT Setup
 
 ```
