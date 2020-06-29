@@ -27,3 +27,13 @@ intif=eth1
 sudo iptables -t nat -A PREROUTING -p tcp -m tcp -i wlan0 --dport 7777 -j REDIRECT --to-port 8888
 sudo iptables -t nat -A POSTROUTING -s 192.168.0.101 -d 0.0.0.0/0 -j SNAT --to-source 192.168.0.103
 ```
+
+## Block forwarding on destination port
+
+``sudo iptables -A FORWARD -p tcp -m tcp -i wlan0 --dport 2121 -j REJECT``
+
+## Drop connections to local port
+
+```
+sudo iptables -A INPUT -p tcp --destination-port 80 -j DROP
+```
