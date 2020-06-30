@@ -51,6 +51,15 @@ SELECT TABLE_NAME, table_rows, data_length, index_length, round(((data_length + 
 
 - https://dev.mysql.com/doc/refman/5.6/en/replication-howto-existingdata.html
 
+## Fix replication
+
+https://mariadb.com/kb/en/set-global-sql_slave_skip_counter/
+
+```sql
+SET GLOBAL sql_slave_skip_counter = 1;
+START SLAVE;
+```
+
 ### Show slave status
 
 ```sql
