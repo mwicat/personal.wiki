@@ -1,3 +1,13 @@
+## MS Paint
+
+```
+sudo apt install pinta
+```
+
+```
+brew cask install pinta
+```
+
 ## Check image size
 
 ```
