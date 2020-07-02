@@ -16,6 +16,17 @@ docker run --name mongo -p 127.0.0.1:27017:27017 mongo
 docker run --name app --link mongo app/image:latest
 ```
 
+### Run service app on host directory
+
+```bash
+docker run -it
+    -e "SNYK_TOKEN=<TOKEN>"
+    -e "USER_ID=1234"
+    -e "MONITOR=true"
+    -v "<PROJECT_DIRECTORY>:/project"
+  snyk/snyk-cli:npm test --org=my-org-name
+```
+
 ## Clearing
 
 ### Remove stopped containers and unused images
