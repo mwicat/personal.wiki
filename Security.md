@@ -1,6 +1,7 @@
 ## Scan page against standards
 
 - https://observatory.mozilla.org/
+- https://infosec.mozilla.org/guidelines/web_security
 
 ## Firewall
 
