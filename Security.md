@@ -1,3 +1,7 @@
+## Scan page against standards
+
+- https://observatory.mozilla.org/
+
 ## Firewall
 
 https://www.howtogeek.com/115116/how-to-configure-ubuntus-built-in-firewall/
