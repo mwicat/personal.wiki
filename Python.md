@@ -11,10 +11,16 @@ pipsi install --python /usr/bin/python3.7 hovercraft
 pipsi install --python /usr/bin/python3.7 -e .
 ```
 
-## Create project
+## Bootstrap project
 
 ```bash
 cookiecutter gh:mwicat/cookiecutter-pypackage
+```
+
+## Bootstrap project from config
+
+```
+cookiecutter gh:mwicat/cookiecutter-pypackage --config-file cookiecutter-mypackage.yaml --overwrite-if-exists --no-input
 ```
 
 ## create virtualenv
