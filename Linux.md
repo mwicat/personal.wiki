@@ -15,6 +15,12 @@ e2fsck -f /dev/vdb1
 resize2fs /dev/vdb1
 ```
 
+## Extend physical partition
+
+```
+pvresize /dev/sda
+```
+
 ## RAID
 
 ```
