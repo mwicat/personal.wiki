@@ -87,3 +87,8 @@ fatal error: SSL validation failed for ... [Errno 21] Is a directory
 ```
 alias aws='aws --no-verify-ssl'
 ```
+
+or
+```
+export AWS_CA_BUNDLE=
+```
