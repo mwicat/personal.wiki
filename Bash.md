@@ -1,3 +1,10 @@
+## Header
+
+```bash
+#!/bin/bash
+set -Eeuo pipefail
+```
+
 ## Default value for variable
 
 ```bash
