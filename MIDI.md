@@ -16,15 +16,55 @@ sendmidi dev 'IAC Driver Bus 1' ch 1 cc 80 127
 receivemidi dev 'IAC Driver Bus 1'
 ```
 
+## RtMidi
+
+```
+sudo pip install python-rtmidi
+```
+
+### Send
+
+```python
+import rtmidi
+
+
+midi_out = rtmidi.MidiOut()
+ports = midiout.get_ports()
+midi_out.open_port(0)
+
+note_on = [0x90, 60, 112] # channel 1, middle C, velocity 112
+note_off = [0x80, 60, 0]
+midi_out.send_message(note_on)
+midi_out.send_message(note_off)
+```
+
+### Receive
+
+```python
+import rtmidi
+
+
+def from_midi_handler(event, data=None):
+   msg, deltatime = event
+   logger.debug('MIDI RECV: %s', msg)
+
+midi_in = rtmidi.MidiIn()
+ports = midiout.get_ports()
+midi_in.open_port(0)
+
+
+midi_in.set_callback(from_midi_handler)
+```
+
 ## MIDO
 
-## Install
+### Install
 
 ```
 sudo pip install mido python-rtmidi
 ```
 
-## Get devices
+### Get devices
 
 ```python
 import mido
@@ -33,7 +73,7 @@ outs = mido.get_output_names()
 outp = mido.open_output('TiMidity port 0')
 ```
 
-## Send MIDI
+### Send MIDI
 
 ```python
 import sys
@@ -58,7 +98,7 @@ cc = Message('control_change', channel=0, control=1, value=127, time=0)
 outp.send(cc)
 ```
 
-## Receive MIDI
+### Receive MIDI
 
 ```python
 import sys
