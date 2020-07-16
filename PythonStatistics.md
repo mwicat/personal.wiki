@@ -1,3 +1,16 @@
+## Notebook
+
+```bash
+sudo pip3 install jupyter
+```
+
+```
+mkdir jupyter
+cd jupyter
+jupyter notebook
+```
+
+
 ## Setup
 
 ```bash
