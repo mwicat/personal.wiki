@@ -11,10 +11,10 @@ jupyter notebook
 ```
 
 
-## Setup
+### Setup notebook
 
 ```bash
-sudo pip install pandas seaborn matplotlib
+sudo pip3 install pandas seaborn matplotlib
 ```
 
 ```python
