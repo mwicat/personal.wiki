@@ -451,11 +451,10 @@ def hl(data, format):
 ### Parse url query
 
 ```python
-import urlparse
+import urllib
 url = 'http://foo.appspot.com/abc?def=ghi'
-parsed = urlparse.urlparse(url)
-u = urlparse.parse_qs(parsed.query)
-print u['def']
+parsed = urllib.parse.urlparse(url)
+u = urllib.parse.parse_qs(parsed.query)
 ```
 
 ```python
