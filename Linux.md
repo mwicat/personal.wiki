@@ -325,3 +325,12 @@ sudo apt-get install iat
 iat source.bin target.iso
 ```
 
+## Wine
+
+```
+sudo dpkg --add-architecture i386
+sudo apt-add-repository 'deb https://dl.winehq.org/wine-builds/ubuntu/ bonic main'
+sudo add-apt-repository ppa:cybermax-dexter/sdl2-backport  # for ubuntu < 19
+sudo apt update
+sudo apt install --install-recommends wine-stable
+```
