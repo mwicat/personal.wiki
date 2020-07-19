@@ -468,8 +468,7 @@ print f.args['three']
 ### Encode url query
 
 ```python
-import urllib
-urllib.urlencode(q)
+urllib.parse.urlencode(f)
 ```
 
 ### Parse html
