@@ -92,3 +92,8 @@ or
 ```
 export AWS_CA_BUNDLE=
 ```
+
+## CloudWatch
+
+- https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/cloudwatch_concepts.html
+- https://grafana.com/docs/grafana/latest/features/datasources/cloudwatch/
