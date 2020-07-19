@@ -207,3 +207,64 @@ app.exec_()
 ## package deploy exe dmg
 
 - https://www.learnpyqt.com/courses/packaging-and-distribution/packaging-pyqt5-apps-fbs/
+
+## QWebPage javascript callback
+
+```python
+from PyQt4 import QtCore, QtGui, QtWebKit
+
+class MyDialog(QtGui.QMainWindow):
+
+    def __init__(self):
+        super(MyDialog, self).__init__()
+        self.setWindowTitle("QWebView JavaScript Events")
+
+        web_view = QtWebKit.QWebView(self)
+        web_view.setHtml("""
+            <html>
+                <body>
+                    <input type="text" name="text1"/><br/>
+                    <input type="text" name="text2"/><br/>
+                    <input type="submit" value="OK"/>
+                </body>
+            </html>""")
+        self.setCentralWidget(web_view)
+
+        main_frame = web_view.page().mainFrame()
+        main_frame.addToJavaScriptWindowObject("MainWindow", self)
+
+        doc_element = main_frame.documentElement()
+        doc_element.evaluateJavaScript("""
+            function isTextElement(el) {
+                return el.tagName == "INPUT" && el.type == "text";
+            }
+            this.addEventListener("DOMFocusIn", function(e) {
+                if (isTextElement(e.target)) {
+                    MainWindow.handleFocusIn(e.target.name);
+                }
+            }, false);
+            this.addEventListener("DOMFocusOut", function(e) {
+                if (isTextElement(e.target)) {
+                    MainWindow.handleFocusOut(e.target.name);
+                }
+            }, false)
+        """)
+
+        self.resize(300, 150)
+
+    @QtCore.pyqtSlot(QtCore.QVariant)
+    def handleFocusIn(self, element_name):
+        QtGui.QMessageBox.information(
+            self, "HTML Event", "Focus In: " + element_name)
+
+    @QtCore.pyqtSlot(QtCore.QVariant)
+    def handleFocusOut(self, element_name):
+        QtGui.QMessageBox.information(
+            self, "HTML Event", "Focus Out: " + element_name)
+
+
+app = QtGui.QApplication([])
+dialog = MyDialog()
+dialog.show()
+app.exec_()
+```
