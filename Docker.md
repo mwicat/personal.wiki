@@ -142,3 +142,16 @@ sudo apt install ./dive_0.9.2_linux_amd64.deb
 dive image:tag
 ```
 
+## Create system user
+
+
+```bash
+RUN adduser \
+    --gecos '' \
+    --disabled-password \
+    --no-create-home \
+    --system \
+    --home /nonexistent \
+    --shell /usr/sbin/nologin \
+    vcache
+```
