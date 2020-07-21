@@ -71,3 +71,13 @@ SHOW SLAVE STATUS\G
 ```
 SHOW SLAVE HOSTS;
 ```
+
+## Log queries to file
+
+/etc/mysql/my.cnf
+
+```
+[mysqld]
+general_log_file        = /var/log/mysql/mysql.log
+general_log             = 1
+```
