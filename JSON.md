@@ -1,3 +1,17 @@
+## Query 
+
+```
+sudo apt install jq
+```
+
+- https://programminghistorian.org/en/lessons/json-and-jq
+
+### For each key in document, extract mappings/doc/properties/tags
+
+```
+cat document.json | jq '.[] | .mappings.doc.properties.tags
+```
+
 ## Canonical representation (with sort keys)
 
 ```
