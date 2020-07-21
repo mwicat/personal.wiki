@@ -132,6 +132,12 @@ cindex /path/dir
 csearch 'my pattern'
 ```
 
+## Add utility user 
+
+```bash
+adduser --gecos '' --disabled-password --no-create-home --home /nonexistent --shell /usr/sbin/nologin user1
+```
+
 ## Limit user to sftp
 
 https://www.howtoforge.com/restricting-users-to-sftp-plus-setting-up-chrooted-ssh-sftp-debian-squeeze
