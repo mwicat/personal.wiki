@@ -97,3 +97,10 @@ from django.core import serializers
 for deserialized_object in serializers.deserialize("json", data):
     deserialized_object.save()
 ```
+
+## Test database
+
+```python
+from django.db import connections
+for conn in connections: print(conn, connections[conn].settings_dict)
+```
