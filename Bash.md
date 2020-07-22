@@ -33,12 +33,13 @@ realpath filename
 ## User prompt
 
 ```bash
-read -p "OK? (Y/n): " -r
+echo "About to upload contents of ETL_LOG_PATH_PATTERN to elastcisearch index"
+read -p "OK? (y/N): " -r
 echo
-if ! [[ $REPLY =~ ^[Nn]$ ]]
+if ! [[ $REPLY =~ ^[Yy]$ ]]
 then
-    echo "ok!"
-    exit
+  echo exit
+  exit 1
 fi
 ```
 
