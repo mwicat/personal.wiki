@@ -39,9 +39,22 @@ output {
 }
 ```
 
+## Elasticsearch
+
+```ruby
+output {
+    elasticsearch {
+        hosts => ["localhost:9200"]
+        index => "myindex-%{+YYYY.MM.dd}"
+        user => "myuser"
+        password => "mypass"
+    }
+}
+```
+
 ## Drop event
 
-```
+```ruby
         if !([loglevel] == "WARN" or [loglevel] == "ERROR") {
             drop {}
         }
