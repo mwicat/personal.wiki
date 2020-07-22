@@ -103,3 +103,4 @@ export AWS_CA_BUNDLE=
 
 - https://logz.io/blog/aws-elb-log-analysis/
 - https://github.com/vigeek/aws-elb-logs-to-logstash/blob/master/logstash/aws-loadbalancer-logs.conf
+- https://gist.github.com/mwicat/be8893559c9ebd3fdd4fed6fa333c4b8
