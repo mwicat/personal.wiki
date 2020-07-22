@@ -5,9 +5,10 @@ wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add
 sudo apt-get install apt-transport-https
 echo "deb https://artifacts.elastic.co/packages/7.x/apt stable main" | sudo tee -a /etc/apt/sources.list.d/elastic-7.x.list
 sudo apt-get update && sudo apt-get install logstash
-/usr/share/logstash/bin/logstash -f logstash.conf
+```
 
-sudo /usr/share/logstash/bin/logstash-plugin install logstash-codec-gzip_lines
+```bash
+sudo /usr/share/logstash/bin/logstash -f logstash.conf
 ```
 
 ## GELF
