@@ -340,3 +340,10 @@ sudo add-apt-repository ppa:cybermax-dexter/sdl2-backport  # for ubuntu < 19
 sudo apt update
 sudo apt install --install-recommends wine-stable
 ```
+
+## OOM killer
+
+```
+echo 1 | sudo tee /proc/sys/vm/oom_kill_allocating_task
+echo 1 | sudo tee -a /etc/sysctl.conf
+```
