@@ -6,4 +6,4 @@ File -> Settings ( Ctrl + Alt + S ), then Editor -> Code Style : To follow PEP-8
 
 ## List functions
 
-- https://www.jetbrains.com/help/pycharm/viewing-structure-of-a-source-file.html - cmd+7
+- https://www.jetbrains.com/help/pycharm/viewing-structure-of-a-source-file.html - alt+7 / cmd+7
