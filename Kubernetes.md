@@ -25,6 +25,14 @@ sudo apt-get install -y kubectl
 curl -LO https://storage.googleapis.com/kubernetes-release/release/`curl -s https://storage.googleapis.com/kubernetes-release/release/stable.txt`/bin/linux/amd64/kubectl
 ```
 
+### commands
+
+```
+minikube kubectl get componentstatuses
+minikube kubectl get nodes
+minikube kubectl describe nodes minikube
+```
+
 ## helm
 
 ### debian
@@ -50,4 +58,13 @@ chmod 700 get_helm.sh
 ```
 curl -Lo skaffold https://storage.googleapis.com/skaffold/releases/latest/skaffold-linux-amd64
 sudo install skaffold /usr/local/bin/
+```
+
+## UI
+
+https://kubernetes.io/docs/tasks/access-application-cluster/web-ui-dashboard/
+
+```
+minikube kubectl apply -- -f https://raw.githubusercontent.com/kubernetes/dashboard/v2.0.0/aio/deploy/recommended.yaml
+minikube kubectl proxy
 ```
