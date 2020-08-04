@@ -9,6 +9,8 @@ sudo install minikube /usr/local/bin/
 
 ## kubectl
 
+- https://kubernetes.io/docs/reference/kubectl/cheatsheet/
+
 ### debian
 
 ```bash
