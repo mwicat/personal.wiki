@@ -22,6 +22,12 @@ kubectl -n myns get pods
 kubectl get pods -A -o wide
 ```
 
+## list services
+
+```
+kubectl get services
+```
+
 ## list contexts
 
 ```
