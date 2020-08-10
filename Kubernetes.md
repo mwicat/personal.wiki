@@ -40,6 +40,12 @@ kubectl delete deployment.apps/simple-deployment service/simple-service
 kubectl get services
 ```
 
+## list ingress
+
+```
+kubectl get ingress
+```
+
 ## list contexts
 
 ```
