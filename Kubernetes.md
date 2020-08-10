@@ -4,10 +4,22 @@
 kubectl get namespace
 ```
 
-## current context
+## get current context
 
 ```
 kubectl config current-context
+```
+
+## list contexts
+
+```
+kubectl config get-contexts
+```
+
+## set current context
+
+```
+kubectl config use-context my-cluster-name 
 ```
 
 ## minikube
