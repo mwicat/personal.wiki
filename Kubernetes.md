@@ -1,3 +1,9 @@
+## list namespaces
+
+```
+kubectl get namespace
+```
+
 ## minikube
 
 - https://kubernetes.io/docs/setup/learning-environment/minikube/
