@@ -22,6 +22,18 @@ kubectl -n myns get pods
 kubectl get pods -A -o wide
 ```
 
+## get all everything
+
+```
+kubectl get all
+```
+
+## delete
+
+```
+kubectl delete deployment.apps/simple-deployment service/simple-service
+```
+
 ## list services
 
 ```
