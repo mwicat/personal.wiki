@@ -4,6 +4,12 @@
 kubectl get namespace
 ```
 
+## current context
+
+```
+kubectl config current-context
+```
+
 ## minikube
 
 - https://kubernetes.io/docs/setup/learning-environment/minikube/
