@@ -34,6 +34,12 @@ kubectl get services
 kubectl config get-contexts
 ```
 
+## list clusters
+
+```
+kubectl config get-clusters
+```
+
 ## set current context
 
 ```
