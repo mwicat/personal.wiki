@@ -1,13 +1,25 @@
 ## list namespaces
 
 ```
-kubectl get namespace
+kubectl get namespace --show-labels
 ```
 
 ## get current context
 
 ```
 kubectl config current-context
+```
+
+## get pods in namespace
+
+```
+kubectl -n myns get pods
+```
+
+## get all pods
+
+```
+kubectl get pods -A -o wide
 ```
 
 ## list contexts
