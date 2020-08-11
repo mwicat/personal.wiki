@@ -268,3 +268,7 @@ dialog = MyDialog()
 dialog.show()
 app.exec_()
 ```
+
+## Embed qt console
+
+https://gist.github.com/pberkes/5266744
