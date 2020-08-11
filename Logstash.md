@@ -64,4 +64,4 @@ output {
 
 ## Patterns
 
-https://github.com/elasticsearch/logstash/blob/1.3.x/patterns/grok-patterns
+- https://github.com/elastic/logstash/blob/1.4/patterns/grok-patterns
