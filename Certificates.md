@@ -68,6 +68,10 @@ nmap -p 443 --script ssl-cert gnupg.org
 ## Show supported ciphers
 
 ```
+nmap -p 443 --script ssl-enum-ciphers domain
+```
+
+```
 nmap -p 443 --script ssl-enum-ciphers --script-args tls.servername=mydomain.net domain_or_ip
 ```
 
