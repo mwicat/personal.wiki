@@ -15,6 +15,32 @@ sendmidi dev 'IAC Driver Bus 1' ch 1 cc 80 127
 ```
 receivemidi dev 'IAC Driver Bus 1'
 ```
+## Send sysex
+
+```python
+import sys
+
+import mido
+from mido import Message
+
+if len(sys.argv) < 2:
+    inputs = mido.get_output_names()
+    for x in inputs:
+        print(x)
+    sys.exit(1)
+
+out_port_id = sys.argv[1]
+
+port = mido.open_output(out_port_id)
+
+def send(fname):
+    data = open(fname, 'rb').read()[1:-1]
+    msg = Message('sysex', data=data)
+    port.send(msg)
+
+
+send('sys1')
+```
 
 ## RtMidi
 
