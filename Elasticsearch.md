@@ -1,3 +1,5 @@
+- https://www.elastic.co/blog/why-am-i-seeing-bulk-rejections-in-my-elasticsearch-cluster
+
 ## Show cluster health in kibana
 
 - https://kibana/app/monitoring#/elasticsearch
