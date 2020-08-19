@@ -1,4 +1,5 @@
 - https://www.elastic.co/blog/why-am-i-seeing-bulk-rejections-in-my-elasticsearch-cluster
+- https://www.elastic.co/blog/how-many-shards-should-i-have-in-my-elasticsearch-cluster
 
 ## Show cluster health in kibana
 
