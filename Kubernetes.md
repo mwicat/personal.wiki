@@ -12,21 +12,19 @@ kubectl config current-context
 kubectl config use-context my-cluster-name 
 ```
 
-
 ## list contexts
 
 ```
 kubectl config get-contexts
 ```
 
-# Other
+# Pod
 
-## list namespaces
+## run shell in pod container
 
 ```
-kubectl get namespace --show-labels
+kubectl exec -it pod-name -- /bin/bash
 ```
-
 
 ## get pods in namespace
 
@@ -38,6 +36,14 @@ kubectl -n myns get pods
 
 ```
 kubectl get pods -A -o wide
+```
+
+# Other
+
+## list namespaces
+
+```
+kubectl get namespace --show-labels
 ```
 
 ## get all everything
