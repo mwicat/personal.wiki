@@ -1,14 +1,32 @@
-## list namespaces
-
-```
-kubectl get namespace --show-labels
-```
+# Context
 
 ## get current context
 
 ```
 kubectl config current-context
 ```
+
+## set current context
+
+```
+kubectl config use-context my-cluster-name 
+```
+
+
+## list contexts
+
+```
+kubectl config get-contexts
+```
+
+# Other
+
+## list namespaces
+
+```
+kubectl get namespace --show-labels
+```
+
 
 ## get pods in namespace
 
@@ -46,22 +64,10 @@ kubectl get services
 kubectl get ingress
 ```
 
-## list contexts
-
-```
-kubectl config get-contexts
-```
-
 ## list clusters
 
 ```
 kubectl config get-clusters
-```
-
-## set current context
-
-```
-kubectl config use-context my-cluster-name 
 ```
 
 ## minikube
