@@ -1,3 +1,8 @@
+## Send test metric to graphite
+
+```echo "local.random.diceroll 4 $(date +%s)" | nc server 2003```
+
+
 ## Send test metric to graphite via local statsd
 
 ```echo "deploys.test.myservice:1|c" | nc -w 1 -u localhost 8125```
