@@ -49,6 +49,8 @@ vagrant ssh
 
 ## Vagrantfile
 
+vagrant-vbguest is a Vagrant plugin which automatically installs the host's VirtualBox Guest Additions on the guest system.
+
 ```bash
 vagrant plugin install vagrant-vbguest
 ```
