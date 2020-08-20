@@ -11,6 +11,12 @@
 
 ```whisper-dump.py  /opt/graphite/storage/whisper/mymetric/counters/nginx/response/200/count.wsp```
 
+## Grep metric for values
+
+```
+wget -q -O- 'http://myhost/render/?target=mymetric.count&format=csv'  | egrep ',1000.0'
+```
+
 ## Show last 10 values for metric in console
 
 ```curl 'http://myhost/render/?target=mymetric.counters.nginx.response.200.count&format=csv' -s | tail -10```
