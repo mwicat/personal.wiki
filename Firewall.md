@@ -18,3 +18,15 @@ https://help.ubuntu.com/community/UFW
 ```
 sudo ufw status verbose
 ```
+
+## enable
+
+```
+sudo ufw enable
+```
+
+## GUI
+
+```
+sudo apt install gufw
+```
