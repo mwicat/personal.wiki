@@ -98,7 +98,7 @@ for deserialized_object in serializers.deserialize("json", data):
     deserialized_object.save()
 ```
 
-## Test database
+## Show database configurations
 
 ```python
 from django.db import connections
