@@ -18,6 +18,13 @@ sudo chown proxy /etc/squid/passwd
 sudo htpasswd /etc/squid/passwd proxyuser
 ```
 
+## Verify password
+
+```
+/usr/lib/squid/basic_ncsa_auth /etc/squid/passwd
+proxyuser proxypass
+```
+
 Backup default config file:
 
 ```
