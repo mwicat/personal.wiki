@@ -15,7 +15,7 @@ Add user and password
 ```
 sudo touch /etc/squid/passwd
 sudo chown proxy /etc/squid/passwd
-sudo htpasswd /etc/squid/passwd operaproxy
+sudo htpasswd /etc/squid/passwd proxyuser
 ```
 
 Backup default config file:
@@ -51,3 +51,9 @@ http_port 8888
 * ```forwarded_for delete```: remove the forwarded_for http header which would expose your source to the destination
 * ```via off```: remove more headers to avoid exposing the source.
 * ```http_port 8888```: port 8888 is used for proxy. You can choose any port.
+
+## Test
+
+```
+curl -U proxyuser:proxypass -x http://yourserver.com:8888/ -I ifconfig.me
+```
