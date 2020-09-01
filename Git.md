@@ -1,4 +1,11 @@
-# Fetch remote branch
+# Show branches tree
+
+```
+sudo apt install git-extras
+git-show-tree
+```
+
+## Fetch remote branch
 
 ```bash
 git fetch
