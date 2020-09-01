@@ -1,3 +1,8 @@
+## Wait for another service
+
+- https://cloudonaut.io/how-to-dockerize-your-python-django-application-for-aws-fargate/
+- https://raw.githubusercontent.com/vishnubob/wait-for-it/master/wait-for-it.sh
+
 ## Pull from registry and run command
 
 ```bash
