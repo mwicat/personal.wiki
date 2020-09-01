@@ -1,3 +1,13 @@
+## Install
+
+```
+sudo apt-get install gnupg2
+wget https://repo.percona.com/apt/percona-release_latest.$(lsb_release -sc)_all.deb
+sudo dpkg -i percona-release_latest.$(lsb_release -sc)_all.deb
+sudo percona-release setup ps57
+sudo apt-get install percona-server-server-5.7 percona-server-client-5.7
+```
+
 ## Add access
 
 ```sql
