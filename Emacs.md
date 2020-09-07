@@ -6,9 +6,13 @@ C-u M-| command RET
 
 ## Startup configuration
 
-``sudo apt-get install cvs subversion git bzr texinfo slime build-essential``
+```
+sudo apt-get install cvs subversion git bzr texinfo slime build-essential
+```
 
-``emacs_user_dir=~/.emacs.d/`whoami```
+```
+emacs_user_dir=~/.emacs.d/`whoami
+```
 
 ### Starter-kit
 
