@@ -1,3 +1,9 @@
+## Replace region with command output
+
+```
+C-u M-| command RET
+```
+
 ## Startup configuration
 
 ``sudo apt-get install cvs subversion git bzr texinfo slime build-essential``
