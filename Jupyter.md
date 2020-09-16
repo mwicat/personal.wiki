@@ -17,7 +17,9 @@ import numpy as np
 
 ```python
 x = np.linspace(-1, 2, 100)
-y = np.exp(x)
+
+pwr = 1/3.
+def f(x): return np.pow(x, pwr)
 
 plt.figure()
 plt.plot(x, y)
