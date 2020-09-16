@@ -16,11 +16,21 @@ import numpy as np
 ```
 
 ```python
-x = np.linspace(-1, 2, 100)
+minpar = 0
+maxpar = 1
+numsamples = 100
 
-pwr = 1/3.
-def f(x): return np.pow(x, pwr)
+minval = 1
+maxval = 5
+
+pars = np.linspace(minpar, maxpar, numsamples)
+vals = np.linspace(minval, maxval, numsamples)
+
+pwr = 4.
+def par2val(par): return minval + (maxval - minval) * np.power(par, pwr)
+def val2par(val): return ((val - minval) / (maxval - minval)) ** (1/pwr)
 
 plt.figure()
-plt.plot(x, y)
+plt.plot(pars, par2val(pars))
+plt.plot(vals, val2par(vals))
 ```
