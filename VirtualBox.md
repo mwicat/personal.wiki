@@ -1,3 +1,9 @@
+## Linux guest fix resolution etc.
+
+```
+sudo apt-get install virtualbox-dkms 
+```
+
 ## Mount image on osx
 
 disable sip: reboot, cmd+r, terminal, `csrutil disable`
