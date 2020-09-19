@@ -1,5 +1,7 @@
 ## Mount image on osx
 
+disable sip: reboot, cmd+r, terminal, `csrutil disable`
+
 ```
 diskutil list
 VBoxManage internalcommands createrawvmdk -filename ~/VirtualBox\ VMs/linux.vmdk -rawdisk /dev/disk4
