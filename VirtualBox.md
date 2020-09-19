@@ -1,7 +1,7 @@
 ## Linux guest fix resolution etc.
 
 ```
-sudo apt-get install virtualbox-dkms 
+sudo apt-get install virtualbox-guest-dkms 
 ```
 
 ## Mount image on osx
