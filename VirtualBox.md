@@ -1,5 +1,10 @@
 ## Mount image on osx
 
+```
+diskutil list
+VBoxManage internalcommands createrawvmdk -filename ~/VirtualBox\ VMs/linux.vmdk -rawdisk /dev/disk4
+```
+
 - https://github.com/osxfuse/osxfuse/releases
 
 ```
