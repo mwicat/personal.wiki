@@ -5,6 +5,9 @@
 ## Debug local dns
 
 ```
+sudo -s
+systemctl stop systemd-resolved
+sudo SYSTEMD_LOG_LEVEL=debug /lib/systemd/systemd-resolved
 ```
 
 ## dnsmasq
@@ -28,12 +31,6 @@ log-facility=/tmp/dnsmasq.log
 ```
 
 ## Debug queries
-
-```
-sudo -s
-systemctl stop systemd-resolved
-sudo SYSTEMD_LOG_LEVEL=debug /lib/systemd/systemd-resolved
-```
 
 ```
 dig @127.0.0.1 -p 53 google.com
