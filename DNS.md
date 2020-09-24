@@ -18,6 +18,10 @@ vi /etc/dnsmasq.conf
 ```
 
 ```
+port=53
+interface=eno1
+listen-address=yourip
+bind-interfaces
 log-dhcp
 log-queries
 log-facility=/tmp/dnsmasq.log
