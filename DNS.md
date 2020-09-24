@@ -2,6 +2,27 @@
 
 - https://whatsmydns.net/#A/www.yourdomain.com
 
+## Debug local dns
+
+```
+```
+
+## dnsmasq
+
+```
+sudo apt install dnsmasq
+```
+
+```
+vi /etc/dnsmasq.conf
+```
+
+```
+log-dhcp
+log-queries
+log-facility=/tmp/dnsmasq.log
+```
+
 ## Debug queries
 
 ```
