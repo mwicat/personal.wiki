@@ -60,6 +60,16 @@ sudo chmod +x /usr/local/bin/ecs-cli
 ecs-cli logs --timestamps --follow --cluster yourcluster --task-id yourtaskid
 ```
 
+## EC2 ECS
+
+```
+sudo status ecs
+```
+
+```
+sudo cat /var/log/ecs/ecs-agent.log
+```
+
 ## S3
 
 ### List buckets
