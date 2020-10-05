@@ -14,10 +14,18 @@ sudo apt-get install percona-server-server-5.7 percona-server-client-5.7
 GRANT ALL PRIVILEGES ON database.* TO 'newuser'@'localhost';
 ```
 
-## Show access
+## Show access / list users
 
 ```sql
 select Host, User from mysql.user;
+```
+
+```bash
+sudo apt install percona-toolkit
+```
+
+```
+pt-show-grants
 ```
 
 ## Duplicate row
