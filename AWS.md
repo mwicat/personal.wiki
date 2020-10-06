@@ -70,6 +70,13 @@ sudo status ecs
 sudo cat /var/log/ecs/ecs-agent.log
 ```
 
+restart ecs
+
+```
+sudo rm /var/lib/ecs/data/*
+sudo restart ecs
+```
+
 ## S3
 
 ### List buckets
