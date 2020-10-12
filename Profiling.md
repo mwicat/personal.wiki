@@ -6,6 +6,11 @@ sudo pip3 install pyprof2calltree
 pyprof2calltree -i view.prof -k
 ```
 
+1.1 What is the difference between 'Incl.' and 'Self'?
+These are cost attributes for functions regarding some event type. As functions can call each other, it makes sense to distinguish the cost of the function itself ('Self Cost') and the cost including all called functions ('Inclusive Cost'). 'Self' is sometimes also referred to as 'Exclusive' costs.
+
+So e.g. for main(), you will always have a inclusive cost of almost 100%, whereas the self cost is neglectable when the real work is done in another function.
+
 ## profile code
 
 ```bash
