@@ -6,6 +6,34 @@ sudo pip3 install pyprof2calltree
 pyprof2calltree -i view.prof -k
 ```
 
+The "All Callers" tab columns should represent the following:
+
+Incl.: The number of instructions that this function generated as a whole broken down by each caller. Because callers are a hierarchy (hence the distance column) there may be several that have the same value if your call stack is deep.
+
+Distance: How many function calls separated is the selected line from the function that is selected in the Flat Profile panel.
+
+Called: The number of time the Caller called the a function that ultimately led to the execution of the selected function).
+
+Caller: The function that directly called or called another caller of your selected function (as determined by Distance).
+
+The Callers tab is more straightforward. It shows the functions that have a distance of 1 from your selected function. In other words, these are the functions that directly invoke your selected function.
+
+Ir: The number of instructions executed in total by the selected function after being called by this caller.
+
+Ir per call: The number of instructions executed per call.
+
+Count: The number of times the selected function was called by the caller.
+
+Caller: The function that directly called the selected function.
+
+For Events, see this page for the handbook. I suspect that if you didn't define your own types all you should see is "Instruction Fetch" and possibly "Cycle Estimation." The quick breakdown on these columns is as follows:
+
+Incl.: Again the total instructions performed by this function and all functions it calls beneath it.
+
+Self: The instructions performed exclusively by this function. This counter only tracks instructions used by this function, not any instruction used by functions that are called by this function.
+
+Short and Formula: These columns are used when defining a custom Event Type. Yours should either be blank or very short (like CEst = Ir) unless you end up defining your own Types.
+
 1.1 What is the difference between 'Incl.' and 'Self'?
 These are cost attributes for functions regarding some event type. As functions can call each other, it makes sense to distinguish the cost of the function itself ('Self Cost') and the cost including all called functions ('Inclusive Cost'). 'Self' is sometimes also referred to as 'Exclusive' costs.
 
