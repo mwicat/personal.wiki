@@ -1,3 +1,10 @@
+## profiler gui (best)
+
+```
+sudo pip3 install snakeviz
+snakeviz view.prof
+```
+
 ## profiler gui
 
 ```
