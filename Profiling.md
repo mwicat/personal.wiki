@@ -1,3 +1,22 @@
+## timing decorator
+
+```python
+def timing_val(func):
+    @wraps(func)
+    def wrapper(*arg, **kw):
+        t1 = time.time()
+        res = func(*arg, **kw)
+        t2 = time.time()
+        print(
+            func.__name__, str(arg), str(kw), 'call took', (t2 - t1), 'seconds',
+            file=sys.stderr)
+        return res
+    return wrapper
+
+import django.core.management
+django.core.management.call_command = timing_val(django.core.management.call_command)
+```
+
 ## profiler gui (best)
 
 ```
