@@ -42,7 +42,12 @@ ansible-playbook -i inventories/production site.yml --limit host1,host2
 ansible-inventory --list
 ```
 
+
 ## Run command on host
+
+```
+ansible -i inventories/test myhost -a ls
+```
 
 ```bash
 ansible localhost -a 'uname'
