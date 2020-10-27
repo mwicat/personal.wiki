@@ -1,3 +1,9 @@
+## Docker container as alias
+
+```
+alias aws='docker run --rm -it -v ~/.aws:/root/.aws -v $(pwd):/aws amazon/aws-cli'
+```
+
 ## Wait for another service
 
 - https://cloudonaut.io/how-to-dockerize-your-python-django-application-for-aws-fargate/
