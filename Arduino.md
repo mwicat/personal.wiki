@@ -1,0 +1,23 @@
+## Attach switch to interrupt
+
+```c
+#define PinInt1 23
+
+void setup() {
+  Serial.begin(115200);
+  pinMode(PinInt1, INPUT_PULLUP); // sets the digital pin as output
+  attachInterrupt(PinInt1, isrService, FALLING); // interrrupt 1 is data ready
+}
+
+void loop()
+{
+  delay(1000);
+  Serial.println("Running");
+}
+
+// watermark generates this interrupt
+void isrService()
+{
+  Serial.println("At ISR0");
+}
+```
