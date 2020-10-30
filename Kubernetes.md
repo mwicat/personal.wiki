@@ -6,16 +6,16 @@
 kubectl config current-context
 ```
 
-## set current context
-
-```
-kubectl config use-context my-cluster-name 
-```
-
 ## list contexts
 
 ```
 kubectl config get-contexts
+```
+
+## set current context
+
+```
+kubectl config use-context my-cluster-name 
 ```
 
 # Pod
