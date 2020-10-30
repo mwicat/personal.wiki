@@ -26,6 +26,12 @@ kubectl config use-context my-cluster-name
 kubectl -n myns get pods
 ```
 
+## get pod info
+
+```
+kubectl get pod -o yaml my-pod-name | pygmentize
+```
+
 ## run shell in pod container
 
 ```
