@@ -20,16 +20,16 @@ kubectl config use-context my-cluster-name
 
 # Pod
 
+## get pods in namespace (get namespace from get-contexts)
+
+```
+kubectl -n myns get pods
+```
+
 ## run shell in pod container
 
 ```
 kubectl exec -it pod-name -- /bin/bash
-```
-
-## get pods in namespace
-
-```
-kubectl -n myns get pods
 ```
 
 ## get all pods
