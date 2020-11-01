@@ -30,6 +30,14 @@ pyenv install 3.8.0
 pyenv global 3.8.0
 ```
 
+### Local directory - creates file ``.python-version``
+
 ```
 pyenv local 3.7.0
+```
+
+### Shell specific
+
+```
+pyenv shell 3.7.0
 ```
