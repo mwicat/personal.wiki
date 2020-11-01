@@ -20,6 +20,14 @@ pyenv versions
 
 ## Install version
 
+macos:
+
+```
+PYTHON_CONFIGURE_OPTS="--enable-framework" pyenv install 3.4.3
+```
+
+rest:
+
 ```
 pyenv install 3.8.0
 ```
