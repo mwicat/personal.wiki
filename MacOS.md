@@ -242,3 +242,15 @@ sudo /Applications/Install\ macOS\ Mojave.app/Contents/Resources/createinstallme
 ## Install macbook camera linux
 
 https://gist.github.com/mwicat/870741e41a77eff83bf5e9bfa724f442
+
+## Generate dmg
+
+```
+npm install -g appdmg
+```
+
+```
+appdmg spec.json dmgifle.dmg
+```
+
+Example: https://github.com/mwicat/BigRedRecorder/tree/master/installer/mac
