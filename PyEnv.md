@@ -26,6 +26,14 @@ pyenv install 3.8.0
 
 ## Set version
 
+### Set python to system one
+
+```
+pyenv local system
+```
+
+### Set global version
+
 ```
 pyenv global 3.8.0
 ```
