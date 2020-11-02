@@ -7,7 +7,7 @@ pip3 install pyinstaller
 This one creates `app.spec`:
 
 ```
-pyinstaller --windowed app.py
+pyinstaller -y -n PySideTest -i assets/icon.icns --windowed app.py 
 ```
 
 This one uses `app.spec`:
