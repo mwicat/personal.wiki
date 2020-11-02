@@ -1,3 +1,5 @@
+https://blog.aaronhktan.com/posts/2018/05/14/pyqt5-pyinstaller-executable
+
 ## PyInstaller
 
 ```
