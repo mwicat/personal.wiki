@@ -16,12 +16,14 @@ This one uses `app.spec`:
 pyinstaller app.spec
 ```
 
+### Convert png to icns (required icon format by MacOS)
+
 ```
 npm install png2icns -g
 png2icns file.icns file.png
 ```
 
-### Debian .deb
+## Create Debian .deb
 
 ```
 sudo apt-get install python-stdeb
