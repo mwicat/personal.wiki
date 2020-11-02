@@ -163,13 +163,6 @@ if __name__ == '__main__':
     parser.dispatch()
 ```
 
-### Debian package installation
-
-```
-sudo apt-get install python-stdeb
-sudo pypi-install my_package
-```
-
 ### IPython
 
 ``from IPython import embed; embed()``
