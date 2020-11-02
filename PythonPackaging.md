@@ -13,7 +13,7 @@ pyinstaller -y -n PySideTest -i assets/icon.icns --windowed app.py
 This one uses `app.spec`:
 
 ```
-pyinstaller app.spec
+pyinstaller -y app.spec
 ```
 
 ### Convert png to icns (required icon format by MacOS)
