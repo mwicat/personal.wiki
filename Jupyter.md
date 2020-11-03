@@ -17,7 +17,7 @@ jupyter notebook --notebook-dir=~/jupyter-notebooks
 ## Start
 
 ```
-juoyter notebook
+jupyter notebook
 ```
 
 ## Plotting
