@@ -1,16 +1,24 @@
+## Installation
 
 ```
 pip install jupyterlab ipympl
 ```
 
+## Set notebook directory
+
 ```
 jupyter notebook --generate-config
 ```
 
-in notebook
+```
+jupyter notebook --notebook-dir=~/jupyter-notebooks
+```
+
+## Plotting
 
 ```python
-%matplotlib inline
+%matplotlib widget
+
 import matplotlib.pyplot as plt
 import numpy as np
 ```
