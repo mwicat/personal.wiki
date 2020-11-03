@@ -14,6 +14,12 @@ jupyter notebook --generate-config
 jupyter notebook --notebook-dir=~/jupyter-notebooks
 ```
 
+## Start
+
+```
+juoyter notebook
+```
+
 ## Plotting
 
 ```python
