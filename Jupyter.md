@@ -20,6 +20,13 @@ jupyter notebook --notebook-dir=~/jupyter-notebooks
 jupyter notebook
 ```
 
+## Jupyterlab
+
+```
+jupyter labextension install @jupyter-widgets/jupyterlab-manager
+jupyter lab build
+```
+
 ## Plotting
 
 ```python
