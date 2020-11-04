@@ -122,9 +122,11 @@ minikube kubectl get nodes
 minikube kubectl describe nodes minikube
 ```
 
-## helm
+## Helm
 
-### debian
+### Install
+
+#### debian
 
 ```bash
 curl https://helm.baltorepo.com/organization/signing.asc | sudo apt-key add -
@@ -134,7 +136,7 @@ sudo apt-get update
 sudo apt-get install helm
 ```
 
-### generic
+#### generic
 
 ```
 curl -fsSL -o get_helm.sh https://raw.githubusercontent.com/helm/helm/master/scripts/get-helm-3
@@ -142,7 +144,14 @@ chmod 700 get_helm.sh
 ./get_helm.sh
 ```
 
-## skaffold
+### Add chart repository
+
+```
+helm repo add stable https://kubernetes-charts.storage.googleapis.com
+helm dependency build
+```
+
+## Skaffold
 
 ```
 curl -Lo skaffold https://storage.googleapis.com/skaffold/releases/latest/skaffold-linux-amd64
