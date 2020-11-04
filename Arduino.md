@@ -1,3 +1,13 @@
+## Arduino 
+
+- 10-bit ADC
+
+## Teensy
+
+3.6:
+- 25 Analog Inputs to 2 ADCs with 13 bits resolution
+- 2x DAC 12 bit
+
 ## Attach switch to interrupt
 
 ```c
