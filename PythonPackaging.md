@@ -1,5 +1,5 @@
-https://blog.aaronhktan.com/posts/2018/05/14/pyqt5-pyinstaller-executable
-https://www.learnpyqt.com/courses/packaging-and-distribution/packaging-pyqt5-pyside2-applications-windows-pyinstaller/
+- https://blog.aaronhktan.com/posts/2018/05/14/pyqt5-pyinstaller-executable
+- https://www.learnpyqt.com/courses/packaging-and-distribution/packaging-pyqt5-pyside2-applications-windows-pyinstaller/
 
 ## PyInstaller
 
