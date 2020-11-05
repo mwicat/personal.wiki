@@ -29,7 +29,7 @@ kubectl config set-context --current --namespace=mynamespace
 ## get pods in namespace (get namespace from get-contexts)
 
 ```
-kubectl -n myns get pods
+kubectl -n myns get pods --show-labels
 ```
 
 ## get pod info
@@ -47,7 +47,7 @@ kubectl exec -it pod-name -- /bin/bash
 ## get all pods
 
 ```
-kubectl get pods -A -o wide
+kubectl get pods -A -o wide --show-labels
 ```
 
 # Other
