@@ -18,6 +18,12 @@ kubectl config get-contexts
 kubectl config use-context my-cluster-name 
 ```
 
+## set namespace preference for current context
+
+```
+kubectl config set-context --current --namespace=mynamespace
+```
+
 # Pod
 
 ## get pods in namespace (get namespace from get-contexts)
