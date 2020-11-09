@@ -1,21 +1,27 @@
 ## TCP connection
 
-## Connect
+### Connect
 
 ```
 exec 5<>/dev/tcp/server/port
 ```
 
-## Send
+### Send
 
 ```
 echo -e "GET / HTTP/1.1\r\nHost: yahoo.com\r\nContent-Length: 0\r\n\r" >&5
 ```
 
-## Receive
+### Receive
 
 ```
 cat <&5
+```
+
+### Close
+
+```
+exec 5>&-
 ```
 
 ## Header
