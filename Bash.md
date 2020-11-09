@@ -3,7 +3,7 @@
 ## Connect
 
 ```
-exec 5<>"/dev/tcp/server/port"
+exec 5<>/dev/tcp/server/port
 ```
 
 ## Send
