@@ -166,3 +166,7 @@ RUN adduser \
     --shell /usr/sbin/nologin \
     vcache
 ```
+
+## Troubleshoot connectivity
+
+- https://gist.github.com/mwicat/ea89fa15abc07f196df790df988d89c7
