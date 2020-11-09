@@ -1,3 +1,9 @@
+# Terminal UI (Kui)
+
+```
+curl -sL https://raw.githubusercontent.com/IBM/kui/master/tools/install.sh | sh
+```
+
 # Context
 
 ## get current context
