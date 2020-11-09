@@ -1,3 +1,13 @@
+## Reformat current file
+
+Set textwidth for current buffer:
+
+```
+:setl tw=80
+```
+
+
+
 ## Tabs
 
 ```
