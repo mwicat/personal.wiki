@@ -30,7 +30,7 @@ kubectl config use-context my-cluster-name
 kubectl config set-context --current --namespace=mynamespace
 ```
 
-# Pod
+# Pods
 
 ## get pods in namespace (get namespace from get-contexts)
 
@@ -48,6 +48,12 @@ kubectl get pod -o yaml my-pod-name | pygmentize
 
 ```
 kubectl exec -it pod-name -- /bin/bash
+```
+
+## show events from pod (when it can't start f.ex.)
+
+```
+kubectl describe pod pod-name
 ```
 
 ## get all pods
