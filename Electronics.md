@@ -1,6 +1,13 @@
-## Simulator
+## Circuit design
 
-https://www.falstad.com/circuit/
+```
+sudo apt install kicad
+```
+
+## Circuit simulation
+
+- https://www.analog.com/en/design-center/design-tools-and-calculators/ltspice-simulator.html (offline)
+- https://www.falstad.com/circuit/ (online)
 
 ## Vactrol
 
