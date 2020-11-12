@@ -117,3 +117,22 @@ def test_division(example_input, expectation):
     with expectation:
         assert (6 / example_input) is not None
 ```
+
+## Coverage
+
+```
+sudo pip3 install pytest pytest-cov
+```
+
+### Terminal report
+
+```
+pytest --cov --cov-append --cov-report=term-missing src/
+```
+
+### HTML report
+
+```
+pytest --cov --cov-append --cov-report=html src/
+xdg-open htmlcov/index.html
+```
