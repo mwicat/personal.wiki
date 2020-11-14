@@ -8,6 +8,10 @@
 - 25 Analog Inputs to 2 ADCs with 13 bits resolution
 - 2x DAC 12 bit
 
+## I/O expand to 16 GPIO
+
+- https://www.best-microcontroller-projects.com/mcp23017.html
+
 ## Attach switch to interrupt
 
 ```c
