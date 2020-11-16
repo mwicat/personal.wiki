@@ -99,3 +99,12 @@ SHOW SLAVE HOSTS;
 general_log_file        = /var/log/mysql/mysql.log
 general_log             = 1
 ```
+
+### Show query statistics since last restart
+
+```
+show global status like "Com_select";
+show global status like "Com_update";
+show global status like "Com_insert";
+show global status like "Com_delete";
+```
