@@ -1,30 +1,11 @@
-
 ## XPath from command line
-
-### perl
-
-```
-sudo apt install libxml-xpath-perl
-```
-
-```
-xpath -q -e '//somenode/text()' test.xml 
-```
-
-### xmlstarlet
 
 ```
 sudo apt  install xmlstarlet
 ```
 
 ```
-xmlstarlet select --text --template --copy-of 'string(//root/level1/somechild/@foo)' file.xml
-```
-
-or
-
-```
-xmlstarlet select --text --template --match '//root/level1/somechild' --value-of '@foo' file.xml
+xmlstarlet select --text --template --match '//option' --value-of '@title' --nl file.xml
 ```
 
 ## ElementTree
