@@ -11,3 +11,9 @@ pipenv install '-e .'
 ```
 pipenv install -r requirements.txt
 ```
+
+## Custom mirror
+
+```
+pipenv install '-e .' --pypi-mirror https://yourmirror/root/addr
+```
