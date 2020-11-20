@@ -561,3 +561,11 @@ domains = [{'name' : d[0], 'sub': len(d) > 1} for d in domains]
 
 print(template.render(domains=domains))
 ```
+
+## Parse number with commas
+
+```python
+import locale
+locale.setlocale(locale.LC_ALL, '')
+locale.atof('100,050.23')
+```
