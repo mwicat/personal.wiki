@@ -1,0 +1,68 @@
+https://www.allaboutcircuits.com/textbook/experiments/chpt-3/rheostat-range-limiting/
+
+https://sound-au.com/
+
+## Symmetric/negative voltage
+
+- complementary negative for guitar pedal - ICL7660S
+
+- http://tagboardeffects.blogspot.com/2013/02/ne555-voltage-inverter.html
+- https://electronics.stackexchange.com/questions/472025/how-are-symmetrical-voltage-supplies-obtained-in-a-final-standalone-design
+- https://www.reddit.com/r/synthdiy/comments/azuw9j/is_it_possible_to_power_a_eurorack_module_with_a/
+- https://allegro.pl/oferta/przetwornica-napiecia-symetrycznego-12v-dc-dc-8923796614
+- https://allegro.pl/oferta/przetwornica-napiecia-symetrycznego-reg-3v-do-30v-9342378578
+- Przetwornica Inwerter napięcia ICL7660S 7660 DIP8
+
+## Offset voltage
+
+https://electronics.stackexchange.com/questions/275136/how-to-get-5-to-5v-with-ad5668
+
+## Mic preamp
+
+- http://www.tangible-technology.com/ipr/AE230/html/wk_6/hamptone_fet_scan.pdf
+
+## Filters
+
+- http://www.learningaboutelectronics.com/Articles/Low-pass-filter.php
+- http://www.ericarcher.net/wp-content/uploads/2014/07/9v-analog-diy-lpf.pdf
+- https://hackaday.com/2017/03/29/dont-fear-the-filter-cascading-sallen-keys/
+- https://electricdruid.net/cem3320-filter-designs/
+- https://electricdruid.net/product/as3320-vcf/
+- http://www.midimanuals.com/manuals/paia/ekx-20_exponential_voltage_controlled_filter/assembly_instructions/ekx-20_200dpi.pdf
+- http://guitar-fx-layouts.42897.x6.nabble.com/Korg-MS20-LP-HP-Filter-td31433.html
+
+## Voltage controlled resistor
+
+- photoresistor to voltage divider - https://www.societyofrobots.com/schematics_photoresistor.shtml
+- transistor, photo fet, vactrol - http://www.midibox.org/dokuwiki/doku.php?id=midiboxfx_-_midifiying_analog_gear
+- fet - https://www.edn.com/a-guide-to-using-fets-for-voltage-controlled-circuits-part-1/
+
+- https://store.synthrotek.com/Vac_Pak_Kit
+- https://donotfuckup.home.blog/2019/03/09/how-to-add-voltage-control-to-an-ehx-cathedral-clarifying-the-muff-wiggler-thread/
+
+
+NSL-32sr3 (PL)
+VTL5C1
+
+https://sound-au.com/project200.htm
+
+## CV
+
+- Offset - http://familjenronnberg.se/~niklas/diy/eurorack/cv-tools/
+
+http://blackaddr.com/expression-pedal-repair-and-mod/
+
+![](http://thesquarewaveparade.com/images/VtoR.jpg)
+
+## Arduino
+
+- https://github.com/tttapa/Control-Surface
+- http://thenorthwestenterprise.com/2018/05/10/ardruino-diy-midi-controller-for-cubase/
+- https://www.youtube.com/watch?v=5QBeKaVrWzw
+- https://medium.com/@monkeytypewritr/building-your-own-midi-fighter-406948137f8f
+
+## Piezo
+
+- http://scotthelmke.com/Mint-box-buffer.html
+- https://www.richardmudhar.com/blog/using-piezo-contact-mics-right/
+- https://knowledge.lom.audio/research/contact_mics
