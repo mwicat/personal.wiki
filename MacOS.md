@@ -224,6 +224,15 @@ networksetup -setmanual 'iPad USB' 192.168.33.1 255.255.255.0 192.168.33.1
 
 ## Wine
 
+```
+brew cask install xquartz
+brew tap homebrew/cask-versions
+brew cask install --no-quarantine wine-devel
+```
+
+### without brew
+
+- https://dl.bintray.com/xquartz/downloads/XQuartz-2.7.11.dmg
 - https://dl.winehq.org/wine-builds/macosx/download.html
 
 ## Java
