@@ -72,13 +72,30 @@ conn.close()
 
 ## Put data into DataFrame
 
+https://www.geeksforgeeks.org/creating-a-pandas-dataframe-using-list-of-tuples/
+
+## From list of tuples/list
+
+```python
+import pandas as pd 
+data = [('Peter', 18, 7), 
+        ('Riff', 15, 6), 
+        ('John', 17, 8), 
+        ('Michel', 18, 7), 
+        ('Sheli', 17, 5) ] 
+df = pd.DataFrame(data, columns =['Name', 'Age', 'Score']) 
+
+```
+
+## From list of namedtuple
 
 ```python
 from collections import namedtuple
+import pandas as pd
+
 User = namedtuple('User', 'user_id data_type count size')
 users = [User('user', 10, 20, 30) for _ in xrange(10)]
 
-import pandas as pd
 df = pd.DataFrame(users, columns=User._fields)
 df.to_pickle('storage.pkl')
 
