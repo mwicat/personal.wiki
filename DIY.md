@@ -40,11 +40,18 @@ https://electronics.stackexchange.com/questions/275136/how-to-get-5-to-5v-with-a
 
 ## Filters
 
+https://www.eddybergman.com/
+
+24db/oct
+- https://electricdruid.net/cem3320-filter-designs/
+- https://electricdruid.net/product/as3320-vcf/
+- https://syntaxis.com.pl/pl/filtry-sterowane-napieciem/11-as3320-vcf.html
+- https://www.eddybergman.com/2019/12/synthesizer-build-part-6-prophet-5.html
+- https://www.eddybergman.com/2020/03/synthesizer-build-part-23-digisound-80.html
+
 - http://www.learningaboutelectronics.com/Articles/Low-pass-filter.php
 - http://www.ericarcher.net/wp-content/uploads/2014/07/9v-analog-diy-lpf.pdf
 - https://hackaday.com/2017/03/29/dont-fear-the-filter-cascading-sallen-keys/
-- https://electricdruid.net/cem3320-filter-designs/
-- https://electricdruid.net/product/as3320-vcf/
 - http://www.midimanuals.com/manuals/paia/ekx-20_exponential_voltage_controlled_filter/assembly_instructions/ekx-20_200dpi.pdf
 - http://guitar-fx-layouts.42897.x6.nabble.com/Korg-MS20-LP-HP-Filter-td31433.html
 
