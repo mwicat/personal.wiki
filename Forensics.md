@@ -1,0 +1,5 @@
+## Hide history
+
+```
+unset HISTFILE
+```
