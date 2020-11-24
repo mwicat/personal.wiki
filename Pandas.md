@@ -1,6 +1,28 @@
-## Put data into DataFrame
+## Create DataFrame
 
 https://www.geeksforgeeks.org/creating-a-pandas-dataframe-using-list-of-tuples/
+
+### From CVS
+
+This infers headers from first line:
+
+```python
+import pandas as pd 
+data = pd.read_csv("filename.csv") 
+```
+
+### From CSV string
+
+```python
+data = '''
+1 5
+2 25
+3 50
+'''
+
+import pandas as pd 
+data = pd.read_csv(pd.compat.StringIO(data)) 
+```
 
 ## From list of tuples/list
 
@@ -42,27 +64,6 @@ df = pd.DataFrame( {'city':['London','London','Berlin','Berlin'], 'rent': [1000,
 ```
 df.iloc[n]
 ```
-
-## csv to DataFrame
-
-This infers headers from first line:
-
-```python
-import pandas as pd 
-data = pd.read_csv("filename.csv") 
-```
-
-```python
-data = '''
-1 5
-2 25
-3 50
-'''
-
-import pandas as pd 
-data = pd.read_csv(pd.compat.StringIO(data)) 
-```
-
 ## Add calculated column to dataframe
 
 ```python
