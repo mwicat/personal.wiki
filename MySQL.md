@@ -108,3 +108,22 @@ show global status like "Com_update";
 show global status like "Com_insert";
 show global status like "Com_delete";
 ```
+
+## Reset root password
+
+```
+service mysql stop
+mysqld_safe --skip-grant-tables &
+mysql
+```
+
+```sql
+UPDATE mysql.user SET Password=PASSWORD('new-password') WHERE User='root';
+FLUSH PRIVILEGES;
+exit;
+```
+
+```
+mysqladmin -u root -p shutdown
+service mysql start
+```
