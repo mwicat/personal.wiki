@@ -24,7 +24,7 @@ import pandas as pd
 data = pd.read_csv(pd.compat.StringIO(data)) 
 ```
 
-## From list of tuples/list
+### From list of tuples/list
 
 ```python
 import pandas as pd 
@@ -52,18 +52,12 @@ df.to_pickle('storage.pkl')
 df = pd.read_pickle('storage.pkl')
 ```
 
-## Create dataframe
-
-```python
-import pandas as pd
-df = pd.DataFrame( {'city':['London','London','Berlin','Berlin'], 'rent': [1000, 1400, 800, 1000]} )
-```
-
 ## Get nth row
 
 ```
 df.iloc[n]
 ```
+
 ## Add calculated column to dataframe
 
 ```python
@@ -78,7 +72,17 @@ engine = create_engine('sqlite:///%s' % args.file)
 df = pd.read_sql('storage', engine)
 ```
 
-## Groupby and top 10
+## Operations
+
+### Join
+
+- how = left|right|outer|inner
+
+```
+df.set_index('key').join(other.set_index('key'), how='left')
+```
+
+### Groupby and top 10
 
 ```
 data.groupby('Country').Country.count().sort_values(ascending=False).head(10)
@@ -120,5 +124,10 @@ for index, row in df.iterrows():
 
 ## Filter dataframe
 
-``df[(df.A == 1) & (df.D == 6)]``
-``df.query('a>0 and 0<b<2')``
+``python
+df[(df.A == 1) & (df.D == 6)]
+```
+
+```
+df.query('a>0 and 0<b<2')
+```
