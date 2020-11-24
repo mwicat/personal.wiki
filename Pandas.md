@@ -124,10 +124,10 @@ for index, row in df.iterrows():
 
 ## Filter dataframe
 
-``python
+```python
 df[(df.A == 1) & (df.D == 6)]
 ```
 
-```
+```python
 df.query('a>0 and 0<b<2')
 ```
