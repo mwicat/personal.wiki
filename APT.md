@@ -7,3 +7,13 @@
 ```
 apt-config dump 
 ```
+
+## Get package configuration selections
+
+```
+apt install debconf-utils
+```
+
+```
+debconf-get-selections | grep percona
+```
