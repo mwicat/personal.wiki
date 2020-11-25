@@ -153,3 +153,16 @@ ansible-galaxy list
     - /dir/dir1
     - /dir/dir2
 ```
+
+## User role with vars
+
+```
+---
+- hosts: all
+  roles:
+    - percona-server-tools
+  vars:
+    percona_server_tools_reset_root_password:
+      run: true
+      root_password: 'rootpass'
+```
