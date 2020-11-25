@@ -1,3 +1,10 @@
+## get info
+
+```
+kubectl version
+kubectl cluster-info
+```
+
 # Terminal UI (Kui)
 
 ```
