@@ -1,3 +1,10 @@
+## Check VM vs physical
+
+```
+sudo apt install dmidecode
+dmidecode
+```
+
 ## System info
 
 ```bash
