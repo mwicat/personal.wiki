@@ -8,6 +8,13 @@ sudo percona-release setup ps57
 sudo apt-get install percona-server-server-5.7 percona-server-client-5.7
 ```
 
+## Wipe
+
+```
+sudo apt-get remove --purge percona-server-server-5.6 percona-server-client-5.6 percona-server-common-5.6
+sudo apt-get install percona-server-server-5.6 percona-server-client-5.6 percona-server-common-5.6
+```
+
 ## Add access
 
 ```sql
