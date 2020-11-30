@@ -42,6 +42,12 @@ select group_concat(column_name order by ordinal_position) from information_sche
 INSERT INTO table (col1, col2, col3) SELECT col1, col2, col3  FROM table WHERE id = 1
 ```
 
+## Export databases
+
+```bash
+mysqldump -u root -p --databases db1 db2 > dbdump.sql
+```
+
 ## Export database tables
 
 ```bash
