@@ -12,6 +12,12 @@ or
 ansible-playbook webservers.yml
 ```
 
+## Install collection
+
+```
+ansible-galaxy collection install mysql.mysql_user
+```
+
 ## Use test inventory
 
 ```bash
