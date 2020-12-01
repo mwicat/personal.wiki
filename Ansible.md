@@ -83,6 +83,15 @@ ansible-playbook --become playbook.yml --check
 ansible-playbook --become playbook.yml
 ```
 
+## Debug playbook
+
+```
+- hosts: all
+  tasks:
+    - debug:
+        msg: task1
+```
+
 ## Run specific task
 
 ```bash
