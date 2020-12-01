@@ -1,5 +1,9 @@
 https://docs.ansible.com/ansible/latest/modules/list_of_all_modules.html
 
+## Special magic variables
+
+https://docs.ansible.com/ansible/latest/reference_appendices/special_variables.html
+
 ## Limit to group of hosts
 
 ```bash
