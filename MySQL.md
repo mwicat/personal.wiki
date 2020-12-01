@@ -94,7 +94,7 @@ mysqldump -t mydb mytable --no-create-db --no-create-info --complete-insert --si
 ## Show databases size in MB
 
 ```mysql
-SELECT table_schema AS db, SUM(data_length + index_length) / 1024 / 1024 AS size_mb FROM information_schema.TABLES GROUP BY table_schema order by size_in_mb desc;
+SELECT table_schema AS db, SUM(data_length + index_length) / 1024 / 1024 AS size_in_mb FROM information_schema.TABLES GROUP BY table_schema order by size_in_mb desc;
 ```
 
 ## Show tables size in MB
