@@ -113,6 +113,12 @@ SELECT database_name, table_name, index_name, ROUND(stat_value * @@innodb_page_s
 
 - https://dev.mysql.com/doc/refman/5.6/en/replication-howto-existingdata.html
 
+### Show replication info
+
+```
+cat /var/lib/mysql/master.info
+```
+
 ## Fix replication
 
 https://mariadb.com/kb/en/set-global-sql_slave_skip_counter/
