@@ -8,6 +8,13 @@ sudo percona-release setup ps57
 sudo apt-get install percona-server-server-5.7 percona-server-client-5.7
 ```
 
+## Lock database
+
+```
+FLUSH TABLES WITH READ LOCK
+UNLOCK TABLES;
+```
+
 ## Wipe
 
 ```
