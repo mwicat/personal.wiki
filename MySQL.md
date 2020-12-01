@@ -94,13 +94,19 @@ mysqldump -t mydb mytable --no-create-db --no-create-info --complete-insert --si
 ## Show databases size in MB
 
 ```mysql
-SELECT table_schema AS db, SUM(data_length + index_length) / 1024 / 1024 AS size FROM information_schema.TABLES GROUP BY table_schema order by size desc;
+SELECT table_schema AS db, SUM(data_length + index_length) / 1024 / 1024 AS size_mb FROM information_schema.TABLES GROUP BY table_schema order by size_in_mb desc;
 ```
 
 ## Show tables size in MB
 
 ```mysql
-SELECT TABLE_NAME, table_rows, data_length, index_length, round(((data_length + index_length) / 1024 / 1024),2) size FROM information_schema.TABLES WHERE table_schema = "yourdbname" ORDER BY (data_length + index_length) DESC;
+SELECT TABLE_NAME, table_rows, data_length, index_length, round(((data_length + index_length) / 1024 / 1024),2) size_in_mb FROM information_schema.TABLES WHERE table_schema = "yourdbname" ORDER BY size_in_mb DESC;
+```
+
+## Show index size in MB
+
+```mysql
+SELECT database_name, table_name, index_name, ROUND(stat_value * @@innodb_page_size / 1024 / 1024, 2) size_in_mb FROM mysql.innodb_index_stats WHERE stat_name = 'size' AND index_name != 'PRIMARY' ORDER BY size_in_mb DESC;
 ```
 
 ## Replication
