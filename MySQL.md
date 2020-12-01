@@ -113,6 +113,19 @@ SELECT database_name, table_name, index_name, ROUND(stat_value * @@innodb_page_s
 
 - https://dev.mysql.com/doc/refman/5.6/en/replication-howto-existingdata.html
 
+1. Dump and import data
+
+```
+ssh masterhost mysqldump --no-data --all-databases | mysql
+ssh masterhost mysqldump --master-data --databases db1 db2 | mysql
+```
+
+2. Fix master info
+
+```
+CHANGE MASTER TO MASTER_HOST='yourhost', MASTER_USER='replication', MASTER_PASSWORD='yourpass';
+```
+
 ### Show replication info
 
 ```
