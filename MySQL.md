@@ -111,6 +111,7 @@ SELECT database_name, table_name, index_name, ROUND(stat_value * @@innodb_page_s
 
 ## Replication
 
+- https://wiki.archlinux.org/index.php/xtrabackup#Setting_up_a_slave_with_Xtrabackup
 - https://dev.mysql.com/doc/refman/5.6/en/replication-howto-existingdata.html
 
 1. Dump and import data
