@@ -1,3 +1,4 @@
+https://ansible-docs.readthedocs.io/zh/stable-2.0/rst/playbooks_best_practices.html
 https://docs.ansible.com/ansible/latest/modules/list_of_all_modules.html
 
 ## Special magic variables
