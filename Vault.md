@@ -4,7 +4,7 @@
 sudo pip3 install hvac
 ```
 
-## Read KV
+## Modify KV
 
 ```python
 import hvac
@@ -12,11 +12,14 @@ import hvac
 
 client = hvac.Client()
 
+path = '/my/path'
+
 secret_version_response = client.secrets.kv.v2.read_secret_version(
-    mount_point='kv',
-    path='/my/path',
-)
+    mount_point='kv', path=path)
 
 data_dict = secret_version_response['data']['data']
-print(data_dict)
+data_dict['test'] = 'test'
+
+client.secrets.kv.v2.create_or_update_secret(
+    mount_point='kv', path=path, secret=data_dict)
 ```
