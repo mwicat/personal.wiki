@@ -26,9 +26,15 @@ mongo -u __system -p "$(tr -d '\011-\015\040' < path-to-keyfile)" --authenticati
 db.createUser({user:"admin",pwd:"ROOT_PASSWORD",roles:["root"]});
 ```
 
+## Show version
+
+```javascript
+db.version()
+```
+
 ## Find master
 
-```
+```javascript
 db.isMaster()
 ```
 
