@@ -56,7 +56,7 @@ db.adminCommand( { listDatabases: 1 } )
 db.getCollectionNames()
 ```
 
-## Show collection size
+## Show collection row count
 
 ```javascript
 db.yourcollection.count()
@@ -64,6 +64,16 @@ db.yourcollection.count()
 
 ```js
 db.getCollectionNames().forEach(function(coll) { print(coll + ' ' + db[coll].count()) });
+```
+
+## Show collection size
+
+```javascript
+db.yourcollection.totalSize()
+```
+
+```js
+db.getCollectionNames().forEach(function(coll) { print(coll + ' ' + db[coll].totalSize() / 1024 / 1024 + ' MB') });
 ```
 
 ## Eval command
