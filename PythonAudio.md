@@ -88,6 +88,7 @@ dev_idx = int(sys.argv[1])
 
 stream = pyaud.open(
     format=pyaudio.paInt16,
+    frames_per_buffer=1024,
     channels=1,
     rate=44100,
     input_device_index=dev_idx,
