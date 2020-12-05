@@ -29,7 +29,7 @@ mono = np.sum(data, axis=1)
 
 def analyze_signal(s, title, ax):
     clippings = s[np.where(abs(s) >= 1.0)]
-    print 'clippings', clippings
+    print('clippings', clippings)
 
     duration_samples = len(s)
     duration_s = len(s) / samplerate
@@ -75,11 +75,11 @@ numdevices = info.get('deviceCount')
 if len(sys.argv) != 2:
     for i in range(0, numdevices):
         dev = pyaud.get_device_info_by_host_api_device_index(0, i)
-        print '%d: %s INPUTS %s OUTPUTS %s' % (
+        print('%d: %s INPUTS %s OUTPUTS %s' % (
             i,
             dev.get('name'),
             dev.get('maxInputChannels'),
-            dev.get('maxOutputChannels'))
+            dev.get('maxOutputChannels')))
     sys.exit(1)
 
 
@@ -97,7 +97,7 @@ stream = pyaud.open(
 while True:
     rawsamps = stream.read(1024)
     samps = numpy.fromstring(rawsamps, dtype=numpy.int16)
-    print 'Read', len(samps)
+    print('Read', len(samps))
 ```
 
 ## Analyse pitch
@@ -159,11 +159,11 @@ def list_devices():
 
     for i in range(0, numdevices):
         dev = pyaud.get_device_info_by_host_api_device_index(0, i)
-        print '%d: %s INPUTS %s OUTPUTS %s' % (
+        print('%d: %s INPUTS %s OUTPUTS %s' % (
             i,
             dev.get('name'),
             dev.get('maxInputChannels'),
-            dev.get('maxOutputChannels'))
+            dev.get('maxOutputChannels')))
 ```
 
 ## Convert float to dbFS
