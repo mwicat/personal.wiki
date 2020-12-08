@@ -1,7 +1,7 @@
 ## Encrypt/decrypt file
 
 ```
-gpg --symmetric file.txt
+gpg -c file.txt
 ```
 
 ```
