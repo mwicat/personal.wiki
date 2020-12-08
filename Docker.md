@@ -15,6 +15,12 @@ alias aws='docker run --rm -it -v ~/.aws:/root/.aws -v $(pwd):/aws amazon/aws-cl
 docker run -it --entrypoint /bin/bash your_registry/group/image:tag
 ```
 
+## Docker exec by label
+
+```
+docker exec -i "$(docker ps -qlf label=app_name=app-shell)" django-admin
+```
+
 ## Download and run a service
 
 ```bash
