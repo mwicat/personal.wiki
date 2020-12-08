@@ -131,29 +131,6 @@ split
 
 split one file into many smaller chunks
 
-
-## Sending SMS
-
-.smsrc:
-Your auth data to https://www1.plus.pl/sso/konto/edycja/:
-
-```
-username=john
-password=smith
-```
-
-```
-cd ~/src
-svn checkout http://skrypty-sms.googlecode.com/svn/trunk/ skrypty-sms-read-only
-sudo apt-get install libhttp-message-perl libhttp-cookies-perl libcrypt-ssleay-perl libwww-perl
-wget -O ~/bin/send_sms.sh https://gist.github.com/raw/2337010/b989addb9bcfa9c3f5b61ebb35e1fdc501896f2b/send_sms.sh
-chmod +x ~/bin/send_sms.sh
-```
-
-Usage:
-
-``echo czesc tu marek | ~/bin/send_sms.sh 345345354345``
-
 ## Midnight commander
 
 ''C-\'' directory hotlist
