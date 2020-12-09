@@ -9,7 +9,7 @@ sudo apt install jq
 ### List keys
 
 ```
-cat document.json | jq
+cat document.json | jq keys
 ```
 
 ### For each key in document, extract mappings/doc/properties/tags
