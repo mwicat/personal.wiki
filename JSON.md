@@ -6,6 +6,12 @@ sudo apt install jq
 
 - https://programminghistorian.org/en/lessons/json-and-jq
 
+### List keys
+
+```
+cat document.json | jq
+```
+
 ### For each key in document, extract mappings/doc/properties/tags
 
 ```
