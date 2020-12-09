@@ -1,14 +1,20 @@
-## PDB
+## In-process
+
+### PDB
 
 ```python
 from pdb import set_trace; set_trace()
 ```
 
-## Remote debugging (serverside)
+## Remote
+
+### Remote PDB - starts server in process
 
 ```
 pip install remote-pdb
 ```
+
+#### on server
 
 ```python
 from remote_pdb import set_trace; set_trace(port=4444)
@@ -22,6 +28,12 @@ export REMOTE_PDB_PORT=4444
 
 ```python
 from remote_pdb import set_trace; set_trace()
+```
+
+#### on client
+
+```
+telnet 127.0.0.1 4444
 ```
 
 ## PyCharm
