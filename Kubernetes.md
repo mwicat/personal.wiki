@@ -180,6 +180,16 @@ chmod 700 get_helm.sh
 ./get_helm.sh
 ```
 
+### Search chart repository
+
+```
+helm search repo myrepo/ --versions
+```
+
+```
+helm search repo mypkg --versions
+```
+
 ### Add chart repository
 
 ```
