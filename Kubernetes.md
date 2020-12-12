@@ -222,3 +222,9 @@ https://kubernetes.io/docs/tasks/access-application-cluster/web-ui-dashboard/
 minikube kubectl apply -- -f https://raw.githubusercontent.com/kubernetes/dashboard/v2.0.0/aio/deploy/recommended.yaml
 minikube kubectl proxy
 ```
+
+## Create secrets
+
+```
+kubectl create secret generic my-secret --from-literal=key1=supersecret --from-literal=key2=topsecret
+```
