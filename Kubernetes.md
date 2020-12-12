@@ -197,6 +197,12 @@ helm repo add stable https://kubernetes-charts.storage.googleapis.com
 helm dependency build
 ```
 
+### Debug chart
+
+```
+helm install --dry-run your-release-name chart-dir > debug.yaml
+```
+
 ## Skaffold
 
 - https://skaffold.dev/docs/references/yaml/
