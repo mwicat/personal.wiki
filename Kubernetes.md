@@ -180,6 +180,12 @@ chmod 700 get_helm.sh
 ./get_helm.sh
 ```
 
+### Render templates
+
+```
+helm template RELEASE_NAME HELM_DIR
+```
+
 ### Search chart repository
 
 ```
