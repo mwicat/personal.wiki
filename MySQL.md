@@ -191,3 +191,10 @@ exit;
 mysqladmin -u root -p shutdown
 service mysql start
 ```
+
+## Smoke test
+
+```
+create table dummy (`id` int not null auto_increment primary key, `name` varchar(10) ); 
+insert into dummy (name) values ('name1');
+```
