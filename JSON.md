@@ -1,5 +1,7 @@
 ## Query 
 
+- [JQ cheatsheet](http://cht.sh/jq)
+
 ```
 sudo apt install jq
 ```
