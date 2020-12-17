@@ -139,3 +139,11 @@ rs.status()
 ```
 rs.conf()
 ```
+
+## List indexes
+
+```
+db.people.getIndexes()
+```
+
+
