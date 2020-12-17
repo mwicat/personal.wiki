@@ -8,6 +8,14 @@ sudo apt install jq
 
 - https://programminghistorian.org/en/lessons/json-and-jq
 
+### Find all objects under given key name
+
+https://github.com/stedolan/jq/wiki/FAQ#general-questions
+
+```
+𝑸: What is the equivalent of XPath's // expression? How can I find the value of a given key, no matter how deeply nested the object is? How can I find the path to a slot?
+```
+
 ### List keys
 
 ```
