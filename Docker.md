@@ -1,7 +1,7 @@
 ## Install
 
-https://docs.docker.com/engine/install/debian/
-https://docs.docker.com/engine/install/ubuntu/
+- https://docs.docker.com/engine/install/debian/
+- https://docs.docker.com/engine/install/ubuntu/
 
 ```
 sudo apt-get update
