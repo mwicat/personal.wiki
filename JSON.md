@@ -1,6 +1,7 @@
 ## Query 
 
 - [JQ cheatsheet](http://cht.sh/jq)
+- https://stedolan.github.io/jq/manual/
 - https://github.com/pkoppstein/jq/wiki/A-Stream-oriented-Introduction-to-jq
 - https://programminghistorian.org/en/lessons/json-and-jq
 
