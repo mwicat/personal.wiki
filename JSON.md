@@ -1,12 +1,13 @@
 ## Query 
 
 - [JQ cheatsheet](http://cht.sh/jq)
+- https://github.com/pkoppstein/jq/wiki/A-Stream-oriented-Introduction-to-jq
+- https://programminghistorian.org/en/lessons/json-and-jq
+
 
 ```
 sudo apt install jq
 ```
-
-- https://programminghistorian.org/en/lessons/json-and-jq
 
 ### Find all objects under given key name
 
