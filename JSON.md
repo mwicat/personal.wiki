@@ -16,6 +16,12 @@ https://github.com/stedolan/jq/wiki/FAQ#general-questions
 𝑸: What is the equivalent of XPath's // expression? How can I find the value of a given key, no matter how deeply nested the object is? How can I find the path to a slot?
 ```
 
+#### Get values of all keys named "resources" and print together with root element
+
+```
+yq -y '. as $parent | .. | .resources? //empty | $parent.metadata, .' < skaffold_render.yaml
+```
+
 ### List keys
 
 ```
