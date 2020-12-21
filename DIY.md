@@ -4,6 +4,10 @@
 sudo apt install kicad
 ```
 
+## Capacitor
+
+![capacitor frequency](https://blog.digilentinc.com/wp-content/uploads/2018/07/FcEq.png)
+
 ## Circuit simulation
 
 - https://www.analog.com/en/design-center/design-tools-and-calculators/ltspice-simulator.html (offline)
