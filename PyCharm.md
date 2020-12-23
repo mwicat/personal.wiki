@@ -1,3 +1,9 @@
+## Install
+
+```
+https://www.jetbrains.com/toolbox-app/download/download-thanks.html
+```
+
 ## Line hard wrap length
 
 ```
