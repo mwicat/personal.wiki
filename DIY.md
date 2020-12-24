@@ -23,6 +23,13 @@ https://www.allaboutcircuits.com/textbook/experiments/chpt-3/rheostat-range-limi
 
 https://sound-au.com/
 
+## PT2399
+
+- https://www.petervis.com/guitar-circuits/pt2399/overall-configuration.html
+- https://www.electrosmash.com/pt2399-analysis
+
+![](https://www.petervis.com/guitar-circuits/pt2399/block-diagram/pt2399-overall-block-diagram.gif)
+
 ## Symmetric/negative voltage
 
 - complementary negative for guitar pedal - ICL7660S
