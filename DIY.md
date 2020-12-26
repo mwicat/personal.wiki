@@ -23,6 +23,12 @@ https://www.allaboutcircuits.com/textbook/experiments/chpt-3/rheostat-range-limi
 
 https://sound-au.com/
 
+## Overdrive Distortion
+
+### Big muff 
+
+- http://www.kitrae.net/music/big_muff_guts.html
+
 ## PT2399
 
 - https://www.petervis.com/guitar-circuits/pt2399/overall-configuration.html
