@@ -75,6 +75,7 @@ https://www.eddybergman.com/
 ## Voltage controlled resistor
 
 - transistor current sink - example with pt2399 - http://sdiy.org/destrukto/vc-echo.html
+- opamp current sink - https://circuitdigest.com/electronic-circuits/design-a-simple-constant-current-sink-circuit-using-op-amp
 - photoresistor to voltage divider - https://www.societyofrobots.com/schematics_photoresistor.shtml
 - transistor, photo fet, vactrol - http://www.midibox.org/dokuwiki/doku.php?id=midiboxfx_-_midifiying_analog_gear
 - fet - https://www.edn.com/a-guide-to-using-fets-for-voltage-controlled-circuits-part-1/
