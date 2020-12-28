@@ -74,6 +74,7 @@ https://www.eddybergman.com/
 
 ## Voltage controlled resistor
 
+- transistor current sink - example with pt2399 - http://sdiy.org/destrukto/vc-echo.html
 - photoresistor to voltage divider - https://www.societyofrobots.com/schematics_photoresistor.shtml
 - transistor, photo fet, vactrol - http://www.midibox.org/dokuwiki/doku.php?id=midiboxfx_-_midifiying_analog_gear
 - fet - https://www.edn.com/a-guide-to-using-fets-for-voltage-controlled-circuits-part-1/
@@ -87,11 +88,10 @@ VTL5C1
 
 https://sound-au.com/project200.htm
 
-## CV
+## CV control
 
-- Offset - http://familjenronnberg.se/~niklas/diy/eurorack/cv-tools/
-
-http://blackaddr.com/expression-pedal-repair-and-mod/
+- How to add offset - http://familjenronnberg.se/~niklas/diy/eurorack/cv-tools/
+- Expression pedal to cv - http://blackaddr.com/expression-pedal-repair-and-mod/
 
 ![](http://thesquarewaveparade.com/images/VtoR.jpg)
 
