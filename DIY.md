@@ -59,7 +59,15 @@ https://electronics.stackexchange.com/questions/275136/how-to-get-5-to-5v-with-a
 
 https://www.eddybergman.com/
 
-24db/oct
+### m20
+
+
+![](https://images.squarespace-cdn.com/content/v1/5912db7ee6f2e1435dbab4fd/1541944910121-XDDNUZFUFK0X2BKPWWCQ/ke17ZwdGBToddI8pDm48kNP34Cuvs0NP_bre9mbPU5p7gQa3H78H3Y0txjaiv_0fDoOvxcdMmMKkDsyUqMSsMWxHk725yiiHCCLfrh8O1z4YTzHvnKhyp6Da-NYroOW3ZGjoBKy3azqku80C789l0gycmlYrUNOm5FlGNDjMZJhyRKU2LUIGf3Dey-K0Z4RwG_AulW3fALWYiI854ponGw/MS20+filter+stripboard+layout?format=2500w)
+
+37w x 30h
+
+### 24db/oct
+
 - https://electricdruid.net/cem3320-filter-designs/
 - https://electricdruid.net/product/as3320-vcf/
 - https://syntaxis.com.pl/pl/filtry-sterowane-napieciem/11-as3320-vcf.html
