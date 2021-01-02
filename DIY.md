@@ -1,5 +1,7 @@
 ## Circuit design
 
+### stripboard editor
+
 ```
 sudo apt install kicad
 ```
