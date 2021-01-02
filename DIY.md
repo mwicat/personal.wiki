@@ -1,10 +1,14 @@
 ## Circuit design
 
-### stripboard editor
+### circuit editor
 
 ```
 sudo apt install kicad
 ```
+
+### veroboard editor
+
+- https://github.com/bancika/diy-layout-creator/releases/tag/v4.14.0
 
 ## Capacitor
 
