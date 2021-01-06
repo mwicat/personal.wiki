@@ -109,10 +109,10 @@ from mido import Message
 
 if len(sys.argv) < 2:
     outputs = mido.get_output_names()
-    print 'Usage: SCRIPT output_device'
-    print 'Possible devices:'
+    print('Usage: SCRIPT output_device')
+    print('Possible devices:')
     for x in outputs:
-        print x
+        print(x)
     sys.exit(1)
 
 outp_name = sys.argv[1]
