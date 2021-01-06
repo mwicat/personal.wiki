@@ -126,3 +126,4 @@ https://sound-au.com/project200.htm
 ## Power supply
 
 - https://github.com/vaeinoe/moraydular/tree/master/my_little_euro
+- https://wired.chillibasket.com/2020/06/dual-power-supply/
