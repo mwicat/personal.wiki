@@ -122,3 +122,7 @@ https://sound-au.com/project200.htm
 - http://scotthelmke.com/Mint-box-buffer.html
 - https://www.richardmudhar.com/blog/using-piezo-contact-mics-right/
 - https://knowledge.lom.audio/research/contact_mics
+
+## Power supply
+
+- https://github.com/vaeinoe/moraydular/tree/master/my_little_euro
