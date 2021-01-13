@@ -23,7 +23,16 @@ mongorestore --host mongodb1.example.net --port 27017 --username user --password
 
 ```
 mongo -u __system -p "$(tr -d '\011-\015\040' < path-to-keyfile)" --authenticationDatabase local
+```
+
+```javascript
 db.createUser({user:"admin",pwd:"ROOT_PASSWORD",roles:["root"]});
+```
+
+## Show current user
+
+```javascript
+db.runCommand({connectionStatus: 1})
 ```
 
 ## Show version
