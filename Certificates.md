@@ -95,3 +95,7 @@ pubKeyString = crypto.dump_publickey(crypto.FILETYPE_PEM, pubKey)
 subject = x509.get_subject()
 cn = subject.CN
 ```
+
+## San certificate
+
+multiple domains - pro = only one certificate needed, against = all domains must pass validation when needed
