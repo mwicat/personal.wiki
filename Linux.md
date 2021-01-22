@@ -48,7 +48,9 @@ https://raid.wiki.kernel.org/index.php/Hardware_Raid_Setup_using_MegaCli
 sudo apt-get install lvm2
 ```
 
-create physical volumes
+### list logical volumes
+
+### create physical volumes
 
 ```
 pvcreate /dev/sdb
@@ -58,7 +60,7 @@ vgcreate vg00 /dev/sdb
 vgdisplay vg00
 ```
 
-create logical volumes
+### create logical volumes
 
 ```
 lvcreate -n vol_projects -L 10G vg00
@@ -68,13 +70,13 @@ lvdisplay
 mkfs.ext4 /dev/vg00/vol_projects
 ```
 
-resize logical volume and filesystem
+### resize logical volume and filesystem
 
 ```
 lvresize --resizefs --size +931GB /dev/mapper/main-root
 ```
 
-resize logical volumes
+### resize logical volumes
 
 ```
 lvreduce -L -2.5G -r /dev/mapper/main-root
@@ -86,7 +88,7 @@ lvextend -l +100%FREE -r /dev/mapper/main-root
 resize2fs /dev/mapper/main-root
 ```
 
-mount
+### mount
 
 ```
 blkid /dev/vg00/vol_backups
