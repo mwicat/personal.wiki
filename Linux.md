@@ -50,6 +50,16 @@ sudo apt-get install lvm2
 
 ### list logical volumes
 
+```
+lvscan -x
+```
+
+### show info about volume
+
+```
+lvdisplay -v /dev/main/var
+```
+
 ### create physical volumes
 
 ```
