@@ -197,3 +197,4 @@ ansible-galaxy list
 
 ```
 ansible -i inventories/test/ yourhost -m apt
+```
