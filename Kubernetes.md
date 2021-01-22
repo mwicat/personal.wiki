@@ -5,6 +5,12 @@ kubectl version
 kubectl cluster-info
 ```
 
+## restart deployment
+
+```bash
+kubectl rollout restart deployment/frontend
+```
+
 # Terminal UI (Kui)
 
 ```
