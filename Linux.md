@@ -51,7 +51,7 @@ sudo apt-get install lvm2
 ### list logical volumes
 
 ```
-lvscan -x
+lvscan
 ```
 
 ### show info about volume
