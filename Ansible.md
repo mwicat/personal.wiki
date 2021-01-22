@@ -23,6 +23,12 @@ ansible-playbook webservers.yml
 ansible-galaxy collection install mysql.mysql_user
 ```
 
+## List hosts in inventory
+
+```bash
+ansible -i inventories/test/ all --list-hosts
+```
+
 ## Use test inventory
 
 ```bash
