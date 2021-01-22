@@ -192,3 +192,8 @@ ansible-galaxy list
       run: true
       root_password: 'rootpass'
 ```
+
+## Install ansible apt integration
+
+```
+ansible -i inventories/test/ yourhost -m apt
