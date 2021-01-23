@@ -11,6 +11,10 @@ https://www.arduino.cc/en/Tutorial/BuiltInExamples/AnalogInput
 
 ![](https://www.arduino.cc/wiki/static/3f65328eec04e2b91aad1ac95e05035a/5a190/PhotoCellA0.png)
 
+# More inputs
+
+- https://tronixstuff.com/2013/08/05/part-review-74hc4067-16-channel-analog-multiplexerdemultiplexer/
+
 ## DAC/ADC
 
 ### ADC
