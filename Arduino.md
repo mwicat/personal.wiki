@@ -2,6 +2,25 @@
 
 - 10-bit ADC
 
+## Arduino Uno
+
+https://www.arduino.cc/en/Tutorial/BuiltInExamples/AnalogInput
+
+- 6 x analog input
+- 6 x PWM output
+
+![](https://www.arduino.cc/wiki/static/3f65328eec04e2b91aad1ac95e05035a/5a190/PhotoCellA0.png)
+
+## Arduino Pro Micro
+
+https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide/hardware-overview-pro-micro
+
+![](https://cdn.sparkfun.com/assets/9/c/3/c/4/523a1765757b7f5c6e8b4567.png)
+
+- 18 x GPIO
+- 9 x analog input
+- 5 x PWM output (white circle)
+
 ## Teensy
 
 3.6:
