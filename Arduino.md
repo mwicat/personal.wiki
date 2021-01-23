@@ -38,6 +38,8 @@ https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide/all#installi
 
 ![](https://cdn.sparkfun.com/assets/9/c/3/c/4/523a1765757b7f5c6e8b4567.png)
 
+- schematic - https://i.stack.imgur.com/Pdf4W.png - maps ports to port registers
+
 - 18 x GPIO
 - 9 x analog input
 - 5 x PWM output (white circle)
