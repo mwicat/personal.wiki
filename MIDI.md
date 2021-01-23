@@ -1,6 +1,6 @@
 ## GUI
 
-Virtual midi piano keyboard - https://vmpk.sourceforge.io/#Download
+Virtual midi piano keyboard - hhttps://sourceforge.net/projects/vmpk/files/vmpk/
 
 ## Terminal
 
