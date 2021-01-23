@@ -13,12 +13,24 @@ https://www.arduino.cc/en/Tutorial/BuiltInExamples/AnalogInput
 
 ## DAC/ADC
 
-- ADC - ADS1256, ADS1115 , ADS1015 (4ch), MCP3208 (8ch 12-bit)
-- DAC - MCP4922, MCP4911 (2ch), MCP4728 (4ch 12-bit)
+### ADC
+
+- ADS1256
+- ADS1115
+- ADS1015 (4ch)
+- MCP3208 (8ch 12-bit)
+
+### DAC
+
+- MCP4725 (1ch 12-bit i2c)
+- MCP4922
+- MCP4911 (2ch)
+- MCP4728 (4ch 12-bit)
 
 ## Arduino Pro Micro
 
 https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide/hardware-overview-pro-micro
+https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide/all#installing-mac--linux
 
 ![](https://cdn.sparkfun.com/assets/9/c/3/c/4/523a1765757b7f5c6e8b4567.png)
 
