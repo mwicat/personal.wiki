@@ -16,6 +16,12 @@ https://allegro.pl/oferta/przetwornik-a-c-i-c-a-24-16-bit-spi-nakladka-rpi-82319
 - ADC - ADS1256
 - DAC - DAC8552
 
+- https://www.raspberrypi.org/forums/viewtopic.php?f=37&t=123962 - 
+HOWTO: Add an analog input to the Pi
+- https://www.raspberrypi.org/forums/viewtopic.php?t=124130 - 
+HOWTO: Add an analog output to the Pi (PWM)
+- https://www.raspberrypi.org/forums/viewtopic.php?f=37&t=124184 - Add an analog output to the Pi (DAC)
+
 ## 3G
 
 http://shkspr.mobi/blog/2012/07/3g-internet-on-raspberry-pi-success/
