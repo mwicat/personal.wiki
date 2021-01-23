@@ -14,7 +14,7 @@ https://www.arduino.cc/en/Tutorial/BuiltInExamples/AnalogInput
 ## DAC/ADC
 
 - ADC - ADS1256, ADS1115 , ADS1015 (4ch)
-- DAC - DAC8552, MCP4922, MCP4911
+- DAC - MCP4922, MCP4911 (2ch)
 
 ## Arduino Pro Micro
 
