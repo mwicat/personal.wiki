@@ -11,6 +11,11 @@ https://www.arduino.cc/en/Tutorial/BuiltInExamples/AnalogInput
 
 ![](https://www.arduino.cc/wiki/static/3f65328eec04e2b91aad1ac95e05035a/5a190/PhotoCellA0.png)
 
+## DAC/ADC
+
+- ADC - ADS1256
+- DAC - DAC8552, MCP4922, MCP4911
+
 ## Arduino Pro Micro
 
 https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide/hardware-overview-pro-micro
