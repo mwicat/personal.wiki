@@ -77,3 +77,9 @@ void isrService()
   Serial.println("At ISR0");
 }
 ```
+
+## MIDI
+
+- https://www.arduino.cc/en/Reference/MIDIUSB
+- https://github.com/FortySevenEffects/arduino_midi_library
+- https://github.com/tttapa/Control-Surface
