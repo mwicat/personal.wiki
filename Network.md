@@ -1,3 +1,10 @@
+## Show network speed
+
+```bash
+apt install nload
+nload
+```
+
 ## Ports
 
 - rdesktop 3389
