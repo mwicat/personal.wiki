@@ -34,7 +34,7 @@ brew install libicns
 ```
 
 ```bash
-icns2png
+icns2png ../applet.icns -x
 ```
 
 ```bash
