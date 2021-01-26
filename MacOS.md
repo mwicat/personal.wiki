@@ -1,6 +1,6 @@
 - https://developer.apple.com/library/archive/documentation/FileManagement/Conceptual/FileSystemProgrammingGuide/MacOSXDirectories/MacOSXDirectories.html
 
-## Linux bootable
+## Create Linux bootable
 
 https://ubuntu.com/tutorials/tutorial-create-a-usb-stick-on-macos#3-prepare-the-usb-stick
 
@@ -26,6 +26,18 @@ https://github.com/osxfuse/osxfuse/wiki/Mount-options#allow_other
 ## Homebrew search
 
 - https://formulae.brew.sh/
+
+## ICNS
+
+```bash
+brew install libicns
+```
+
+### Linux
+
+```
+apt-get install icnsutils
+```
 
 ## Get OSX version
 
