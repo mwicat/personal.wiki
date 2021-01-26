@@ -33,6 +33,14 @@ https://github.com/osxfuse/osxfuse/wiki/Mount-options#allow_other
 brew install libicns
 ```
 
+```bash
+icns2png
+```
+
+```bash
+png2icns
+```
+
 ### Linux
 
 ```
