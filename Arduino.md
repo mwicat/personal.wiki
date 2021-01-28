@@ -83,3 +83,4 @@ void isrService()
 - https://www.arduino.cc/en/Reference/MIDIUSB
 - https://github.com/FortySevenEffects/arduino_midi_library
 - https://github.com/tttapa/Control-Surface
+- midi over serial - https://projectgus.github.io/hairless-midiserial/
