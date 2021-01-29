@@ -9,12 +9,10 @@ sudo pip3 install pyusb
 ```
 
 ```python
-import usb
-from usb.util import get_string
+import usb.core
+import usb.util
 
-dev = usb.core.find(find_all=True)
-for d in dev:
-    print(get_string(d,128,d.iManufacturer))
-    print(get_string(d,128,d.iProduct))
-    print((d.idProduct,d.idVendor))
+devices = usb.core.find(find_all=True)
+for dev in devices:
+    print(dev.get_active_configuration())
 ```
