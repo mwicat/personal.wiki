@@ -1,5 +1,9 @@
 ## Install
 
+```
+brew install libusb
+```
+
 ```shell
 sudo pip3 install pyusb
 ```
