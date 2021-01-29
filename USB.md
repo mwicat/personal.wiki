@@ -1,10 +1,10 @@
 ## Install
 
-```
-sudo pip3 install pysub
+```shell
+sudo pip3 install pyusb
 ```
 
-```
+```python
 import usb
 from usb.util import get_string
 
