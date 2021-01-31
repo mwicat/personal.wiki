@@ -91,3 +91,4 @@ void isrService()
 - https://raw.githubusercontent.com/felis/USB_Host_Shield_2.0/master/examples/HID/USBHIDBootKbd/USBHIDBootKbd.ino
 - https://www.youtube.com/watch?v=kzFAQwqBj34 - fix
 - https://chome.nerpa.tech/usb-host-shield-hardware-manual/ - manual
+- https://chome.nerpa.tech/mcu/arduino/usb-shield/troubleshooting-arduino-usb-host-shield/
