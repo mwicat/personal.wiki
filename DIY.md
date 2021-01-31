@@ -131,8 +131,8 @@ https://sound-au.com/project200.htm
 ## Eurorack 
 
 ![](https://intellijel.com/wp-content/uploads/2016/02/1U-vs.-3U-01.png)
+![](http://www.doepfer.de/a100_man/A100FP.gif)
 
 - specification - http://www.doepfer.de/a100_man/a100m_e.htm
 - screw = M3
 - pcb height = 10cm, 11cm
-- 
