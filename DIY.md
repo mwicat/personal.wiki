@@ -135,4 +135,6 @@ https://sound-au.com/project200.htm
 
 - specification - http://www.doepfer.de/a100_man/a100m_e.htm
 - screw = M3
+- faceplate height = 128.5mm
+- screw hole = 128.5 - 3mm
 - pcb height = 10cm, 11cm
