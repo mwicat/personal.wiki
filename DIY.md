@@ -127,3 +127,12 @@ https://sound-au.com/project200.htm
 
 - https://github.com/vaeinoe/moraydular/tree/master/my_little_euro
 - https://wired.chillibasket.com/2020/06/dual-power-supply/
+
+## Eurorack 
+
+![](https://intellijel.com/wp-content/uploads/2016/02/1U-vs.-3U-01.png)
+
+- specification - http://www.doepfer.de/a100_man/a100m_e.htm
+- screw = M3
+- pcb height = 10cm, 11cm
+- 
