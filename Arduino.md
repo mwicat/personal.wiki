@@ -84,3 +84,10 @@ void isrService()
 - https://github.com/FortySevenEffects/arduino_midi_library
 - https://github.com/tttapa/Control-Surface
 - midi over serial - https://projectgus.github.io/hairless-midiserial/
+
+## USB host shield
+
+- https://raw.githubusercontent.com/felis/USB_Host_Shield_2.0/master/examples/HID/USBHIDBootKbdAndMouse/USBHIDBootKbdAndMouse.ino
+- https://raw.githubusercontent.com/felis/USB_Host_Shield_2.0/master/examples/HID/USBHIDBootKbd/USBHIDBootKbd.ino
+- https://www.youtube.com/watch?v=kzFAQwqBj34 - fix
+- https://chome.nerpa.tech/usb-host-shield-hardware-manual/ - manual
