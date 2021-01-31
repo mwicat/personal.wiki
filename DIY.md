@@ -1,6 +1,7 @@
-## Wiring
+## Guitar pedals
 
-- https://www.coda-effects.com/2016/08/ultimate-guide-to-guitar-effect-wiring.html
+- wiring - https://www.coda-effects.com/2016/08/ultimate-guide-to-guitar-effect-wiring.html
+- tips - https://www.coda-effects.com/p/tips.html
 
 ## Circuit design
 
