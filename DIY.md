@@ -137,4 +137,4 @@ https://sound-au.com/project200.htm
 - screw = M3
 - faceplate height = 128.5mm
 - screw hole = 128.5 - 3mm
-- pcb height = 10cm, 11cm
+- pcb height = 10cm, 11cm (39 stripboard holes)
