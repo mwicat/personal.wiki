@@ -1,3 +1,7 @@
+## Wiring
+
+- https://www.coda-effects.com/2016/08/ultimate-guide-to-guitar-effect-wiring.html
+
 ## Circuit design
 
 ### circuit editor
