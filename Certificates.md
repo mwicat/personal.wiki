@@ -60,7 +60,7 @@ curl --resolve yourhost.com:443:<host ip> https://yourhost.com/
 ## Check local file certificate
 
 ```
-openssl x509 -in Opera.crt -text
+openssl x509 -text -noout -in mycert.crt
 ```
 
 ## Show website certificate details
