@@ -240,3 +240,9 @@ minikube kubectl proxy
 ```
 kubectl create secret generic my-secret --from-literal=key1=supersecret --from-literal=key2=topsecret
 ```
+
+## Show deployment diff
+
+```
+skaffold -p profile render | kubectl diff f-
+```
