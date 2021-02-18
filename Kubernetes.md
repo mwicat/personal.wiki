@@ -241,6 +241,22 @@ minikube kubectl proxy
 kubectl create secret generic my-secret --from-literal=key1=supersecret --from-literal=key2=topsecret
 ```
 
+### List secrets
+
+```
+kubectl get secrets
+```
+
+## Get secrets
+
+```
+kubectl get secrets/db-user-pass -o yaml
+```
+
+```
+base64 -D mysecret
+```
+
 ## Show deployment diff
 
 ```
