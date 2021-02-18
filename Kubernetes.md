@@ -258,7 +258,7 @@ kubectl get secret mysecret --template='{{index .data "my-secret"}}'
 ```
 
 ```
-base64 -D mysecret
+base64 -d mysecret
 ```
 
 ## Show deployment diff
