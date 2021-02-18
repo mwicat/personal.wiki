@@ -254,6 +254,10 @@ kubectl get secrets/db-user-pass -o yaml
 ```
 
 ```
+kubectl get secret mysecret --template='{{index .data "my-secret"}}'
+```
+
+```
 base64 -D mysecret
 ```
 
