@@ -246,3 +246,10 @@ kubectl create secret generic my-secret --from-literal=key1=supersecret --from-l
 ```
 skaffold -p profile render | kubectl diff f-
 ```
+
+## Resource usage
+
+```
+minikube addons enable metrics-server
+kubectl top pod mypod
+```
