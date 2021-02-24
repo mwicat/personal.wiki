@@ -12,6 +12,8 @@ pip3 install atomacos
 
 ## Windows
 
+also see https://github.com/asweigart/PyGetWindow
+
 ```
 pip3 install pywin32
 ```
