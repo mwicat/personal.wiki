@@ -126,6 +126,13 @@ sudo mkdir -p /usr/local/bin/
 sudo install minikube /usr/local/bin/
 ```
 
+### start
+
+```
+kubernetes_version='v1.18.12'
+minikube start --kubernetes-version="${kubernetes_version}" --driver=docker
+```
+
 ### list services
 
 ```
