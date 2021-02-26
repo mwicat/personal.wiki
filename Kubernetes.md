@@ -271,3 +271,9 @@ skaffold -p profile render | kubectl diff f-
 minikube addons enable metrics-server
 kubectl top pod mypod
 ```
+
+## List resources
+
+```
+kubectl get api-resources
+```
