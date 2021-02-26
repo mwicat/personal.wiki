@@ -2,6 +2,23 @@
 
 - https://whatsmydns.net/#A/www.yourdomain.com
 
+## Resolve domains
+
+```
+sudo pip3 install dnspython
+```
+
+```python
+import dns.resolver
+
+domain = "google.com"
+
+result = dns.resolver.query(domain, 'CNAME')
+
+for cnameval in result:
+    print(cnameval.target)
+```
+
 ## Debug local dns
 
 ```
