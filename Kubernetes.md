@@ -37,6 +37,12 @@ kubectl config get-contexts
 kubectl config use-context my-cluster-name 
 ```
 
+## create namespace
+
+```
+kubectl create namespace yournamespace
+```
+
 ## set namespace preference for current context
 
 ```
