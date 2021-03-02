@@ -103,3 +103,11 @@ cn = subject.CN
 ## San certificate
 
 multiple domains - pro = only one certificate needed, against = all domains must pass validation when needed
+
+## Verify deployed ciphers
+
+https://testssl.sh/
+
+```
+docker run -v $(pwd):/results -it --rm drwetter/testssl.sh --htmlfile /results/www_google_com.html www.google.com
+```
