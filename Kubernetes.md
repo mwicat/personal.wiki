@@ -283,3 +283,9 @@ kubectl top pod mypod
 ```
 kubectl get api-resources
 ```
+
+## Get resource limits (quotas)
+
+```
+kubectl get quota
+```
