@@ -10,6 +10,18 @@
 sudo apt install jq
 ```
 
+### Get all items under key
+
+```
+$ k get pod mypod -o yaml | yq -y '.. | .resources? //empty'
+limits:
+  cpu: '1'
+  memory: 1Gi
+requests:
+  cpu: '1'
+  memory: 1Gi
+```
+
 ### Find all objects under given key name
 
 https://github.com/stedolan/jq/wiki/FAQ#general-questions
