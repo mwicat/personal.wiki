@@ -162,11 +162,13 @@ db.people.getIndexes()
 ```
 from pymongo import MongoClient
 c = MongoClient('mongodb://mongo:27017', replicaSet="rs0", read_preference=ReadPreference.PRIMARY)
+c.admin.command('ismaster')
 ```
 
 ### mongoengine
 
 ```
 import mongoengine
-mongoengine.get_connection()
+c = mongoengine.get_connection()
+c.admin.command('ismaster')
 ```
