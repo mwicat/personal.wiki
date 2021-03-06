@@ -155,4 +155,18 @@ rs.conf()
 db.people.getIndexes()
 ```
 
+## Python
 
+### pymongo
+
+```
+from pymongo import MongoClient
+c = MongoClient('mongodb://mongo:27017', replicaSet="rs0", read_preference=ReadPreference.PRIMARY)
+```
+
+### mongoengine
+
+```
+import mongoengine
+mongoengine.get_connection()
+```
