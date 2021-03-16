@@ -4,6 +4,27 @@
 https://www.jetbrains.com/toolbox-app/download/download-thanks.html
 ```
 
+## Regex replace backreference
+
+- https://www.jetbrains.com/help/pycharm/tutorial-finding-and-replacing-text-using-regular-expressions.html#capture_groups_and_backreference
+
+```
+$1, $2, etc...
+```
+
+or
+
+```
+<h2>(?<title>.*?)</h2>
+```
+
+then
+
+```
+$title
+```
+
+
 ## Line hard wrap length
 
 ```
