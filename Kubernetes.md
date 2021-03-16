@@ -101,6 +101,12 @@ kubectl get all
 kubectl delete deployment.apps/simple-deployment service/simple-service
 ```
 
+## delete all in namespace
+
+```
+kubectl delete all --all --namespace=mynamespace
+```
+
 ## list services
 
 ```
