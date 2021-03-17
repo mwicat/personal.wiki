@@ -43,7 +43,10 @@ https://sound-au.com/
 ## PT2399
 
 - https://www.petervis.com/guitar-circuits/pt2399/overall-configuration.html
+- https://diyaudiocircuits.com/pt2399-digital-delay-analog-echo/
 - https://www.electrosmash.com/pt2399-analysis
+
+![pt2399 block diagram](https://diyaudiocircuits.com/wp-content/uploads/2012/09/pt2399_block_diagram.png)
 
 ![](https://www.petervis.com/guitar-circuits/pt2399/block-diagram/pt2399-overall-block-diagram.gif)
 
