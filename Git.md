@@ -28,6 +28,22 @@ git clean -fdx
 git commit --amend
 ```
 
+## Change most recent commit message
+
+```
+git commit --amend -m "New commit message."
+git push --force
+```
+
+## Change messages of 5 last commits
+
+https://linuxize.com/post/change-git-commit-message/#changing-an-older-or-multiple-commits
+
+```
+git rebase -i HEAD~5
+git push --force
+```
+
 ## Undo commit
 
 ```
