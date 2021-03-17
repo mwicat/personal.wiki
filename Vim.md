@@ -6,7 +6,19 @@ Set textwidth for current buffer:
 :setl tw=80
 ```
 
+## Reformat selected lines
 
+Select the lines of text you want to re-format:
+
+```
+v
+```
+
+Reformat it:
+
+```
+gq
+```
 
 ## Tabs
 
