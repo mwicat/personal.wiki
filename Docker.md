@@ -189,4 +189,12 @@ RUN adduser \
 
 ## Troubleshoot connectivity
 
+### Resolve host to ip
+
+```
+getent hosts yourhostname
+```
+
+### Check tcp port connection
+
 - https://gist.github.com/mwicat/ea89fa15abc07f196df790df988d89c7
