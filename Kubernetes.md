@@ -295,3 +295,9 @@ kubectl get api-resources
 ```
 kubectl get quota
 ```
+
+## Template jsonpath extract
+
+```
+kubectl get pod mongo-1 -o=jsonpath='{ .spec.nodeName }'
+```
