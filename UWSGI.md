@@ -10,6 +10,10 @@ def application(env, start_response):
 uwsgi --http :9090 --wsgi-file foobar.py
 ```
 
+## Tracebacker
+
+- https://uwsgi-docs.readthedocs.io/en/latest/Tracebacker.html
+
 ## Rewrite user
 
 ```
