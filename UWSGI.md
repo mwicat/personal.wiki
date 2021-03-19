@@ -14,6 +14,12 @@ uwsgi --http :9090 --wsgi-file foobar.py
 
 - https://uwsgi-docs.readthedocs.io/en/latest/Tracebacker.html
 
+Add to ini:
+
+```
+py-tracebacker=/tmp/uwsgi_tbsocket
+```
+
 ## Rewrite user
 
 ```
