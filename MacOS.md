@@ -1,5 +1,15 @@
 - https://developer.apple.com/library/archive/documentation/FileManagement/Conceptual/FileSystemProgrammingGuide/MacOSXDirectories/MacOSXDirectories.html
 
+## Window management hotkeys
+
+```
+brew install --cask rectangle
+```
+
+## Hotkey automation
+
+https://www.keyboardmaestro.com/main/
+
 ## Create Linux bootable
 
 https://ubuntu.com/tutorials/tutorial-create-a-usb-stick-on-macos#3-prepare-the-usb-stick
