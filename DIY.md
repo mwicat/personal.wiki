@@ -3,6 +3,10 @@
 - wiring - https://www.coda-effects.com/2016/08/ultimate-guide-to-guitar-effect-wiring.html
 - tips - https://www.coda-effects.com/p/tips.html
 
+## Multiplexer
+
+https://www.notesandvolts.com/2016/07/arduino-midi-controller-multiplexers.html?m=1&fbclid=IwAR2FRKymaw2-SDKUHznDLfe0LnbAYAp2MPdfJ5pyA5yL78LHGqCqjy2RlHE
+
 ## Circuit design
 
 ### circuit editor
