@@ -202,6 +202,12 @@ chmod 700 get_helm.sh
 helm template RELEASE_NAME HELM_DIR
 ```
 
+### Download and extract chart
+
+```
+helm pull --untar repo/mongo --version 1.5.3
+```
+
 ### Search chart repository
 
 ```
