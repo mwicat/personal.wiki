@@ -4,6 +4,40 @@
 pg_dump --table=export_table --data-only --column-inserts my_database > data.sql
 ```
 
+## Dump / export / import
+
+- https://www.postgresql.org/docs/9.1/backup-dump.html
+
+### Dump single database
+
+```bash
+pg_dump dbname > dbdump.sql
+```
+
+restore:
+
+```bash
+psql dbname < dbdump.sql
+```
+
+restore but stop on error:
+
+```bash
+psql --set ON_ERROR_STOP=on dbname < dbdump.sql
+```
+
+### Dump all databases
+
+```bash
+pg_dumpall < alldbdump.sql
+```
+
+restore:
+
+```bash
+psql -f alldbdump.sql postgres
+```
+
 ## psycopg2
 
 ```python
