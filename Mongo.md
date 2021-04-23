@@ -172,3 +172,11 @@ import mongoengine
 c = mongoengine.get_connection()
 c.admin.command('ismaster')
 ```
+
+## Remove bad member
+
+```javascript
+cfg = rs.conf();
+cfg.members.splice(idx, 2);
+rs.reconfig(cfg, {force: true});
+```
