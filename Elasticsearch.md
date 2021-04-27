@@ -5,6 +5,12 @@
 
 - https://kibana/app/monitoring#/elasticsearch
 
+## Update document
+
+```
+echo '{"index.blocks.read_only_allow_delete": false}' | http -a 'username:password' PUT 'http://localhost:9200/_all/_settings'
+```
+
 ## Cluster health
 
 ```
