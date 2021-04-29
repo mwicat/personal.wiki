@@ -29,6 +29,12 @@ alias aws='docker run --rm -it -v ~/.aws:/root/.aws -v $(pwd):/aws amazon/aws-cl
 - https://cloudonaut.io/how-to-dockerize-your-python-django-application-for-aws-fargate/
 - https://raw.githubusercontent.com/vishnubob/wait-for-it/master/wait-for-it.sh
 
+## Override dockerfile entrypoint
+
+```docker
+ENTRYPOINT ["/bin/bash","-c","while true; do echo sleep; sleep 1; done"]
+```
+
 ## Pull from registry and run command
 
 ```bash
