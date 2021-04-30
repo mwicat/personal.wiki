@@ -27,6 +27,12 @@ wget -q -O- 'http://myhost/render/?target=mymetric.count&format=csv'  | egrep ',
 
 If you want to get rid of metric, stop service e.g. diamon from pushing it and also remember to restart statsd because it will keep pushing empty values and thus recreating metric in whisper!
 
+## Find metric
+
+```
+curl 'http://yourhost/metrics/find?query=yourpath.*' | jq -r '.[] | .text'
+```
+
 ## Watch logs
 
 ``find /opt/graphite -name '*.log' | xargs tail -F``
