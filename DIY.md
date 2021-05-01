@@ -9,6 +9,7 @@ https://www.notesandvolts.com/2016/07/arduino-midi-controller-multiplexers.html?
 
 ## Circuit design
 
+
 ### circuit editor
 
 ```
@@ -150,3 +151,4 @@ https://sound-au.com/project200.htm
 - faceplate height = 128.5mm
 - screw hole = 128.5 - 3mm
 - pcb height = 10cm (39 stripboard holes) 11cm (43 stripboard holes)
+- stripboard dimensions - 55 horizontal, A-X vertical
