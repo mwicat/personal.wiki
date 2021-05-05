@@ -1,3 +1,9 @@
+## Show process memory
+
+```
+ps -eo pmem,comm,pid,maj_flt,min_flt,rss,vsz --sort -rss | numfmt --header --to=iec --field 4-5 | numfmt --header --from-unit=1024 --to=iec --field 6-7
+```
+
 ## Check VM vs physical
 
 ```
