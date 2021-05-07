@@ -16,6 +16,10 @@ https://www.notesandvolts.com/2016/07/arduino-midi-controller-multiplexers.html?
 sudo apt install kicad
 ```
 
+### VCA
+
+- THAT 2150 - http://www.thatcorp.com/datashts/THAT_2150-Series_Datasheet.pdf
+
 ### veroboard editor
 
 - https://github.com/bancika/diy-layout-creator/releases/tag/v4.14.0
