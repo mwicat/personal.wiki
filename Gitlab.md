@@ -2,6 +2,12 @@
 
 ```
 test:
-  stage: test
   when: manual
+```
+
+or
+
+```
+test:
+  script: 'true'
 ```
