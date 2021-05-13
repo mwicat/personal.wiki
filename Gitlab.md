@@ -11,3 +11,10 @@ or
 test:
   script: 'true'
 ```
+
+or
+
+```
+test:
+  allow_failure: true
+```
