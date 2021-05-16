@@ -271,7 +271,16 @@ brew cask install --no-quarantine wine-devel
 
 ## Install Mojave
 
+Installer location:
+
+- `/Applications/Install\ macOS\ Mojave.app/`
+
+Download link:
+
 - https://apps.apple.com/gb/app/macos-mojave/id1398502828?mt=12
+
+Installation instructions:
+
 - https://www.macworld.co.uk/how-to/mac-software/download-old-os-x-3629363/
 
 ```bash
