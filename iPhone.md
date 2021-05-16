@@ -1,6 +1,5 @@
 ## Export contacts
 
-
 1. Sign Into iCloud.
 1. Open The Contacts App.
 1. Select All Your Contacts.
