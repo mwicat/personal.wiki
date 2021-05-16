@@ -287,6 +287,8 @@ Installation instructions:
 sudo /Applications/Install\ macOS\ Mojave.app/Contents/Resources/createinstallmedia --volume /Volumes/MyVolume
 ```
 
+Simply plug your created USB drive into an open USB port on your Mac. Power on the system, or restart it if it's already on. Immediately press and hold the Option (Alt) key on your keyboard when it starts booting. You should now see an option to select your USB drive as a startup disk.
+
 ## Install macbook camera linux
 
 https://gist.github.com/mwicat/870741e41a77eff83bf5e9bfa724f442
