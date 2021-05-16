@@ -8,3 +8,11 @@
 1. Change The Type To CSV.
 1. Select The Data You Want To Export.
 1. Export iPhone Contacts.
+
+## Backup
+
+1. Itunes
+
+```
+~/Library/Application Support/MobileSync/Backup
+```
