@@ -269,6 +269,10 @@ brew cask install --no-quarantine wine-devel
 
 - https://www.java.com/en/download/mac_download.jsp
 
+## Install Catalina
+
+- https://apps.apple.com/us/app/macos-catalina/id1466841314?mt=12 
+
 ## Install Mojave
 
 Installer location:
