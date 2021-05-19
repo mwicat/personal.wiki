@@ -4,6 +4,18 @@
 sudo pip3 install hvac
 ```
 
+## KV get
+
+```
+vault kv get -field=data /certs/digicert
+```
+
+## KV put
+
+```
+vault kv put /certs/digicert data=@DigiCertCA.crt
+```
+
 ## Modify KV
 
 ```python
