@@ -22,5 +22,5 @@ The format of each metric is:
 ## Log received metrics
 
 ```
-log-raw-metric = 1
+log-raw-metric = true
 ```
