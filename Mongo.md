@@ -61,11 +61,25 @@ mongo --port yourport yourdb -u user -p password
 
 ## List databases
 
+```
+show dbs
+```
+
 ```javascript
 db.adminCommand( { listDatabases: 1 } )
 ```
 
+## Drop database
+
+```
+db.dropDatabase
+```
+
 ## List collections
+
+```
+show collections
+```
 
 ```javascript
 db.getCollectionNames()
