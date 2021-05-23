@@ -4,7 +4,7 @@
 sudo pip3 install hvac
 ```
 
-## KV
+## KV engine
 
 ### get
 
@@ -36,4 +36,16 @@ data_dict['test'] = 'test'
 
 client.secrets.kv.v2.create_or_update_secret(
     mount_point='kv', path=path, secret=data_dict)
+```
+
+## Secrets engine
+
+```
+vault read -format json /secret/mysecret
+```
+
+## Secrets to KV
+
+```
+vault kv put -format json /kv/mysecret @<(vault read -format json /secret/mysecret | jq .data)
 ```
