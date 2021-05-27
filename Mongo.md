@@ -206,3 +206,9 @@ cfg = rs.conf();
 cfg.members.splice(idx, 2);
 rs.reconfig(cfg, {force: true});
 ```
+
+## Reconfigure
+
+```
+rs.reconfig(rs.config(), {force: true})
+```
