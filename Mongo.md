@@ -19,6 +19,12 @@ mongodump --host mongodb.example.net --port 27017 --username user --password 'pa
 mongorestore --host mongodb1.example.net --port 27017 --username user --password 'pass' /var/backup/mongodump
 ```
 
+## Get database to variable
+
+```javascript
+db.getSiblingDB('local')
+```
+
 ## Recover admin
 
 ```
