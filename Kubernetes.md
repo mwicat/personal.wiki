@@ -307,3 +307,9 @@ kubectl get quota
 ```
 kubectl get pod mongo-1 -o=jsonpath='{ .spec.nodeName }'
 ```
+
+## Scale statefulset
+
+```
+kubectl scale sts mystatefulset --replicas=1
+```
