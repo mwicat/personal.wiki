@@ -145,10 +145,22 @@ db.getUsers()
 
 ```
 mongo --shell admin
-rs.add( { host: "yourhost:27017" } )
+```
 
-// dont elect as primary
+```javascript
+rs.add("yourhost:27017")
+```
+
+### dont elect as primary
+
+```javascript
 rs.add( { host: "yourhost:27017", priority: 0, votes: 0 } )
+```
+
+## Remove member from replica
+
+```javascript
+rs.remove("yourhost:27017")
 ```
 
 ## Check replica status
