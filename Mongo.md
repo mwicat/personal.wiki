@@ -201,9 +201,13 @@ c.admin.command('ismaster')
 
 ## Remove bad member
 
+```
+
+```
+
 ```javascript
 cfg = rs.conf();
-cfg.members.splice(idx, 2);
+cfg.members.splice(start, deleteCount);
 rs.reconfig(cfg, {force: true});
 ```
 
