@@ -197,6 +197,14 @@ c = MongoClient('mongodb://mongo:27017', replicaSet="rs0", read_preference=ReadP
 c.admin.command('ismaster')
 ```
 
+### django mongo
+
+
+```python
+c = mongoengine.connection
+c.get_db().command('ismaster')
+```
+
 ### mongoengine
 
 ```
