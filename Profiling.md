@@ -32,6 +32,7 @@ sudo pip3 install pyprof2calltree
 pyprof2calltree -i view.prof -k
 ```
 
+```
 The "All Callers" tab columns should represent the following:
 
 Incl.: The number of instructions that this function generated as a whole broken down by each caller. Because callers are a hierarchy (hence the distance column) there may be several that have the same value if your call stack is deep.
@@ -64,6 +65,7 @@ Short and Formula: These columns are used when defining a custom Event Type. You
 These are cost attributes for functions regarding some event type. As functions can call each other, it makes sense to distinguish the cost of the function itself ('Self Cost') and the cost including all called functions ('Inclusive Cost'). 'Self' is sometimes also referred to as 'Exclusive' costs.
 
 So e.g. for main(), you will always have a inclusive cost of almost 100%, whereas the self cost is neglectable when the real work is done in another function.
+```
 
 ## profile code
 
