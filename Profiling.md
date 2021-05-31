@@ -17,6 +17,25 @@ import django.core.management
 django.core.management.call_command = timing_val(django.core.management.call_command)
 ```
 
+## ipython profile
+
+one call:
+
+https://ipython.readthedocs.io/en/stable/interactive/magics.html#magic-time
+
+```
+%time <statement>
+```
+
+multiple calls:
+
+https://ipython.readthedocs.io/en/stable/interactive/magics.html#magic-timeit
+
+```
+%timeit <statement>
+```
+
+
 ## profiler gui (best)
 
 ```
