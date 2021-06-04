@@ -1,3 +1,9 @@
+## get events
+
+```
+alias kge='kubectl get events --sort-by=.metadata.creationTimestamp --sort-by=.metadata.creationTimestamp -o custom-columns=CREATED:.metadata.creationTimestamp,NAME:.metadata.name,MSG:.message'
+```
+
 ## get info
 
 ```
