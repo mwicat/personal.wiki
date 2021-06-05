@@ -569,3 +569,16 @@ import locale
 locale.setlocale(locale.LC_ALL, '')
 locale.atof('100,050.23')
 ```
+
+## py2to3
+
+```
+2to3 --output-dir=mycode-py3 -W -n mycode
+```
+
+```
+  -W, --write-unchanged-files
+                        Also write files even if no changes were required
+                        (useful with --output-dir); implies -w.
+  -n, --nobackups       Don't write backups for modified files
+```
