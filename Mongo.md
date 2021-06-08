@@ -157,10 +157,20 @@ mongo --shell admin
 rs.add("yourhost:27017")
 ```
 
-### dont elect as primary
+### dont node elect as primary
 
 ```javascript
 rs.add( { host: "yourhost:27017", priority: 0, votes: 0 } )
+```
+
+### promote node to primary (master)
+
+```javascript
+cfg = rs.conf()
+cfg.members[0].priority = 0.5
+cfg.members[1].priority = 0.5
+cfg.members[2].priority = 1
+rs.reconfig(cfg)
 ```
 
 ## Remove member from replica
