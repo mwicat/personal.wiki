@@ -1,3 +1,7 @@
+## Open webpage on startup
+
+https://github.com/guysoft/FullPageOS
+
 ## Install
 
 http://elinux.org/RPi_Easy_SD_Card_Setup
