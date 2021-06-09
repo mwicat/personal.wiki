@@ -47,4 +47,13 @@ sudo iptables -t nat -A POSTROUTING -s 192.168.0.101 -d 0.0.0.0/0 -j SNAT --to-s
 
 ```
 sudo iptables -A INPUT -p tcp --destination-port 80 -j DROP
+sudo iptables -A INPUT -p tcp --destination-port 443 -j DROP
 ```
+
+## Stop dropping connection to local port
+
+```
+sudo iptables -D INPUT -p tcp --destination-port 80 -j DROP
+sudo iptables -D INPUT -p tcp --destination-port 443 -j DROP
+```
+
