@@ -147,50 +147,6 @@ db.collectionName.find().pretty()
 db.getUsers()
 ```
 
-## Add member to replica
-
-```
-mongo --shell admin
-```
-
-```javascript
-rs.add("yourhost:27017")
-```
-
-### dont node elect as primary
-
-```javascript
-rs.add( { host: "yourhost:27017", priority: 0, votes: 0 } )
-```
-
-### promote node to primary (master)
-
-```javascript
-cfg = rs.conf()
-cfg.members[0].priority = 0.5
-cfg.members[1].priority = 0.5
-cfg.members[2].priority = 1
-rs.reconfig(cfg)
-```
-
-## Remove member from replica
-
-```javascript
-rs.remove("yourhost:27017")
-```
-
-## Check replica status
-
-```
-rs.status()
-```
-
-## Show replica config
-
-```
-rs.conf()
-```
-
 ## List indexes
 
 ```
@@ -223,11 +179,7 @@ c = mongoengine.get_connection()
 c.admin.command('ismaster')
 ```
 
-## Remove bad member
-
-```
-
-```
+## Remove member
 
 ```javascript
 cfg = rs.conf();
@@ -239,4 +191,48 @@ rs.reconfig(cfg, {force: true});
 
 ```
 rs.reconfig(rs.config(), {force: true})
+```
+
+## Add member to replica
+
+```
+mongo --shell admin
+```
+
+```javascript
+rs.add("yourhost:27017")
+```
+
+## don't node elect as primary
+
+```javascript
+rs.add( { host: "yourhost:27017", priority: 0, votes: 0 } )
+```
+
+### Promote another node to primary (master)
+
+```javascript
+cfg = rs.conf()
+cfg.members[0].priority = 0.5
+cfg.members[1].priority = 0.5
+cfg.members[2].priority = 1
+rs.reconfig(cfg)
+```
+
+## Remove member from replica
+
+```javascript
+rs.remove("yourhost:27017")
+```
+
+## Check replica status
+
+```
+rs.status()
+```
+
+## Show replica config
+
+```
+rs.conf()
 ```
