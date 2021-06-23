@@ -236,3 +236,21 @@ rs.status()
 ```
 rs.conf()
 ```
+
+## Call mongorestore
+
+```
+docker run --interactive --tty --volume /tmp/data_dir:/mongorestore-data mongo:4.0.10 /usr/bin/mongorestore
+```
+
+## Call mongodump
+
+```
+docker run --interactive --tty --volume /tmp/data_dir:/mongodump-data mongo:4.0.10 /usr/bin/mongodump
+```
+
+## Call mongo
+
+```
+docker run --interactive --tty mongo:4.0.10 /usr/bin/mongo
+```
