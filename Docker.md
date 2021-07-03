@@ -18,6 +18,13 @@ sudo apt-get install docker-ce docker-ce-cli containerd.io
 RUN apt-get update && apt-get install -y procps netcat curl lsof
 ```
 
+## Post install
+
+```bash
+sudo groupadd docker
+sudo usermod -aG docker $USER
+```
+
 ## Docker container as alias
 
 ```
