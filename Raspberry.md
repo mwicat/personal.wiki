@@ -19,6 +19,8 @@ sudo sync
 
 ## ADC/DAC
 
+https://learn.adafruit.com/raspberry-pi-analog-to-digital-converters
+
 https://allegro.pl/oferta/przetwornik-a-c-i-c-a-24-16-bit-spi-nakladka-rpi-8231935118?reco_id=4d4c8a54-5da9-11eb-81c0-b02628441dc0&sid=041047f9c36843e364ecb91b45c568a2755aa386fe7e14ee7421a14291fbf951
 
 - ADC - ADS1256
