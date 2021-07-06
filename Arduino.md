@@ -27,9 +27,9 @@ https://www.arduino.cc/en/Tutorial/BuiltInExamples/AnalogInput
 ### DAC
 
 - MCP4725 (1ch 12-bit i2c)
-- MCP4922 (2ch)
-- MCP4911 (2ch)
-- MCP4728 (4ch 12-bit)
+- MCP4922 (2ch spi)
+- MCP4911 (2ch spi)
+- MCP4728 (4ch 12-bit i2c)
 
 ## Arduino Pro Micro
 
