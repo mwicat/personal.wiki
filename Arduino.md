@@ -19,15 +19,15 @@ https://www.arduino.cc/en/Tutorial/BuiltInExamples/AnalogInput
 
 ### ADC
 
-- ADS1256
-- ADS1115
+- ADS1256 (8ch)
+- ADS1115 (4ch)
 - ADS1015 (4ch)
 - MCP3208 (8ch 12-bit)
 
 ### DAC
 
 - MCP4725 (1ch 12-bit i2c)
-- MCP4922
+- MCP4922 (2ch)
 - MCP4911 (2ch)
 - MCP4728 (4ch 12-bit)
 
