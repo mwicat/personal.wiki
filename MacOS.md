@@ -255,9 +255,9 @@ networksetup -setmanual 'iPad USB' 192.168.33.1 255.255.255.0 192.168.33.1
 ## Wine
 
 ```
-brew cask install xquartz
 brew tap homebrew/cask-versions
-brew cask install --no-quarantine wine-devel
+brew install --cask xquartz
+brew install --cask --no-quarantine wine-devel
 ```
 
 ### without brew
