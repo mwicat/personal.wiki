@@ -6,6 +6,7 @@ gs -sDEVICE=pdfwrite -dCompatibilityLevel=1.4 -dPDFSETTINGS=/ebook -dNOPAUSE -dQ
 
 Summary of -dPDFSETTINGS:
 
+```
 -dPDFSETTINGS=/screen lower quality, smaller size. (72 dpi)
 -dPDFSETTINGS=/ebook for better quality, but slightly larger pdfs. (150 dpi)
 -dPDFSETTINGS=/prepress output similar to Acrobat Distiller "Prepress Optimized" setting (300 dpi)
