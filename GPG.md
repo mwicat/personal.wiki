@@ -1,11 +1,17 @@
-## Encrypt/decrypt file
+## Encrypt file
 
 ```
-gpg -c file.txt
+brew install gpg
 ```
 
 ```
-gpg -d file.txt.gpg
+gpg -c mysecretfile.pdf
+```
+
+## Decrypt file
+
+```
+gpg -o mysecretfile.pdf -d mysecretfile.pdf.gpg
 ```
 
 ## Clear password cache
