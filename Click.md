@@ -1,12 +1,12 @@
-## One command
+## Single main command
 
 ```
 pip3 install click
 ```
 
 ```python
-
 import click
+
 
 @click.command()
 @click.option('--count', default=1, help='Number of greetings.')
@@ -21,9 +21,12 @@ if __name__ == '__main__':
     hello()
 ```
 
-## Subcommands
+## Multiple Subcommands
 
-```
+```python
+import click
+
+
 @click.group()
 @click.option('--debug/--no-debug', default=False)
 @click.pass_context
