@@ -200,7 +200,7 @@ sudo pip install -e git+https://github.com/vishnubob/python-midi#egg=midi
 
 ```python
 import midi
-pat = midi.read_midifile('/media/mwiewiorski/multimedia/muzyka_materialy/midi/OFFSPRING_THE_-_Feelings.mid')
+pat = midi.read_midifile('myfile.mid')
 notes = sorted(event for track in pat for event in track if type(event) in [midi.NoteOnEvent, midi.NoteOffEvent])
 ```
 
@@ -217,7 +217,7 @@ def play(notes):
   if buf is not None and buf < 1000:
     time.sleep(.5)
 
-pat = midi.read_midifile('/media/mwiewiorski/multimedia/muzyka_materialy/midi/OFFSPRING_THE_-_Feelings.mid')
+pat = midi.read_midifile('myfile.mid')
 pat.make_ticks_abs()
 
 seq = sequencer.SequencerWrite(sequencer_resolution=pat.resolution)
